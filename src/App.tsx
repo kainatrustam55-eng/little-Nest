@@ -62,7 +62,7 @@ export default function App() {
     } else {
       const homeTitle = 'Little Nest Montessori School | Preschool & Kindergarten in I-14/3 Islamabad';
       const homeDesc =
-        'Little Nest Montessori in Sector I-14/3, Islamabad & Rawalpindi offers authentic Playgroup, Nursery & Kindergarten programs (ages 2–6). Book a morning campus visit today!';
+        'Little Nest Montessori School in Sector I-14/3 is a top Montessori, preschool & kindergarten school in Islamabad & Rawalpindi (ages 2–6). Admissions open!';
       document.title = homeTitle;
       if (canonicalLink) canonicalLink.href = 'https://littlenestschool.com/';
       if (metaDesc) metaDesc.content = homeDesc;

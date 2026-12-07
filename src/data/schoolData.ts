@@ -307,6 +307,12 @@ export const GROWTH_JOURNEY: GrowthJourneyStage[] = [
 
 export const FAQS: FAQItem[] = [
   {
+    question: 'Why is Little Nest Montessori ranked among the best schools in Islamabad for early years?',
+    answer:
+      'As a leading early-years school in Islamabad located in Sector I-14/3, Little Nest Montessori School combines authentic Maria Montessori materials, certified loving female teachers, small class ratios, bilingual English and Urdu phonics, Islamic character values (Adab), and a safe outdoor play garden for Playgroup, Nursery, and Kindergarten students ages 2 to 6.',
+    category: 'General',
+  },
+  {
     question: 'What age should my child start Montessori?',
     answer:
       'Children can start at Little Nest Montessori at age 2 in our Playgroup program. Ages 2 to 6 represent a vital sensitive period for sensorial exploration, language development, and self-reliance, making early immersion in a prepared environment ideal.',
