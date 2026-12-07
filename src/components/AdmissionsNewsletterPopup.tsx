@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { SCHOOL_INFO } from '../data/schoolData';
-import { X, Mail, CheckCircle2, Sparkles, Calendar, ArrowRight, Loader2 } from 'lucide-react';
+import { X, Mail, CheckCircle2, Sparkles, Calendar, ArrowRight, Loader2, Tag } from 'lucide-react';
 
 interface AdmissionsNewsletterPopupProps {
   isMainPage: boolean;
@@ -82,9 +82,10 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
         body: JSON.stringify({
           email: trimmedEmail,
           program_interest: selectedProgram,
-          _subject: 'New Parent Newsletter & Admissions 2026-27 Brochure Request - Little Nest Montessori',
+          offer_claimed: 'Special Admission Fee Discount (Session 2026-27)',
+          _subject: 'Admission Fee Discount Request & Parent Signup (2026-27) - Little Nest Montessori',
           _template: 'table',
-          source: 'Admissions Open 2026-27 Popup Newsletter (littlenestschool.com)',
+          source: 'Admissions Fee Discount Popup (littlenestschool.com)',
         }),
       });
 
@@ -100,7 +101,6 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
         // Ignore storage error
       }
     } catch {
-      // Fallback: save locally and still offer immediate confirmation + WhatsApp option
       setErrorMsg('Could not send right now. Please try again or reach us directly on WhatsApp.');
     } finally {
       setSubmitting(false);
@@ -158,18 +158,24 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
             </div>
           </div>
 
-          {/* Right Column: Newsletter Email Sign-Up & Admissions Quick Actions */}
-          <div className="md:col-span-6 p-6 sm:p-8 flex flex-col justify-center bg-white">
+          {/* Right Column: Prominent Admission Fee Discount Offer & Email Sign-Up */}
+          <div className="md:col-span-6 p-5 sm:p-7 flex flex-col justify-center bg-white">
             {subscribed ? (
-              <div className="text-center space-y-4 py-4">
+              <div className="text-center space-y-4 py-3">
                 <div className="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center">
                   <CheckCircle2 className="w-8 h-8" />
                 </div>
+                <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs font-extrabold uppercase tracking-wider">
+                  <Tag className="w-3.5 h-3.5 text-rose-600" />
+                  <span>Admission Fee Discount Reserved</span>
+                </div>
                 <h3 className="text-2xl font-extrabold text-[#1E3A8A]">
-                  Thank You for Subscribing!
+                  Your Discount &amp; Admissions Guide Are On the Way!
                 </h3>
                 <p className="text-sm text-stone-600 leading-relaxed">
-                  We have added <strong className="text-stone-900">{email}</strong> to the Little Nest Montessori parent list. Our admissions team will share the <strong className="text-stone-900">2026–27 Admissions Guide</strong>, seat availability for <strong className="text-stone-900">{selectedProgram}</strong>, and Islamabad campus updates.
+                  We have registered <strong className="text-stone-900">{email}</strong> for our{' '}
+                  <strong className="text-[#F43F5E]">Special Admission Fee Discount</strong> on{' '}
+                  <strong className="text-stone-900">{selectedProgram}</strong> (Session 2026–27). Mention your email when booking a campus visit or applying online!
                 </p>
 
                 <div className="pt-2 flex flex-col sm:flex-row gap-2.5 justify-center">
@@ -182,7 +188,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                     className="px-5 py-3 rounded-full font-bold text-xs text-white bg-[#F43F5E] hover:bg-[#E11D48] transition-all shadow-sm cursor-pointer inline-flex items-center justify-center gap-1.5"
                   >
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>Apply Online Now</span>
+                    <span>Apply Online &amp; Claim Discount</span>
                   </button>
                   <button
                     type="button"
@@ -199,23 +205,33 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
               </div>
             ) : (
               <div className="space-y-4">
-                <div>
-                  <div className="text-xs font-extrabold uppercase tracking-widest text-[#F43F5E] mb-1.5 flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5 text-amber-500" />
-                    <span>Admissions Open 2026–27</span>
+                {/* Prominent Admission Fee Discount Callout Banner */}
+                <div className="rounded-2xl bg-gradient-to-r from-[#6D28D9] via-[#DB2777] to-[#F43F5E] p-4 text-white shadow-lg border border-white/20">
+                  <div className="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-widest text-amber-200">
+                    <Tag className="w-3.5 h-3.5 shrink-0" />
+                    <span>Limited-Time Admissions 2026–27 Offer</span>
                   </div>
-                  <h2
-                    id="admissions-newsletter-heading"
-                    className="text-2xl sm:text-[1.65rem] font-extrabold text-[#1E3A8A] leading-tight"
-                  >
-                    Join Our Parent Newsletter &amp; Admissions List
-                  </h2>
-                  <p className="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
-                    Receive our <strong className="text-stone-800">2026–27 fee structure, seat updates</strong>, and morning campus tour invitations in Sector I-14/3, Islamabad &amp; Rawalpindi.
+                  <div className="mt-1 font-child text-xl sm:text-2xl font-black leading-snug tracking-tight text-white">
+                    Special Discount on Admission Fee!
+                  </div>
+                  <p className="mt-1 text-xs font-medium text-rose-50/95 leading-snug">
+                    Sign up below to unlock your family’s <strong className="text-amber-200 font-bold">priority admission fee concession</strong> &amp; 2026–27 fee schedule.
                   </p>
                 </div>
 
-                <form onSubmit={handleSubmit} className="space-y-3.5 pt-1">
+                <div>
+                  <h2
+                    id="admissions-newsletter-heading"
+                    className="text-xl sm:text-2xl font-extrabold text-[#1E3A8A] leading-tight"
+                  >
+                    Claim Your Admission Fee Discount
+                  </h2>
+                  <p className="mt-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
+                    Enter your email to receive the <strong className="text-stone-800">discounted admission details</strong>, fee structure &amp; morning tour invite in Sector I-14/3, Islamabad.
+                  </p>
+                </div>
+
+                <form onSubmit={handleSubmit} className="space-y-3.5">
                   {/* Age Group / Program Interest */}
                   <div>
                     <label className="block text-xs font-bold text-stone-800 mb-1.5">
@@ -289,11 +305,11 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                     {submitting ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>Sending...</span>
+                        <span>Unlocking Offer...</span>
                       </>
                     ) : (
                       <>
-                        <span>Get Admissions Updates &amp; Subscribe</span>
+                        <span>Claim Admission Fee Discount</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}
@@ -302,7 +318,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
 
                 {/* Quick Direct Links */}
                 <div className="pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-stone-500">
-                  <span>No spam. Direct campus updates only.</span>
+                  <span>Limited discounted seats for Session 2026–27.</span>
                   <button
                     type="button"
                     onClick={() => {
