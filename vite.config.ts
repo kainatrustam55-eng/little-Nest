@@ -50,11 +50,11 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         html = html.replace('</head>', inlineStyle);
       }
 
-      // Create dedicated /blogs.html for Cloudflare Pages with accurate canonical & OG tags for Google Search Console
-      const blogTitle = 'Best Montessori School & Preschool Blog in Islamabad | Little Nest Montessori';
+      // Create dedicated /blogs.html for Cloudflare Pages with accurate canonical, <=70-char title & SSR H1 for search engines
+      const blogTitle = 'Montessori School Blog in Islamabad | Little Nest Montessori';
       const blogDesc =
         'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
-      const blogsHtml = html
+      let blogsHtml = html
         .replace(/<title>[\s\S]*?<\/title>/, `<title>${blogTitle}</title>`)
         .replace(
           /<meta\s+name="description"\s+content="[^"]*"\s*\/>/,
@@ -81,6 +81,65 @@ function inlineCssAndPrerenderPlugin(): Plugin {
           '<meta property="og:image" content="https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg" />',
         )
         .replace(/<link rel="preload" as="image"[^>]*>\s*/g, '');
+
+      const assetPlugin: esbuild.Plugin = {
+        name: 'vite-asset-url-resolver',
+        setup(build) {
+          build.onLoad({ filter: /\.(webp|png|jpe?g|gif|svg|avif)$/i }, (args) => {
+            const base = path.basename(args.path);
+            const mapped = assetMap.get(base) || `/${base}`;
+            return {
+              contents: `module.exports = ${JSON.stringify(mapped)};`,
+              loader: 'js',
+            };
+          });
+        },
+      };
+
+      const blogsResult = await esbuild.build({
+        stdin: {
+          contents: `
+            import React from 'react';
+            import { Navbar } from './src/components/Navbar';
+            import { BlogsPage } from './src/components/BlogsPage';
+            import { FloatingWhatsApp } from './src/components/FloatingWhatsApp';
+            export default function BlogsPrerender() {
+              const noop = () => {};
+              return (
+                <div className="min-h-screen bg-[#FFFDF9] text-stone-900 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-emerald-200 selection:text-emerald-950 flex flex-col antialiased">
+                  <Navbar onOpenApply={noop} onScrollTo={noop} currentPage="blogs" />
+                  <main className="grow">
+                    <BlogsPage onOpenApply={noop} onScrollTo={noop} />
+                  </main>
+                  <FloatingWhatsApp onOpenApply={noop} onScrollTo={noop} />
+                </div>
+              );
+            }
+          `,
+          resolveDir: __dirname,
+          loader: 'tsx',
+        },
+        bundle: true,
+        write: false,
+        platform: 'node',
+        format: 'cjs',
+        jsx: 'automatic',
+        target: 'node20',
+        external: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
+        plugins: [assetPlugin],
+      });
+
+      const blogsCode = blogsResult.outputFiles[0]?.text;
+      if (blogsCode) {
+        const mod: { exports: { default?: React.ComponentType } } = { exports: {} };
+        const fn = new Function('exports', 'require', 'module', blogsCode);
+        fn(mod.exports, require, mod);
+        const BlogsComponent = mod.exports.default;
+        if (BlogsComponent) {
+          const blogsPrerendered = renderToString(React.createElement(BlogsComponent));
+          blogsHtml = blogsHtml.replace('<div id="root"></div>', `<div id="root">${blogsPrerendered}</div>`);
+        }
+      }
       fs.writeFileSync(path.join(outDir, 'blogs.html'), blogsHtml, 'utf8');
 
       // 2. Bundle App.tsx in-memory via esbuild and SSR-prerender initial Hero shell into <div id="root">
@@ -94,21 +153,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         jsx: 'automatic',
         target: 'node20',
         external: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
-        plugins: [
-          {
-            name: 'vite-asset-url-resolver',
-            setup(build) {
-              build.onLoad({ filter: /\.(webp|png|jpe?g|gif|svg|avif)$/i }, (args) => {
-                const base = path.basename(args.path);
-                const mapped = assetMap.get(base) || `/${base}`;
-                return {
-                  contents: `module.exports = ${JSON.stringify(mapped)};`,
-                  loader: 'js',
-                };
-              });
-            },
-          },
-        ],
+        plugins: [assetPlugin],
       });
 
       const code = result.outputFiles[0]?.text;

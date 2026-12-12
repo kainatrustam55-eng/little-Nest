@@ -107,7 +107,7 @@ export default function App() {
     const ogImage = document.querySelector<HTMLMetaElement>('meta[property="og:image"]');
 
     if (currentPage === 'blogs') {
-      const blogTitle = 'Best Montessori School & Preschool Blog in Islamabad | Little Nest Montessori';
+      const blogTitle = 'Montessori School Blog in Islamabad | Little Nest Montessori';
       const blogDesc =
         'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
       document.title = blogTitle;
@@ -117,7 +117,7 @@ export default function App() {
       if (ogUrl) ogUrl.content = 'https://www.littlenestschool.com/blogs';
       if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
     } else {
-      const homeTitle = 'Little Nest Montessori School | Preschool & Kindergarten in I-14/3 Islamabad';
+      const homeTitle = 'Little Nest Montessori School | Preschool in I-14/3 Islamabad';
       const homeDesc =
         'Little Nest Montessori School in Sector I-14/3 is a top Montessori, preschool & kindergarten school in Islamabad & Rawalpindi (ages 2–6). Admissions open!';
       document.title = homeTitle;
