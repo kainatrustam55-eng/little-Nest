@@ -1,36 +1,94 @@
 # Robots.txt for Little Nest Montessori School
-User-agent: Googlebot
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
-User-agent: PerplexityBot
+User-agent: Googlebot
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 User-agent: *
 Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
 
 # Sitemaps
 Sitemap: https://www.littlenestschool.com/sitemap.xml
