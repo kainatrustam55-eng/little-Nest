@@ -133,25 +133,30 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               {/* Main Photo Card */}
               <div className="relative z-10 w-full max-w-sm rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-white ring-2 ring-sky-200/80">
                 <div className="aspect-[3/4] w-full overflow-hidden bg-amber-50 relative">
-                  <img
-                    src="/little-nest-classroom-shapes.webp"
-                    srcSet="/little-nest-classroom-shapes-540.webp 540w, /little-nest-classroom-shapes.webp 700w"
-                    sizes="(max-width: 640px) 92vw, 384px"
-                    alt="Little Nest Montessori School preschool students learning with shape puzzles and workbooks in Sector I-14/3, Islamabad"
-                    width={700}
-                    height={933}
-                    fetchPriority="high"
-                    className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-500"
-                    referrerPolicy="no-referrer"
-                    onError={(e) => {
-                      const img = e.currentTarget;
-                      if (!img.src.endsWith('/little-nest-classroom-shapes.png')) {
-                        img.src = '/little-nest-classroom-shapes.png';
-                      } else if (img.src !== SCHOOL_IMAGES.learningActivity) {
-                        img.src = SCHOOL_IMAGES.learningActivity;
-                      }
-                    }}
-                  />
+                  <picture className="w-full h-full block">
+                    <source
+                      media="(max-width: 640px)"
+                      srcSet="/little-nest-classroom-shapes-540.webp"
+                      type="image/webp"
+                    />
+                    <img
+                      src="/little-nest-classroom-shapes.webp"
+                      alt="Little Nest Montessori School preschool students learning with shape puzzles and workbooks in Sector I-14/3, Islamabad"
+                      width={700}
+                      height={933}
+                      fetchPriority="high"
+                      className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-500"
+                      referrerPolicy="no-referrer"
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (!img.src.endsWith('/little-nest-classroom-shapes.png')) {
+                          img.src = '/little-nest-classroom-shapes.png';
+                        } else if (img.src !== SCHOOL_IMAGES.learningActivity) {
+                          img.src = SCHOOL_IMAGES.learningActivity;
+                        }
+                      }}
+                    />
+                  </picture>
                   {/* Bottom overlay pill on photo */}
                   <div className="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-xs px-3.5 py-2 rounded-2xl border border-white/80 shadow-xs flex items-center justify-between">
                     <div className="flex items-center gap-2">

@@ -174,22 +174,25 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
           {/* Native HTML Image inside cloud window for optimal LCP & responsive loading */}
           {!imageError && (
             <div className="absolute inset-x-[10%] inset-y-[11%] flex items-center justify-center overflow-hidden pointer-events-none">
-              <img
-                src={currentSrc}
-                srcSet={
-                  currentSrc === '/little-nest-cloud-banner.webp'
-                    ? '/little-nest-cloud-banner-600.webp 600w, /little-nest-cloud-banner.webp 840w'
-                    : undefined
-                }
-                sizes="(max-width: 640px) 80vw, 840px"
-                alt={alt}
-                width={840}
-                height={470}
-                fetchPriority="high"
-                decoding="async"
-                onError={handleImageError}
-                className="w-full h-full object-contain"
-              />
+              <picture className="w-full h-full flex items-center justify-center">
+                {currentSrc === '/little-nest-cloud-banner.webp' && (
+                  <source
+                    media="(max-width: 640px)"
+                    srcSet="/little-nest-cloud-banner-600.webp"
+                    type="image/webp"
+                  />
+                )}
+                <img
+                  src={currentSrc}
+                  alt={alt}
+                  width={840}
+                  height={470}
+                  fetchPriority="high"
+                  decoding="async"
+                  onError={handleImageError}
+                  className="w-full h-full object-contain"
+                />
+              </picture>
             </div>
           )}
 

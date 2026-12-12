@@ -161,17 +161,19 @@ export default function App() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
+    let attempts = 0;
     const scrollToTarget = () => {
       const element = document.getElementById(id);
       if (element) {
         element.scrollIntoView({ behavior: 'smooth' });
-        return true;
+        return;
       }
-      return false;
+      if (attempts < 15) {
+        attempts += 1;
+        window.setTimeout(scrollToTarget, 100);
+      }
     };
-    if (!scrollToTarget()) {
-      window.setTimeout(scrollToTarget, 120);
-    }
+    scrollToTarget();
   };
 
   return (
