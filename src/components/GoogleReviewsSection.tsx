@@ -44,7 +44,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
         {/* Top Rating Summary Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
           <div className="max-w-2xl">
-            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-extrabold uppercase tracking-widest text-stone-500 mb-3">
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-extrabold uppercase tracking-widest text-stone-700 mb-3">
               <span className="inline-flex items-center gap-1.5 text-[#1E3A8A]">
                 <GoogleGIcon className="w-4 h-4" />
                 <span>Verified Google Reviews</span>
@@ -122,7 +122,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                       </div>
                       {review.isLocalGuide && (
                         <span
-                          className="absolute -bottom-0.5 -right-0.5 w-5 h-5 rounded-full bg-amber-400 border-2 border-white text-[10px] flex items-center justify-center text-white font-black shadow-2xs"
+                          className="absolute -bottom-0.5 -right-0.5 w-5 h-5 rounded-full bg-amber-700 border-2 border-white text-[10px] flex items-center justify-center text-white font-black shadow-2xs"
                           title="Google Local Guide"
                         >
                           ★
@@ -134,7 +134,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                       <h3 className="font-bold text-base text-stone-950 leading-snug">
                         {review.reviewerName}
                       </h3>
-                      <div className="text-xs font-medium text-stone-500 flex flex-wrap items-center gap-x-1.5 mt-0.5">
+                      <div className="text-xs font-medium text-stone-600 flex flex-wrap items-center gap-x-1.5 mt-0.5">
                         {review.badgeText && <span>{review.badgeText}</span>}
                         {review.badgeText && <span aria-hidden="true">·</span>}
                         <span>{review.timeAgo}</span>
@@ -172,10 +172,10 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
 
               {/* Card Footer */}
               <div className="pt-4 border-t border-stone-100 flex items-center justify-between gap-3 text-xs">
-                <span className="font-semibold text-stone-500">
+                <span className="font-semibold text-stone-600">
                   Verified Google Maps Review
                 </span>
-                <span className="font-bold text-amber-700">
+                <span className="font-bold text-amber-800">
                   5.0 ★ Rating
                 </span>
               </div>

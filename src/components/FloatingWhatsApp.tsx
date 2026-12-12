@@ -53,8 +53,9 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenApply,
               </div>
             </div>
             <button
+              type="button"
               onClick={() => setIsOpen(false)}
-              className="p-1.5 rounded-full text-stone-400 hover:text-stone-700 hover:bg-stone-100"
+              className="p-1.5 rounded-full text-stone-600 hover:text-stone-900 hover:bg-stone-100"
               aria-label="Close"
             >
               <X className="w-4 h-4" />

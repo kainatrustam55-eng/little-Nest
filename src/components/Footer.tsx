@@ -16,7 +16,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
   return (
     <footer className="relative bg-gradient-to-b from-[#FFF1F2] via-[#FEF3C7]/80 via-[#F0FDF4]/90 via-[#E0F2FE]/90 to-[#F5F3FF] text-stone-800 overflow-hidden">
       {/* 1. TOP VIBRANT RAINBOW ACCENT STRIP (Matching top of page) */}
-      <div className="h-2.5 w-full bg-gradient-to-r from-rose-500 via-amber-400 via-emerald-400 via-sky-400 to-purple-500 animate-rainbow-shimmer shadow-sm" />
+      <div className="h-2.5 w-full bg-gradient-to-r from-rose-500 via-amber-400 via-emerald-500 via-sky-500 to-purple-500 shadow-sm" />
 
       {/* Top Scalloped Cloud Wave Transition */}
       <div className="w-full overflow-hidden leading-none pointer-events-none -mt-0.5">
@@ -154,7 +154,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
             {/* Social Media Channels (Instagram & Facebook) */}
             <div className="pt-2 border-t border-rose-200/80">
-              <div className="text-[11px] font-bold text-stone-500 uppercase tracking-wider mb-2 flex items-center gap-1.5">
+              <div className="text-[11px] font-bold text-stone-700 uppercase tracking-wider mb-2 flex items-center gap-1.5">
                 <span>Follow Our Daily Classroom Moments</span>
                 <span>📸</span>
               </div>
@@ -163,7 +163,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                   href={SCHOOL_INFO.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2 rounded-full font-child font-bold text-xs text-white bg-gradient-to-r from-purple-600 via-rose-500 to-amber-500 hover:from-purple-700 hover:to-amber-600 transition-all shadow-md shadow-rose-200/50 flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
+                  className="px-4 py-2 rounded-full font-child font-bold text-xs text-white bg-gradient-to-r from-purple-700 via-rose-700 to-amber-700 hover:from-purple-800 hover:to-amber-800 transition-all shadow-md shadow-rose-200/50 flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
                   title="Follow Little Nest on Instagram"
                 >
                   <Instagram className="w-4 h-4" />
@@ -173,7 +173,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                   href={SCHOOL_INFO.facebookUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-4 py-2 rounded-full font-child font-bold text-xs text-white bg-[#1877F2] hover:bg-[#166fe5] transition-all shadow-md shadow-blue-200/50 flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
+                  className="px-4 py-2 rounded-full font-child font-bold text-xs text-white bg-[#1558B0] hover:bg-[#10468C] transition-all shadow-md shadow-blue-200/50 flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
                   title="Follow Little Nest on Facebook"
                 >
                   <Facebook className="w-4 h-4" />
@@ -214,14 +214,15 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
               {/* Phone with Rose Pink Filling */}
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-rose-100/90 border-2 border-rose-300 text-rose-950 shadow-2xs">
-                <div className="w-7 h-7 rounded-xl bg-rose-500 text-white flex items-center justify-center shrink-0 shadow-xs">
+                <div className="w-7 h-7 rounded-xl bg-rose-700 text-white flex items-center justify-center shrink-0 shadow-xs">
                   <Phone className="w-4 h-4" />
                 </div>
                 <div>
                   <div className="font-child font-black text-rose-900 text-xs uppercase tracking-wider">Direct Phone Call</div>
                   <a
                     href={`tel:${SCHOOL_INFO.phone}`}
-                    className="font-black text-rose-800 hover:underline text-sm"
+                    aria-label={`Call ${SCHOOL_INFO.phoneFormatted}`}
+                    className="font-black text-rose-900 hover:underline text-sm"
                   >
                     {SCHOOL_INFO.phoneFormatted}
                   </a>
@@ -230,7 +231,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
               {/* WhatsApp with Emerald Green Filling */}
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-emerald-100/90 border-2 border-emerald-300 text-emerald-950 shadow-2xs">
-                <div className="w-7 h-7 rounded-xl bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-xs">
+                <div className="w-7 h-7 rounded-xl bg-emerald-700 text-white flex items-center justify-center shrink-0 shadow-xs">
                   <MessageCircle className="w-4 h-4" />
                 </div>
                 <div>
@@ -239,7 +240,8 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                     href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-black text-emerald-800 hover:underline text-sm"
+                    aria-label="Message Little Nest on WhatsApp (+92 344 0555262)"
+                    className="font-black text-emerald-900 hover:underline text-sm"
                   >
                     +92 344 0555262
                   </a>
@@ -248,14 +250,14 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
               {/* Email with Purple / Indigo Filling */}
               <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-purple-100/90 border-2 border-purple-300 text-purple-950 shadow-2xs">
-                <div className="w-7 h-7 rounded-xl bg-purple-600 text-white flex items-center justify-center shrink-0 shadow-xs">
+                <div className="w-7 h-7 rounded-xl bg-purple-700 text-white flex items-center justify-center shrink-0 shadow-xs">
                   <Mail className="w-4 h-4" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="font-child font-black text-purple-900 text-xs uppercase tracking-wider">Official Email</div>
                   <a
                     href={`mailto:${SCHOOL_INFO.email}`}
-                    className="font-black text-purple-800 hover:underline text-xs sm:text-sm truncate block"
+                    className="font-black text-purple-900 hover:underline text-xs sm:text-sm truncate block"
                   >
                     {SCHOOL_INFO.email}
                   </a>
@@ -264,15 +266,15 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
               {/* Timings with Sunny Amber Filling */}
               <div className="flex items-start gap-2.5 p-3 rounded-2xl bg-amber-100/90 border-2 border-amber-300 text-amber-950 shadow-2xs">
-                <div className="w-7 h-7 rounded-xl bg-amber-500 text-white flex items-center justify-center shrink-0 shadow-xs mt-0.5">
+                <div className="w-7 h-7 rounded-xl bg-amber-700 text-white flex items-center justify-center shrink-0 shadow-xs mt-0.5">
                   <Clock className="w-4 h-4" />
                 </div>
                 <div>
                   <div className="font-child font-black text-amber-900 text-xs uppercase tracking-wider">Campus Timings</div>
-                  <div className="font-bold text-stone-800">
+                  <div className="font-bold text-stone-900">
                     Class: {SCHOOL_INFO.academicTimings} (Mon–Fri)
                   </div>
-                  <div className="text-[11px] text-stone-600 font-medium">
+                  <div className="text-[11px] text-stone-800 font-medium">
                     Tours/Office: {SCHOOL_INFO.officeHours} (Mon–Fri)
                   </div>
                 </div>
@@ -284,7 +286,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                 href={`https://maps.google.com/?q=${encodeURIComponent(SCHOOL_INFO.address)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full py-3 px-4 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-indigo-600 via-sky-600 to-cyan-600 hover:from-indigo-700 hover:to-cyan-700 transition-all flex items-center justify-center gap-2 shadow-md shadow-sky-300/50 hover:scale-102 cursor-pointer"
+                className="w-full py-3 px-4 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-indigo-700 via-sky-700 to-cyan-800 hover:from-indigo-800 hover:to-cyan-900 transition-all flex items-center justify-center gap-2 shadow-md shadow-sky-300/50 hover:scale-102 cursor-pointer"
               >
                 <span>🗺️ Open in Google Maps</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -294,7 +296,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
         </div>
 
         {/* 4. VIBRANT SHIMMERING RAINBOW ACCENT STRIP */}
-        <div className="my-6 h-3 w-full rounded-full bg-gradient-to-r from-rose-500 via-amber-400 via-emerald-400 via-sky-400 to-purple-500 shadow-md animate-rainbow-shimmer" />
+        <div className="my-6 h-3 w-full rounded-full bg-gradient-to-r from-rose-500 via-amber-400 via-emerald-500 via-sky-500 to-purple-500 shadow-md" />
 
         {/* 5. BOTTOM COPYRIGHT & BACK TO TOP IN RAINBOW PILL CONTAINER */}
         <div className="p-4 sm:p-5 rounded-3xl bg-white/95 backdrop-blur-md border-2 border-pink-200 shadow-md flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-bold text-stone-700">
@@ -305,7 +307,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                 href={SCHOOL_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-7 h-7 rounded-full bg-gradient-to-tr from-purple-600 via-rose-500 to-amber-500 text-white flex items-center justify-center hover:scale-110 transition-transform shadow-xs"
+                className="w-7 h-7 rounded-full bg-gradient-to-tr from-purple-700 via-rose-700 to-amber-700 text-white flex items-center justify-center hover:scale-110 transition-transform shadow-xs"
                 title="Follow on Instagram"
                 aria-label="Instagram"
               >
@@ -315,7 +317,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                 href={SCHOOL_INFO.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-7 h-7 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-xs"
+                className="w-7 h-7 rounded-full bg-[#1558B0] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-xs"
                 title="Follow on Facebook"
                 aria-label="Facebook"
               >
@@ -336,11 +338,12 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1.5 text-stone-700 font-bold">
-              Made with <Heart className="w-4 h-4 text-rose-500 fill-rose-500 inline animate-pulse" /> for Little Learners
+              Made with <Heart className="w-4 h-4 text-rose-600 fill-rose-600 inline animate-pulse" /> for Little Learners
             </span>
             <button
+              type="button"
               onClick={scrollToTop}
-              className="p-2.5 rounded-full bg-gradient-to-r from-rose-500 to-pink-500 hover:from-rose-600 hover:to-pink-600 text-white shadow-md shadow-rose-300/50 transition-all hover:scale-110 active:scale-95 cursor-pointer flex items-center gap-1"
+              className="p-2.5 rounded-full bg-gradient-to-r from-rose-700 to-pink-700 hover:from-rose-800 hover:to-pink-800 text-white shadow-md shadow-rose-300/50 transition-all hover:scale-110 active:scale-95 cursor-pointer flex items-center gap-1"
               aria-label="Scroll to top"
               title="Back to Top"
             >

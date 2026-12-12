@@ -27,7 +27,7 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
         badgeText: 'text-white',
         borderHover: 'hover:border-sky-400',
         tagBg: 'bg-sky-100/70 text-sky-950 border-2 border-sky-200',
-        btnBg: 'bg-gradient-to-r from-sky-600 to-cyan-700 hover:from-sky-700 hover:to-cyan-800 text-white shadow-md shadow-sky-300/40',
+        btnBg: 'bg-gradient-to-r from-sky-700 to-cyan-800 hover:from-sky-800 hover:to-cyan-900 text-white shadow-md shadow-sky-300/40',
         icon: '🧸',
       };
     }
@@ -35,11 +35,11 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
       return {
         cardBg: 'bg-gradient-to-b from-rose-50/80 to-white',
         cardBorder: 'border-2 border-rose-300 hover:border-rose-400 shadow-lg shadow-rose-100/60',
-        badgeBg: 'bg-gradient-to-r from-rose-600 to-pink-700',
+        badgeBg: 'bg-gradient-to-r from-rose-700 to-pink-800',
         badgeText: 'text-white',
         borderHover: 'hover:border-rose-400',
         tagBg: 'bg-rose-100/70 text-rose-950 border-2 border-rose-200',
-        btnBg: 'bg-gradient-to-r from-rose-600 to-pink-700 hover:from-rose-700 hover:to-pink-800 text-white shadow-md shadow-rose-300/40',
+        btnBg: 'bg-gradient-to-r from-rose-700 to-pink-800 hover:from-rose-800 hover:to-pink-900 text-white shadow-md shadow-rose-300/40',
         icon: '🎨',
       };
     }
@@ -100,6 +100,8 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
                   <img
                     src={cardImg}
                     alt={`Montessori ${program.name} at Little Nest in Sector I-14/3 Islamabad (${program.age})`}
+                    width={640}
+                    height={400}
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                     loading="lazy"

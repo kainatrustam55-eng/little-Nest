@@ -75,7 +75,7 @@ export const BookVisitSection: React.FC = () => {
                   href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}?text=Assalam-o-Alaikum!%20I%20have%20booked%20a%20visit%20for%20${encodeURIComponent(parentName)}%20on%20${encodeURIComponent(preferredDate)}.`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-6 py-3 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 shadow-lg shadow-emerald-200 transition-all flex items-center gap-1.5 cursor-pointer hover:scale-105"
+                  className="px-6 py-3 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-emerald-700 to-teal-800 hover:from-emerald-800 hover:to-teal-900 shadow-lg shadow-emerald-200 transition-all flex items-center gap-1.5 cursor-pointer hover:scale-105"
                 >
                   <MessageCircle className="w-4 h-4" />
                   <span>Confirm on WhatsApp</span>

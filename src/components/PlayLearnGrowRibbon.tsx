@@ -67,8 +67,9 @@ export const PlayLearnGrowRibbon: React.FC<PlayLearnGrowRibbonProps> = ({
             className="group relative p-3 sm:p-4 rounded-3xl bg-white border-2 border-stone-100 hover:border-transparent transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl shadow-md text-center flex flex-col items-center justify-center cursor-pointer overflow-hidden"
           >
             {/* Soft gradient background glow on hover */}
-            <div
-              className={`absolute inset-0 bg-gradient-to-br ${item.bgGrad} opacity-0 group-hover:opacity-10 transition-opacity duration-300`}
+            <span
+              aria-hidden="true"
+              className={`block absolute inset-0 bg-gradient-to-br ${item.bgGrad} opacity-0 group-hover:opacity-10 transition-opacity duration-300`}
             />
 
             <span className="text-2xl sm:text-3xl mb-1 transform group-hover:scale-125 group-hover:rotate-6 transition-transform duration-300 animate-bounce-gentle">
@@ -81,7 +82,7 @@ export const PlayLearnGrowRibbon: React.FC<PlayLearnGrowRibbonProps> = ({
               {item.word}
             </span>
 
-            <span className="text-[10px] font-bold text-stone-500 mt-0.5">
+            <span className="text-[10px] font-bold text-stone-700 mt-0.5">
               {item.subtitle}
             </span>
           </button>

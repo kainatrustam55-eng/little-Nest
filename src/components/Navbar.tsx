@@ -20,18 +20,19 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
   return (
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-sm">
       {/* Vibrant Rainbow Accent Bar (Kids Edition) */}
-      <div className="h-1.5 w-full bg-gradient-to-r from-rose-400 via-amber-400 via-emerald-400 via-sky-400 to-purple-400 animate-rainbow-shimmer" />
+      <div className="h-1.5 w-full bg-gradient-to-r from-rose-500 via-amber-400 via-emerald-500 via-sky-500 to-purple-500" />
 
       {/* Top Header Bar (Like in reference design: Logo on left, Call Us & Book a Visit on right) */}
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-2 flex items-center justify-between gap-4">
         {/* Brand Logo & Cute Kindergarten Tagline */}
         <button
+          type="button"
           onClick={() => handleNavClick('top')}
           className="flex items-center gap-3 text-left group focus:outline-hidden cursor-pointer"
           id="brand-logo-btn"
         >
-          <div className="relative shrink-0">
-            <div className="w-20 h-[45px] sm:w-24 sm:h-[54px] rounded-2xl bg-[#FDF8EC] border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
+          <span className="relative shrink-0 block">
+            <span className="w-20 h-[45px] sm:w-24 sm:h-[54px] rounded-2xl bg-[#FDF8EC] border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
               <img
                 src="/little-nest-org-logo.webp"
                 alt="Little Nest Montessori School - Best Preschool in Sector I-14/3 Islamabad"
@@ -48,23 +49,23 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
                   }
                 }}
               />
-            </div>
+            </span>
             <span className="absolute -bottom-1 -right-1 text-xs sm:text-sm animate-bounce pointer-events-none" aria-hidden="true">
               ☀️
             </span>
-          </div>
+          </span>
 
-          <div>
-            <div className="flex items-center gap-1.5">
+          <span className="block">
+            <span className="flex items-center gap-1.5">
               <span className="font-child text-xl sm:text-2xl font-black tracking-tight text-[#1E3A8A]">
                 LITTLE <span className="text-[#E11D48]">NEST</span>
               </span>
-            </div>
-            <div className="text-[11px] font-bold text-amber-800 flex items-center gap-1 leading-none">
+            </span>
+            <span className="text-[11px] font-bold text-amber-800 flex items-center gap-1 leading-none">
               <span>Where Little Minds Grow</span>
               <Heart className="w-3 h-3 text-rose-600 fill-rose-600 inline" aria-hidden="true" />
-            </div>
-          </div>
+            </span>
+          </span>
         </button>
 
         {/* Right Actions: Call Us (Green) + Book a Visit (Red) + Apply Now (Blue) + Socials */}
@@ -103,7 +104,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
               href={SCHOOL_INFO.instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-8 h-8 rounded-full bg-gradient-to-tr from-amber-500 via-rose-500 to-purple-600 text-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all shadow-xs"
+              className="w-8 h-8 rounded-full bg-gradient-to-tr from-amber-700 via-rose-700 to-purple-700 text-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all shadow-xs"
               title="Follow Little Nest on Instagram (@littlenestmontessori55)"
               aria-label="Instagram"
             >
@@ -113,7 +114,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
               href={SCHOOL_INFO.facebookUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="w-8 h-8 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all shadow-xs"
+              className="w-8 h-8 rounded-full bg-[#1558B0] text-white flex items-center justify-center hover:scale-110 active:scale-95 transition-all shadow-xs"
               title="Follow Little Nest on Facebook"
               aria-label="Facebook"
             >
@@ -152,10 +153,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
       {/* Primary Navigation Ribbon (Matching the rounded white card with icons in reference image) */}
       <div className="hidden md:block bg-gradient-to-r from-sky-50/80 via-white to-sky-50/80 border-t border-sky-100/80 py-1.5">
-        <nav className="max-w-6xl mx-auto px-4 flex items-center justify-center gap-4 lg:gap-6 text-xs font-bold text-stone-600">
+        <nav aria-label="Primary navigation" className="max-w-6xl mx-auto px-4 flex items-center justify-center gap-4 lg:gap-6 text-xs font-bold text-stone-700">
           <button
             onClick={() => handleNavClick('top')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">🏠</span>
             <span>HOME</span>
@@ -163,7 +164,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('about')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">👥</span>
             <span>ABOUT US</span>
@@ -171,7 +172,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('programs')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">🧸</span>
             <span>OUR CLASSES</span>
@@ -179,7 +180,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('learning-areas')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">📚</span>
             <span>LEARNING AREAS</span>
@@ -187,7 +188,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('parents')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">⭐</span>
             <span>DAY AT NEST</span>
@@ -195,7 +196,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('growth-journey')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">📏</span>
             <span>WATCH ME GROW</span>
@@ -203,7 +204,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('admissions')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">📝</span>
             <span>ADMISSIONS</span>
@@ -211,7 +212,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('contact')}
-            className="hover:text-sky-600 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
+            className="hover:text-sky-800 transition-colors py-1 flex items-center gap-1 group cursor-pointer"
           >
             <span className="text-sm group-hover:scale-110 transition-transform">📍</span>
             <span>CONTACT</span>
@@ -305,7 +306,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
                 href={SCHOOL_INFO.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="py-2 px-2 rounded-full font-child font-bold text-xs text-white bg-gradient-to-r from-purple-600 via-rose-500 to-amber-500 flex items-center justify-center gap-1 shadow-xs"
+                className="py-2 px-2 rounded-full font-child font-bold text-xs text-white bg-gradient-to-r from-purple-700 via-rose-700 to-amber-700 flex items-center justify-center gap-1 shadow-xs"
               >
                 <Instagram className="w-3.5 h-3.5" />
                 <span className="truncate">Insta</span>
@@ -314,7 +315,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
                 href={SCHOOL_INFO.facebookUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="py-2 px-2 rounded-full font-child font-bold text-xs text-white bg-[#1877F2] flex items-center justify-center gap-1 shadow-xs"
+                className="py-2 px-2 rounded-full font-child font-bold text-xs text-white bg-[#1558B0] flex items-center justify-center gap-1 shadow-xs"
               >
                 <Facebook className="w-3.5 h-3.5" />
                 <span className="truncate">FB</span>
@@ -333,7 +334,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
             <a
               href={`tel:${SCHOOL_INFO.phone}`}
-              className="w-full py-2.5 rounded-full font-child font-bold text-xs text-white bg-emerald-600 flex items-center justify-center gap-1.5 text-center shadow-xs"
+              className="w-full py-2.5 rounded-full font-child font-bold text-xs text-white bg-emerald-700 flex items-center justify-center gap-1.5 text-center shadow-xs"
             >
               <Phone className="w-3.5 h-3.5 text-white" />
               <span>Call Us: {SCHOOL_INFO.phoneFormatted}</span>
@@ -343,7 +344,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
                 setMobileMenuOpen(false);
                 onOpenApply();
               }}
-              className="w-full py-3 rounded-full font-child font-bold text-sm text-white bg-[#F43F5E] shadow-sm text-center"
+              className="w-full py-3 rounded-full font-child font-bold text-sm text-white bg-[#E11D48] shadow-sm text-center"
             >
               Enroll Now / Apply
             </button>
@@ -352,7 +353,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
                 setMobileMenuOpen(false);
                 handleNavClick('book-visit');
               }}
-              className="w-full py-2.5 rounded-full font-child font-bold text-xs text-sky-800 bg-sky-100 text-center"
+              className="w-full py-2.5 rounded-full font-child font-bold text-xs text-sky-900 bg-sky-100 text-center"
             >
               Book a Visit (Sector I-14/3)
             </button>

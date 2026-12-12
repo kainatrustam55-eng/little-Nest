@@ -59,7 +59,15 @@ export const DayAtLittleNestSection: React.FC = () => {
                     {/* Content Card */}
                     <div className="w-full md:w-[calc(50%-2.5rem)]">
                       <div
+                        role="button"
+                        tabIndex={0}
                         onClick={() => setActiveStepIndex(idx)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            setActiveStepIndex(idx);
+                          }
+                        }}
                         className={`p-6 rounded-3xl border-2 transition-all duration-300 cursor-pointer ${
                           isSelected
                             ? 'bg-white border-sky-400 shadow-2xl ring-4 ring-sky-200/80 scale-[1.02]'

@@ -263,14 +263,14 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                                   : 'bg-stone-50 text-stone-700 border-stone-200 hover:border-sky-300'
                               }`}
                             >
-                              <div className="text-xs font-bold leading-tight">{shortLabel}</div>
-                              <div
-                                className={`text-[10px] mt-0.5 ${
-                                  active ? 'text-sky-100' : 'text-stone-500'
+                              <span className="block text-xs font-bold leading-tight">{shortLabel}</span>
+                              <span
+                                className={`block text-[10px] mt-0.5 ${
+                                  active ? 'text-sky-100' : 'text-stone-600'
                                 }`}
                               >
                                 {ageHint}
-                              </div>
+                              </span>
                             </button>
                           );
                         }

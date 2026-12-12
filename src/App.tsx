@@ -2,17 +2,39 @@ import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeroBanner } from './components/HeroBanner';
 import { WhyLittleNest } from './components/WhyLittleNest';
-import { ProgramsSection } from './components/ProgramsSection';
-import { LearningAreasSection } from './components/LearningAreasSection';
-import { DayAtLittleNestSection } from './components/DayAtLittleNestSection';
-import { WatchMeGrowSection } from './components/WatchMeGrowSection';
-import { GoogleReviewsSection } from './components/GoogleReviewsSection';
-import { AdmissionSection } from './components/AdmissionSection';
-import { BookVisitSection } from './components/BookVisitSection';
-import { ContactSection } from './components/ContactSection';
-import { FaqSection } from './components/FaqSection';
-import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
+
+const loadProgramsSection = () =>
+  import('./components/ProgramsSection').then((m) => ({ default: m.ProgramsSection }));
+const loadLearningAreasSection = () =>
+  import('./components/LearningAreasSection').then((m) => ({ default: m.LearningAreasSection }));
+const loadDayAtLittleNestSection = () =>
+  import('./components/DayAtLittleNestSection').then((m) => ({ default: m.DayAtLittleNestSection }));
+const loadWatchMeGrowSection = () =>
+  import('./components/WatchMeGrowSection').then((m) => ({ default: m.WatchMeGrowSection }));
+const loadGoogleReviewsSection = () =>
+  import('./components/GoogleReviewsSection').then((m) => ({ default: m.GoogleReviewsSection }));
+const loadAdmissionSection = () =>
+  import('./components/AdmissionSection').then((m) => ({ default: m.AdmissionSection }));
+const loadBookVisitSection = () =>
+  import('./components/BookVisitSection').then((m) => ({ default: m.BookVisitSection }));
+const loadContactSection = () =>
+  import('./components/ContactSection').then((m) => ({ default: m.ContactSection }));
+const loadFaqSection = () =>
+  import('./components/FaqSection').then((m) => ({ default: m.FaqSection }));
+const loadFooter = () =>
+  import('./components/Footer').then((m) => ({ default: m.Footer }));
+
+const ProgramsSection = lazy(loadProgramsSection);
+const LearningAreasSection = lazy(loadLearningAreasSection);
+const DayAtLittleNestSection = lazy(loadDayAtLittleNestSection);
+const WatchMeGrowSection = lazy(loadWatchMeGrowSection);
+const GoogleReviewsSection = lazy(loadGoogleReviewsSection);
+const AdmissionSection = lazy(loadAdmissionSection);
+const BookVisitSection = lazy(loadBookVisitSection);
+const ContactSection = lazy(loadContactSection);
+const FaqSection = lazy(loadFaqSection);
+const Footer = lazy(loadFooter);
 
 const BlogsPage = lazy(() =>
   import('./components/BlogsPage').then((m) => ({ default: m.BlogsPage }))
@@ -49,6 +71,23 @@ export default function App() {
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
+
+  useEffect(() => {
+    const prefetch = () => {
+      void loadProgramsSection();
+      void loadLearningAreasSection();
+      void loadDayAtLittleNestSection();
+      void loadWatchMeGrowSection();
+      void loadGoogleReviewsSection();
+      void loadAdmissionSection();
+      void loadBookVisitSection();
+      void loadContactSection();
+      void loadFaqSection();
+      void loadFooter();
+    };
+    const timer = window.setTimeout(prefetch, 1800);
+    return () => window.clearTimeout(timer);
   }, []);
 
   useEffect(() => {
@@ -148,49 +187,53 @@ export default function App() {
               onScrollTo={handleScrollTo}
             />
 
-            {/* 3. 🧸 Our Classes (Playgroup, Nursery, Kindergarten) */}
-            <ProgramsSection
-              onOpenApply={() => setIsApplyModalOpen(true)}
-            />
+            <Suspense fallback={null}>
+              {/* 3. 🧸 Our Classes (Playgroup, Nursery, Kindergarten) */}
+              <ProgramsSection
+                onOpenApply={() => setIsApplyModalOpen(true)}
+              />
 
-            {/* 4. 📚 Our Learning Areas (9 Experiential Areas) */}
-            <LearningAreasSection />
+              {/* 4. 📚 Our Learning Areas (9 Experiential Areas) */}
+              <LearningAreasSection />
 
-            {/* 5. ⭐ A Day at Little Nest (Interactive Morning Rhythm) */}
-            <DayAtLittleNestSection />
+              {/* 5. ⭐ A Day at Little Nest (Interactive Morning Rhythm) */}
+              <DayAtLittleNestSection />
 
-            {/* 6. 📏 Watch Me Grow (6-Step Developmental Journey) */}
-            <WatchMeGrowSection />
+              {/* 6. 📏 Watch Me Grow (6-Step Developmental Journey) */}
+              <WatchMeGrowSection />
 
-            {/* 6.5. ⭐ Verified 5.0 Google Reviews */}
-            <GoogleReviewsSection
-              onOpenApply={() => setIsApplyModalOpen(true)}
-              onScrollTo={handleScrollTo}
-            />
+              {/* 6.5. ⭐ Verified 5.0 Google Reviews */}
+              <GoogleReviewsSection
+                onOpenApply={() => setIsApplyModalOpen(true)}
+                onScrollTo={handleScrollTo}
+              />
 
-            {/* 7. 📝 Online Admission (Simple: Child Name, Age, Parent Name, Phone, Program) */}
-            <AdmissionSection />
+              {/* 7. 📝 Online Admission (Simple: Child Name, Age, Parent Name, Phone, Program) */}
+              <AdmissionSection />
 
-            {/* 8. 📅 Book a Visit (Preferred Date, Time, Parent Name, Phone) */}
-            <BookVisitSection />
+              {/* 8. 📅 Book a Visit (Preferred Date, Time, Parent Name, Phone) */}
+              <BookVisitSection />
 
-            {/* 9. 📍 Location + Contact (I-14/3 Islamabad Campus, Map, Phones) */}
-            <ContactSection
-              onOpenApply={() => setIsApplyModalOpen(true)}
-              onScrollTo={handleScrollTo}
-            />
+              {/* 9. 📍 Location + Contact (I-14/3 Islamabad Campus, Map, Phones) */}
+              <ContactSection
+                onOpenApply={() => setIsApplyModalOpen(true)}
+                onScrollTo={handleScrollTo}
+              />
 
-            {/* 10. Frequently Asked Questions */}
-            <FaqSection />
+              {/* 10. Frequently Asked Questions */}
+              <FaqSection />
+            </Suspense>
           </>
         )}
       </main>
 
       {/* Footer */}
-      <Footer
-        onScrollTo={handleScrollTo}
-        onOpenApply={() => setIsApplyModalOpen(true)}
-      />
+      <Suspense fallback={null}>
+        <Footer
+          onScrollTo={handleScrollTo}
+          onOpenApply={() => setIsApplyModalOpen(true)}
+        />
+      </Suspense>
 
       {/* Floating Ask Little Nest & Call Action Widget */}
       <FloatingWhatsApp

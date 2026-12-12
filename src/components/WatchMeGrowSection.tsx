@@ -89,7 +89,7 @@ export const WatchMeGrowSection: React.FC = () => {
             {/* Right Details */}
             <div className="space-y-4 text-left">
               <div>
-                <span className="text-xs font-black uppercase tracking-wider text-rose-600 block mb-1">
+                <span className="text-xs font-black uppercase tracking-wider text-rose-700 block mb-1">
                   Pillar: {selectedStage.pillar}
                 </span>
                 <h3 className="font-child text-2xl sm:text-3xl font-black text-[#1E3A8A]">

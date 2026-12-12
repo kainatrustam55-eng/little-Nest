@@ -39,7 +39,15 @@ export const LearningAreasSection: React.FC = () => {
           {LEARNING_AREAS.map((area) => (
             <div
               key={area.id}
+              role="button"
+              tabIndex={0}
               onClick={() => setSelectedArea(area)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  setSelectedArea(area);
+                }
+              }}
               className={`p-6 rounded-3xl border-2 ${area.borderColor} ${area.lightBg} cursor-pointer transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 group flex flex-col justify-between shadow-md relative overflow-hidden`}
               id={`learning-area-${area.id}`}
             >

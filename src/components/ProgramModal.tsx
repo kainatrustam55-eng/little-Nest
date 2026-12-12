@@ -24,7 +24,7 @@ export const ProgramModal: React.FC<ProgramModalProps> = ({ program, onClose, on
       <div className="bg-[#FFFDF9] rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-amber-200/80 relative max-h-[90vh] overflow-y-auto">
         <button
           onClick={onClose}
-          className="absolute top-4 right-4 p-2 rounded-full text-stone-400 hover:text-stone-700 hover:bg-amber-100/50 transition-colors"
+          className="absolute top-4 right-4 p-2 rounded-full text-stone-600 hover:text-stone-900 hover:bg-amber-100/50 transition-colors"
           aria-label="Close program details"
         >
           <X className="w-5 h-5" />
@@ -107,7 +107,7 @@ export const ProgramModal: React.FC<ProgramModalProps> = ({ program, onClose, on
 
         {/* Footer Actions */}
         <div className="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-amber-900/10">
-          <span className="text-xs text-stone-500">
+          <span className="text-xs text-stone-700">
             Timings: Monday – Friday, 8:30 AM – 12:00 PM
           </span>
           <div className="flex items-center gap-2">

@@ -70,12 +70,13 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
       {/* CLOUD STRUCTURE FRAME CONTAINER */}
       <div className="relative group">
         {/* 1. LAYER BEHIND: Cute Smiling Sun peeking behind top-right of cloud */}
-        <div className="absolute -top-7 sm:-top-10 right-8 sm:right-16 z-0 pointer-events-none transition-transform duration-500 group-hover:scale-110 group-hover:-translate-y-1">
+        <div className="absolute -top-7 sm:-top-10 right-8 sm:right-16 z-0 pointer-events-none transition-transform duration-500 group-hover:scale-110 group-hover:-translate-y-1" aria-hidden="true">
           <div className="relative w-20 h-20 sm:w-28 sm:h-28 flex items-center justify-center">
             {/* Spinning Golden Sun Rays */}
             <svg
               viewBox="0 0 100 100"
-              className="w-full h-full animate-spin-slow text-amber-400 opacity-90 drop-shadow-md"
+              aria-hidden="true"
+              className="w-full h-full animate-spin-slow text-amber-400 opacity-90"
             >
               {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((deg) => (
                 <line
@@ -107,8 +108,8 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
         </div>
 
         {/* 2. LAYER BEHIND: Cute Pastel Rainbow Arch peeking behind top-left of cloud */}
-        <div className="absolute -top-6 sm:-top-8 left-6 sm:left-14 z-0 pointer-events-none opacity-95">
-          <svg viewBox="0 0 160 90" className="w-28 sm:w-40 h-16 sm:h-24 drop-shadow-xs">
+        <div className="absolute -top-6 sm:-top-8 left-6 sm:left-14 z-0 pointer-events-none opacity-95" aria-hidden="true">
+          <svg viewBox="0 0 160 90" aria-hidden="true" className="w-28 sm:w-40 h-16 sm:h-24">
             {/* Rainbow Arcs */}
             <path d="M 10,85 A 70,70 0 0,1 150,85" fill="none" stroke="#FB7185" strokeWidth="8" strokeLinecap="round" />
             <path d="M 20,85 A 60,60 0 0,1 140,85" fill="none" stroke="#FBBF24" strokeWidth="8" strokeLinecap="round" />
@@ -135,7 +136,9 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
           {/* Cloud SVG Canvas */}
           <svg
             viewBox="0 0 1000 560"
-            className="w-full h-auto overflow-visible filter drop-shadow-[0_20px_35px_rgba(2,132,199,0.22)] drop-shadow-[0_8px_16px_rgba(244,63,94,0.1)]"
+            role="img"
+            aria-label={alt}
+            className="w-full h-auto overflow-visible"
           >
             <defs>
               {/* Inset ClipPath for the Picture */}
@@ -156,11 +159,6 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
                 <stop offset="50%" stopColor="#FFFFFF" stopOpacity="1" />
                 <stop offset="100%" stopColor="#FCE7F3" stopOpacity="0.8" />
               </linearGradient>
-
-              {/* Soft Inner Shadow */}
-              <filter id="softCloudDepth" x="-10%" y="-10%" width="120%" height="120%">
-                <feDropShadow dx="0" dy="4" stdDeviation="6" floodColor="#0369A1" floodOpacity="0.12" />
-              </filter>
             </defs>
 
             {/* Base Cloud Silhouette (Thick White Fluffy Cloud Rim) */}
@@ -169,7 +167,6 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
               fill="url(#cloudRimGradient)"
               stroke="#BAE6FD"
               strokeWidth="6"
-              filter="url(#softCloudDepth)"
             />
 
             {/* Decorative Cloud Puffs (Overlay circles for extra 3D pillowy fluffiness) */}

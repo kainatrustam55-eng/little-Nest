@@ -16,7 +16,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
       {/* 1. TOP OF WEBSITE: Cloud-like Structure Frame for Top Picture */}
       <div className="pt-2 pb-0 px-2 sm:px-6 max-w-6xl mx-auto">
         <CloudPictureFrame
-          imageSrc={SCHOOL_IMAGES.logoBanner}
+          imageSrc="/little-nest-cloud-banner.webp"
           fallbackSrc={SCHOOL_IMAGES.logoBannerFallback}
           alt="Little Nest Montessori campus banner in Sector I-14/3 Islamabad"
           onOpenApply={onOpenApply}
@@ -113,10 +113,10 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 <button
                   type="button"
                   onClick={() => onScrollTo('reviews')}
-                  className="flex items-center gap-1.5 text-[#1E3A8A] hover:text-[#F43F5E] transition-colors cursor-pointer"
+                  className="flex items-center gap-1.5 text-[#1E3A8A] hover:text-[#BE123C] transition-colors cursor-pointer"
                 >
                   <Star className="w-4 h-4 text-[#FBBC05] fill-[#FBBC05] shrink-0" />
-                  <span className="underline decoration-amber-300 underline-offset-4 font-bold">5.0 Google Reviews</span>
+                  <span className="underline decoration-amber-400 underline-offset-4 font-bold">5.0 Google Reviews</span>
                 </button>
               </div>
             </div>
@@ -136,6 +136,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 <div className="aspect-[3/4] w-full overflow-hidden bg-amber-50 relative">
                   <img
                     src="/little-nest-classroom-shapes.webp"
+                    srcSet="/little-nest-classroom-shapes-540.webp 480w, /little-nest-classroom-shapes.webp 700w"
+                    sizes="(max-width: 640px) 92vw, 384px"
                     alt="Little Nest Montessori School preschool students learning with shape puzzles and workbooks in Sector I-14/3, Islamabad"
                     width={700}
                     height={933}
@@ -202,6 +204,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   <img
                     src={SCHOOL_IMAGES.learningActivity}
                     alt="Play & Learn Montessori sensorial activities at Little Nest Montessori Islamabad"
+                    width={96}
+                    height={96}
                     className="w-full h-full object-cover group-hover:scale-115 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                     loading="lazy"
@@ -241,6 +245,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   <img
                     src={SCHOOL_IMAGES.outdoorPlay}
                     alt="Growing Together in outdoor play and social development at Little Nest I-14 Islamabad"
+                    width={96}
+                    height={96}
                     className="w-full h-full object-cover group-hover:scale-115 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                     loading="lazy"
@@ -280,6 +286,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   <img
                     src={SCHOOL_IMAGES.artCreative}
                     alt="Smart Start phonics and early mathematics at Little Nest Montessori Islamabad"
+                    width={96}
+                    height={96}
                     className="w-full h-full object-cover group-hover:scale-115 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                     loading="lazy"
@@ -319,6 +327,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   <img
                     src={SCHOOL_IMAGES.learningActivity}
                     alt="Safe and caring Montessori early learning environment in Sector I-14/3 Islamabad"
+                    width={96}
+                    height={96}
                     className="w-full h-full object-cover group-hover:scale-115 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                     loading="lazy"
@@ -346,9 +356,9 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               {/* Left label */}
               <div className="text-center lg:text-left shrink-0">
                 <div className="font-child text-xl font-black text-[#1E3A8A]">
-                  Why <span className="text-[#F43F5E]">Choose Us</span>
+                  Why <span className="text-[#BE123C]">Choose Us</span>
                 </div>
-                <div className="text-[11px] text-stone-500 font-medium">
+                <div className="text-[11px] text-stone-700 font-medium">
                   Parents trust Little Nest in Islamabad
                 </div>
               </div>
@@ -362,7 +372,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   </div>
                   <div>
                     <div className="text-xs font-black text-stone-800">Experienced Teachers</div>
-                    <div className="text-[10px] text-stone-500">Caring Guides</div>
+                    <div className="text-[10px] text-stone-700">Caring Guides</div>
                   </div>
                 </div>
 
@@ -373,7 +383,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   </div>
                   <div>
                     <div className="text-xs font-black text-stone-800">Safe & Secure</div>
-                    <div className="text-[10px] text-stone-500">Child-Proofed</div>
+                    <div className="text-[10px] text-stone-700">Child-Proofed</div>
                   </div>
                 </div>
 
@@ -384,7 +394,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   </div>
                   <div>
                     <div className="text-xs font-black text-stone-800">Creative Learning</div>
-                    <div className="text-[10px] text-stone-500">Sensory & Art</div>
+                    <div className="text-[10px] text-stone-700">Sensory & Art</div>
                   </div>
                 </div>
 
@@ -395,7 +405,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   </div>
                   <div>
                     <div className="text-xs font-black text-stone-800">Trusted by Parents</div>
-                    <div className="text-[10px] text-stone-500">Montessori Way</div>
+                    <div className="text-[10px] text-stone-700">Montessori Way</div>
                   </div>
                 </div>
               </div>

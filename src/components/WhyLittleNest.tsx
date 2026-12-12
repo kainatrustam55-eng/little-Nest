@@ -86,11 +86,13 @@ export const WhyLittleNest: React.FC<WhyLittleNestProps> = ({ onOpenApply, onScr
               <img
                 src={SCHOOL_IMAGES.outdoorPlay}
                 alt="Montessori preschool children enjoying outdoor play at Little Nest in Sector I-14/3 Islamabad"
+                width={640}
+                height={800}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 referrerPolicy="no-referrer"
                 loading="lazy"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent flex flex-col justify-end p-6 text-white">
+              <div className="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/35 to-transparent flex flex-col justify-end p-6 text-white">
                 <span className="font-child text-xs font-black text-amber-300 uppercase tracking-wider mb-1 flex items-center gap-1">
                   <span>✨</span>
                   <span>Joyful Childhood</span>

@@ -66,8 +66,11 @@ export const AdmissionSection: React.FC<AdmissionSectionProps> = ({ initialProgr
               <img
                 src={SCHOOL_IMAGES.artCreative}
                 alt="Pakistani children exploring art at Little Nest"
+                width={640}
+                height={480}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 referrerPolicy="no-referrer"
+                loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-stone-900/70 via-transparent to-transparent flex items-end p-4">
                 <span className="text-xs font-bold text-white flex items-center gap-1.5">
@@ -121,7 +124,7 @@ export const AdmissionSection: React.FC<AdmissionSectionProps> = ({ initialProgr
                       setParentName('');
                       setPhone('');
                     }}
-                    className="px-6 py-2.5 rounded-full font-child font-bold text-xs text-white bg-sky-600 hover:bg-sky-700 transition-colors cursor-pointer"
+                    className="px-6 py-2.5 rounded-full font-child font-bold text-xs text-white bg-sky-700 hover:bg-sky-800 transition-colors cursor-pointer"
                   >
                     Submit Another Application
                   </button>
