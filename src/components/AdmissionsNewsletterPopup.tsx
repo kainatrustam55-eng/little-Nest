@@ -39,7 +39,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
 
     const timer = window.setTimeout(() => {
       setIsOpen(true);
-    }, 2200);
+    }, 5500);
 
     return () => window.clearTimeout(timer);
   }, [isMainPage]);

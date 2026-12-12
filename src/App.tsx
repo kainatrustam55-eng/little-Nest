@@ -1,9 +1,10 @@
 import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeroBanner } from './components/HeroBanner';
-import { WhyLittleNest } from './components/WhyLittleNest';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
+const loadWhyLittleNest = () =>
+  import('./components/WhyLittleNest').then((m) => ({ default: m.WhyLittleNest }));
 const loadProgramsSection = () =>
   import('./components/ProgramsSection').then((m) => ({ default: m.ProgramsSection }));
 const loadLearningAreasSection = () =>
@@ -25,6 +26,7 @@ const loadFaqSection = () =>
 const loadFooter = () =>
   import('./components/Footer').then((m) => ({ default: m.Footer }));
 
+const WhyLittleNest = lazy(loadWhyLittleNest);
 const ProgramsSection = lazy(loadProgramsSection);
 const LearningAreasSection = lazy(loadLearningAreasSection);
 const DayAtLittleNestSection = lazy(loadDayAtLittleNestSection);
@@ -51,6 +53,9 @@ const AdmissionsNewsletterPopup = lazy(() =>
 type AppPage = 'home' | 'blogs';
 
 function getPageFromLocation(): AppPage {
+  if (typeof window === 'undefined') {
+    return 'home';
+  }
   const path = window.location.pathname.toLowerCase();
   const hash = window.location.hash.toLowerCase();
   if (path === '/blogs' || path.startsWith('/blogs/') || hash === '#blogs') {
@@ -62,6 +67,7 @@ function getPageFromLocation(): AppPage {
 export default function App() {
   const [isApplyModalOpen, setIsApplyModalOpen] = useState(false);
   const [currentPage, setCurrentPage] = useState<AppPage>(() => getPageFromLocation());
+  const [showBelowFold, setShowBelowFold] = useState(false);
 
   useEffect(() => {
     const handlePopState = () => {
@@ -74,20 +80,23 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const prefetch = () => {
-      void loadProgramsSection();
-      void loadLearningAreasSection();
-      void loadDayAtLittleNestSection();
-      void loadWatchMeGrowSection();
-      void loadGoogleReviewsSection();
-      void loadAdmissionSection();
-      void loadBookVisitSection();
-      void loadContactSection();
-      void loadFaqSection();
-      void loadFooter();
+    let activated = false;
+    const reveal = () => {
+      if (activated) return;
+      activated = true;
+      setShowBelowFold(true);
     };
-    const timer = window.setTimeout(prefetch, 1800);
-    return () => window.clearTimeout(timer);
+
+    const events: Array<keyof WindowEventMap> = ['scroll', 'pointerdown', 'touchstart', 'keydown'];
+    events.forEach((evt) => {
+      window.addEventListener(evt, reveal, { once: true, passive: true });
+    });
+
+    const timer = window.setTimeout(reveal, 120);
+    return () => {
+      window.clearTimeout(timer);
+      events.forEach((evt) => window.removeEventListener(evt, reveal));
+    };
   }, []);
 
   useEffect(() => {
@@ -132,6 +141,7 @@ export default function App() {
 
     if (currentPage !== 'home') {
       setCurrentPage('home');
+      setShowBelowFold(true);
       window.history.pushState({}, '', '/');
       if (id === 'top') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -146,18 +156,29 @@ export default function App() {
       return;
     }
 
+    setShowBelowFold(true);
     if (id === 'top') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+    const scrollToTarget = () => {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+        return true;
+      }
+      return false;
+    };
+    if (!scrollToTarget()) {
+      window.setTimeout(scrollToTarget, 120);
     }
   };
 
   return (
-    <div className="min-h-screen bg-[#FFFDF9] text-stone-900 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-emerald-200 selection:text-emerald-950 flex flex-col antialiased">
+    <div
+      data-prerendered="true"
+      className="min-h-screen bg-[#FFFDF9] text-stone-900 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-emerald-200 selection:text-emerald-950 flex flex-col antialiased"
+    >
       {/* Navigation Header */}
       <Navbar
         onOpenApply={() => setIsApplyModalOpen(true)}
@@ -181,59 +202,63 @@ export default function App() {
               onScrollTo={handleScrollTo}
             />
 
-            {/* 2. Why Little Nest? */}
-            <WhyLittleNest
-              onOpenApply={() => setIsApplyModalOpen(true)}
-              onScrollTo={handleScrollTo}
-            />
+            {showBelowFold && (
+              <Suspense fallback={null}>
+                {/* 2. Why Little Nest? */}
+                <WhyLittleNest
+                  onOpenApply={() => setIsApplyModalOpen(true)}
+                  onScrollTo={handleScrollTo}
+                />
 
-            <Suspense fallback={null}>
-              {/* 3. 🧸 Our Classes (Playgroup, Nursery, Kindergarten) */}
-              <ProgramsSection
-                onOpenApply={() => setIsApplyModalOpen(true)}
-              />
+                {/* 3. 🧸 Our Classes (Playgroup, Nursery, Kindergarten) */}
+                <ProgramsSection
+                  onOpenApply={() => setIsApplyModalOpen(true)}
+                />
 
-              {/* 4. 📚 Our Learning Areas (9 Experiential Areas) */}
-              <LearningAreasSection />
+                {/* 4. 📚 Our Learning Areas (9 Experiential Areas) */}
+                <LearningAreasSection />
 
-              {/* 5. ⭐ A Day at Little Nest (Interactive Morning Rhythm) */}
-              <DayAtLittleNestSection />
+                {/* 5. ⭐ A Day at Little Nest (Interactive Morning Rhythm) */}
+                <DayAtLittleNestSection />
 
-              {/* 6. 📏 Watch Me Grow (6-Step Developmental Journey) */}
-              <WatchMeGrowSection />
+                {/* 6. 📏 Watch Me Grow (6-Step Developmental Journey) */}
+                <WatchMeGrowSection />
 
-              {/* 6.5. ⭐ Verified 5.0 Google Reviews */}
-              <GoogleReviewsSection
-                onOpenApply={() => setIsApplyModalOpen(true)}
-                onScrollTo={handleScrollTo}
-              />
+                {/* 6.5. ⭐ Verified 5.0 Google Reviews */}
+                <GoogleReviewsSection
+                  onOpenApply={() => setIsApplyModalOpen(true)}
+                  onScrollTo={handleScrollTo}
+                />
 
-              {/* 7. 📝 Online Admission (Simple: Child Name, Age, Parent Name, Phone, Program) */}
-              <AdmissionSection />
+                {/* 7. 📝 Online Admission (Simple: Child Name, Age, Parent Name, Phone, Program) */}
+                <AdmissionSection />
 
-              {/* 8. 📅 Book a Visit (Preferred Date, Time, Parent Name, Phone) */}
-              <BookVisitSection />
+                {/* 8. 📅 Book a Visit (Preferred Date, Time, Parent Name, Phone) */}
+                <BookVisitSection />
 
-              {/* 9. 📍 Location + Contact (I-14/3 Islamabad Campus, Map, Phones) */}
-              <ContactSection
-                onOpenApply={() => setIsApplyModalOpen(true)}
-                onScrollTo={handleScrollTo}
-              />
+                {/* 9. 📍 Location + Contact (I-14/3 Islamabad Campus, Map, Phones) */}
+                <ContactSection
+                  onOpenApply={() => setIsApplyModalOpen(true)}
+                  onScrollTo={handleScrollTo}
+                />
 
-              {/* 10. Frequently Asked Questions */}
-              <FaqSection />
-            </Suspense>
+                {/* 10. Frequently Asked Questions */}
+                <FaqSection />
+              </Suspense>
+            )}
           </>
         )}
       </main>
 
       {/* Footer */}
-      <Suspense fallback={null}>
-        <Footer
-          onScrollTo={handleScrollTo}
-          onOpenApply={() => setIsApplyModalOpen(true)}
-        />
-      </Suspense>
+      {showBelowFold && (
+        <Suspense fallback={null}>
+          <Footer
+            onScrollTo={handleScrollTo}
+            onOpenApply={() => setIsApplyModalOpen(true)}
+          />
+        </Suspense>
+      )}
 
       {/* Floating Ask Little Nest & Call Action Widget */}
       <FloatingWhatsApp
@@ -241,20 +266,24 @@ export default function App() {
         onScrollTo={handleScrollTo}
       />
 
-      <Suspense fallback={null}>
-        {isApplyModalOpen && (
-          <ApplyModal
-            isOpen={isApplyModalOpen}
-            onClose={() => setIsApplyModalOpen(false)}
-          />
-        )}
+      {(isApplyModalOpen || showBelowFold) && (
+        <Suspense fallback={null}>
+          {isApplyModalOpen && (
+            <ApplyModal
+              isOpen={isApplyModalOpen}
+              onClose={() => setIsApplyModalOpen(false)}
+            />
+          )}
 
-        <AdmissionsNewsletterPopup
-          isMainPage={currentPage === 'home'}
-          onOpenApply={() => setIsApplyModalOpen(true)}
-          onScrollTo={handleScrollTo}
-        />
-      </Suspense>
+          {showBelowFold && (
+            <AdmissionsNewsletterPopup
+              isMainPage={currentPage === 'home'}
+              onOpenApply={() => setIsApplyModalOpen(true)}
+              onScrollTo={handleScrollTo}
+            />
+          )}
+        </Suspense>
+      )}
     </div>
   );
 }

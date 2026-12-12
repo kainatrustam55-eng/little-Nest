@@ -1,5 +1,4 @@
 import React from 'react';
-import { Sparkles, Heart } from 'lucide-react';
 
 interface PlayLearnGrowRibbonProps {
   size?: 'sm' | 'md' | 'lg';

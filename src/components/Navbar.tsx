@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { SCHOOL_INFO } from '../data/schoolData';
-import { Phone, MessageCircle, MapPin, Menu, X, Sparkles, Sun, Heart, Calendar, Instagram, Facebook } from 'lucide-react';
+import { SCHOOL_INFO } from '../data/schoolInfo';
+import { Phone, Menu, X, Sparkles, Heart, Calendar, Instagram, Facebook } from 'lucide-react';
 import { XLogo } from './icons/XLogo';
 
 interface NavbarProps {

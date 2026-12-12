@@ -1,9 +1,8 @@
 import React from 'react';
-import { SCHOOL_INFO } from '../data/schoolData';
 import { SCHOOL_IMAGES } from '../assets/images';
 import { CloudPictureFrame } from './CloudPictureFrame';
 import { PlayLearnGrowRibbon } from './PlayLearnGrowRibbon';
-import { Sparkles, Calendar, ArrowRight, Heart, Sun, MapPin, CheckCircle2, ChevronRight, ShieldCheck, Award, Smile, BookOpen, Star } from 'lucide-react';
+import { CheckCircle2, ChevronRight, Star } from 'lucide-react';
 
 interface HeroBannerProps {
   onOpenApply: () => void;
@@ -136,7 +135,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 <div className="aspect-[3/4] w-full overflow-hidden bg-amber-50 relative">
                   <img
                     src="/little-nest-classroom-shapes.webp"
-                    srcSet="/little-nest-classroom-shapes-540.webp 480w, /little-nest-classroom-shapes.webp 700w"
+                    srcSet="/little-nest-classroom-shapes-540.webp 540w, /little-nest-classroom-shapes.webp 700w"
                     sizes="(max-width: 640px) 92vw, 384px"
                     alt="Little Nest Montessori School preschool students learning with shape puzzles and workbooks in Sector I-14/3, Islamabad"
                     width={700}

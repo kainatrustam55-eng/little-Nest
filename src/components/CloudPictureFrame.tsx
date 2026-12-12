@@ -131,37 +131,22 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
           <span>Ages 2 to 6</span>
         </div>
 
-        {/* 4. THE MAIN CLOUD FRAME (SVG with Drop Shadow & Inner Clipped Picture) */}
-        <div className="relative z-10 w-full transition-transform duration-500 group-hover:scale-[1.01]">
-          {/* Cloud SVG Canvas */}
+        {/* 4. THE MAIN CLOUD FRAME (Background cloud + native LCP img + SVG cloud rim overlay) */}
+        <div className="relative z-10 w-full aspect-[1000/560] transition-transform duration-500 group-hover:scale-[1.01]">
+          {/* Base Cloud Silhouette & Decorative Puffs */}
           <svg
             viewBox="0 0 1000 560"
-            role="img"
-            aria-label={alt}
-            className="w-full h-auto overflow-visible"
+            aria-hidden="true"
+            className="w-full h-full overflow-visible"
           >
             <defs>
-              {/* Inset ClipPath for the Picture */}
-              <clipPath id="cloudPictureClip">
-                <path d={innerCloudPathD} />
-              </clipPath>
-
-              {/* Linear Gradient for Cloud Rim */}
               <linearGradient id="cloudRimGradient" x1="0%" y1="0%" x2="0%" y2="100%">
                 <stop offset="0%" stopColor="#FFFFFF" />
                 <stop offset="70%" stopColor="#FFFFFF" />
                 <stop offset="100%" stopColor="#F0F9FF" />
               </linearGradient>
-
-              {/* Sky Reflection Gradient */}
-              <linearGradient id="skyReflection" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stopColor="#E0F2FE" stopOpacity="0.8" />
-                <stop offset="50%" stopColor="#FFFFFF" stopOpacity="1" />
-                <stop offset="100%" stopColor="#FCE7F3" stopOpacity="0.8" />
-              </linearGradient>
             </defs>
 
-            {/* Base Cloud Silhouette (Thick White Fluffy Cloud Rim) */}
             <path
               d={cloudPathD}
               fill="url(#cloudRimGradient)"
@@ -169,7 +154,6 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
               strokeWidth="6"
             />
 
-            {/* Decorative Cloud Puffs (Overlay circles for extra 3D pillowy fluffiness) */}
             <g fill="#FFFFFF" opacity="0.95">
               <circle cx="210" cy="100" r="45" />
               <circle cx="430" cy="80" r="55" />
@@ -184,47 +168,49 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
               <circle cx="110" cy="190" r="42" />
             </g>
 
-            {/* Picture Inner Background (Pure White Canvas inside the Cloud) */}
             <path d={innerCloudPathD} fill="#FFFFFF" />
+          </svg>
 
-            {/* The Actual Picture Nested Inside the Cloud Clip */}
-            <g clipPath="url(#cloudPictureClip)">
-              {/* Background fill inside picture container */}
-              <rect x="0" y="0" width="1000" height="560" fill="#FFFFFF" />
-
-              {/* Image element */}
-              <image
-                href={currentSrc}
-                xlinkHref={currentSrc}
-                x="80"
-                y="50"
-                width="840"
-                height="460"
-                preserveAspectRatio="xMidYMid meet"
+          {/* Native HTML Image inside cloud window for optimal LCP & responsive loading */}
+          {!imageError && (
+            <div className="absolute inset-x-[10%] inset-y-[11%] flex items-center justify-center overflow-hidden pointer-events-none">
+              <img
+                src={currentSrc}
+                srcSet={
+                  currentSrc === '/little-nest-cloud-banner.webp'
+                    ? '/little-nest-cloud-banner-600.webp 600w, /little-nest-cloud-banner.webp 840w'
+                    : undefined
+                }
+                sizes="(max-width: 640px) 80vw, 840px"
+                alt={alt}
+                width={840}
+                height={470}
+                fetchPriority="high"
+                decoding="async"
                 onError={handleImageError}
+                className="w-full h-full object-contain"
               />
+            </div>
+          )}
 
-              {/* Subtle gentle bottom gradient overlay to enhance legibility */}
-              <rect
-                x="0"
-                y="430"
-                width="1000"
-                height="130"
-                fill="url(#cloudRimGradient)"
-                opacity="0.3"
-              />
-            </g>
-
-            {/* Inner Cloud Border Stroke to create the embossed picture window */}
+          {/* Top Cloud Rim Cutout Overlay (punches out innerCloudPathD cleanly) */}
+          <svg
+            viewBox="0 0 1000 560"
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full overflow-visible pointer-events-none"
+          >
+            <path
+              d={`${cloudPathD} ${innerCloudPathD}`}
+              fill="url(#cloudRimGradient)"
+              fillRule="evenodd"
+            />
             <path
               d={innerCloudPathD}
               fill="none"
               stroke="#E0F2FE"
               strokeWidth="4"
-              opacity="0.8"
+              opacity="0.85"
             />
-
-            {/* Top Cloud Highlights (Soft White Glistening Edge) */}
             <path
               d="M 220,95 C 260,45 360,40 430,75 M 490,28 C 600,28 660,70 670,72 M 740,32 C 825,48 865,100 870,105"
               fill="none"
@@ -234,7 +220,6 @@ export const CloudPictureFrame: React.FC<CloudPictureFrameProps> = ({
               opacity="0.9"
             />
           </svg>
-
         </div>
       </div>
     </div>

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { SCHOOL_INFO } from '../data/schoolData';
-import { MessageCircle, Phone, X, Sparkles, Calendar, Baby, MapPin, Send } from 'lucide-react';
+import { SCHOOL_INFO } from '../data/schoolInfo';
+import { MessageCircle, Phone, X, Send } from 'lucide-react';
 
 interface FloatingWhatsAppProps {
   onOpenApply: () => void;

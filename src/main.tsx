@@ -1,10 +1,27 @@
 import {StrictMode} from 'react';
-import {createRoot} from 'react-dom/client';
+import {createRoot, hydrateRoot} from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
-);
+const rootEl = document.getElementById('root')!;
+const hasPrerenderedHome =
+  rootEl.firstElementChild?.getAttribute('data-prerendered') === 'true';
+const path = window.location.pathname.toLowerCase();
+const hash = window.location.hash.toLowerCase();
+const isHomeRoute =
+  path !== '/blogs' && !path.startsWith('/blogs/') && hash !== '#blogs';
+
+if (hasPrerenderedHome && isHomeRoute) {
+  hydrateRoot(
+    rootEl,
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+} else {
+  createRoot(rootEl).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  );
+}

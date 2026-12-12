@@ -74,24 +74,52 @@
     <link rel="icon" type="image/jpeg" href="/logo.jpeg" />
     <link rel="ard" href="/.well-known/ard.json" type="application/json" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt" />
-    <link rel="preload" as="image" href="/little-nest-cloud-banner.webp" fetchpriority="high" />
-    <link rel="preload" as="image" href="/little-nest-classroom-shapes-540.webp" media="(max-width: 640px)" fetchpriority="high" />
-    <link rel="preload" as="image" href="/little-nest-classroom-shapes.webp" media="(min-width: 641px)" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      href="/little-nest-cloud-banner.webp"
+      imagesrcset="/little-nest-cloud-banner-600.webp 600w, /little-nest-cloud-banner.webp 840w"
+      imagesizes="(max-width: 640px) 80vw, 840px"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/little-nest-classroom-shapes.webp"
+      imagesrcset="/little-nest-classroom-shapes-540.webp 540w, /little-nest-classroom-shapes.webp 700w"
+      imagesizes="(max-width: 640px) 92vw, 384px"
+      fetchpriority="high"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       media="print"
       onload="this.media='all'"
     />
     <noscript>
       <link
         rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       />
     </noscript>
 
+    <!-- Meta Pixel Queue Stub -->
+    <script>
+      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
+      fbq('init', '1455438496527023');
+      fbq('track', 'PageView');
+    </script>
+  </head>
+  <body>
+    <!-- Meta Pixel noscript fallback -->
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1455438496527023&ev=PageView&noscript=1"
+      alt=""
+    /></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
     <!-- Schema.org JSON-LD: WebSite -->
     <script type="application/ld+json">
     {
@@ -514,25 +542,14 @@
     }
     </script>
 
-    <!-- Meta Pixel Queue Stub + Deferred Third-Party Analytics Loader (GTM + Meta Pixel) -->
-    <script>
-      !function(f){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
-      fbq('init', '1455438496527023');
-      fbq('track', 'PageView');
+    <script type="text/javascript">
+      //Initialize Klaviyo object on page load
+      !function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();
     </script>
-  </head>
-  <body>
-    <!-- Meta Pixel noscript fallback -->
-    <noscript><img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1455438496527023&ev=PageView&noscript=1"
-      alt=""
-    /></noscript>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
     <script>
       (function () {
         var loaded = false;
-        function loadTrackingScripts() {
+        function loadThirdPartyScripts() {
           if (loaded) return;
           loaded = true;
           var gtm = document.createElement('script');
@@ -544,20 +561,20 @@
           fbp.async = true;
           fbp.src = 'https://connect.facebook.net/en_US/fbevents.js';
           document.head.appendChild(fbp);
+
+          var klv = document.createElement('script');
+          klv.async = true;
+          klv.type = 'text/javascript';
+          klv.src = 'https://static.klaviyo.com/onsite/js/TXdjHZ/klaviyo.js?company_id=TXdjHZ';
+          document.body.appendChild(klv);
         }
         ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (evt) {
-          window.addEventListener(evt, loadTrackingScripts, { once: true, passive: true });
+          window.addEventListener(evt, loadThirdPartyScripts, { once: true, passive: true });
         });
         window.addEventListener('load', function () {
-          setTimeout(loadTrackingScripts, 3000);
+          setTimeout(loadThirdPartyScripts, 3500);
         }, { once: true });
       })();
-    </script>
-    <!-- Klaviyo Onsite Script -->
-    <script async type='text/javascript' src='https://static.klaviyo.com/onsite/js/TXdjHZ/klaviyo.js?company_id=TXdjHZ'></script>
-    <script type="text/javascript">
-      //Initialize Klaviyo object on page load
-      !function(){if(!window.klaviyo){window._klOnsite=window._klOnsite||[];try{window.klaviyo=new Proxy({},{get:function(n,i){return"push"===i?function(){var n;(n=window._klOnsite).push.apply(n,arguments)}:function(){for(var n=arguments.length,o=new Array(n),w=0;w<n;w++)o[w]=arguments[w];var t="function"==typeof o[o.length-1]?o.pop():void 0,e=new Promise((function(n){window._klOnsite.push([i].concat(o,[function(i){t&&t(i),n(i)}]))}));return e}}})}catch(n){window.klaviyo=window.klaviyo||[],window.klaviyo.push=function(){var n;(n=window._klOnsite).push.apply(n,arguments)}}}}();
     </script>
   </body>
 </html>
