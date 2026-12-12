@@ -3,7 +3,7 @@
   "schema_version": "1.0",
   "name": "Little Nest Montessori School",
   "description": "Authentic Montessori preschool, playgroup, nursery, and kindergarten in Sector I-14/3, Islamabad serving Islamabad and Rawalpindi families (ages 2 to 6).",
-  "url": "https://littlenestschool.com/",
+  "url": "https://www.littlenestschool.com/",
   "language": "en-PK",
   "location": {
     "address": "House No. 1460, Street 76, Sector I-14/3, Islamabad, Pakistan",
@@ -23,49 +23,49 @@
     {
       "id": "home",
       "name": "School Homepage",
-      "url": "https://littlenestschool.com/",
+      "url": "https://www.littlenestschool.com/",
       "type": "text/html",
       "description": "Overview of Little Nest Montessori School, programs, reviews, and admissions."
     },
     {
       "id": "programs",
       "name": "Montessori Programs",
-      "url": "https://littlenestschool.com/#programs",
+      "url": "https://www.littlenestschool.com/#programs",
       "type": "text/html",
       "description": "Playgroup (2-3 yrs), Nursery (3-4 yrs), and Kindergarten (4-6 yrs) curriculum details."
     },
     {
       "id": "admissions",
       "name": "Online Admission Form",
-      "url": "https://littlenestschool.com/#admissions",
+      "url": "https://www.littlenestschool.com/#admissions",
       "type": "text/html",
       "description": "Submit a student admission inquiry for Session 2026-27."
     },
     {
       "id": "book-visit",
       "name": "Book Campus Visit",
-      "url": "https://littlenestschool.com/#book-visit",
+      "url": "https://www.littlenestschool.com/#book-visit",
       "type": "text/html",
       "description": "Schedule a guided morning tour at Sector I-14/3, Islamabad."
     },
     {
       "id": "blogs",
       "name": "Parenting Blogs & Guides",
-      "url": "https://littlenestschool.com/blogs",
+      "url": "https://www.littlenestschool.com/blogs",
       "type": "text/html",
       "description": "Montessori early childhood parenting guides for Islamabad and Rawalpindi parents."
     },
     {
       "id": "llms",
       "name": "LLMs.txt",
-      "url": "https://littlenestschool.com/llms.txt",
+      "url": "https://www.littlenestschool.com/llms.txt",
       "type": "text/plain",
       "description": "LLM-friendly summary and canonical links for Little Nest Montessori School."
     },
     {
       "id": "sitemap",
       "name": "XML Sitemap",
-      "url": "https://littlenestschool.com/sitemap.xml",
+      "url": "https://www.littlenestschool.com/sitemap.xml",
       "type": "application/xml",
       "description": "Canonical URLs and image sitemap."
     }

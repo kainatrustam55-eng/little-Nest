@@ -50,6 +50,39 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         html = html.replace('</head>', inlineStyle);
       }
 
+      // Create dedicated /blogs.html for Cloudflare Pages with accurate canonical & OG tags for Google Search Console
+      const blogTitle = 'Best Montessori School & Preschool Blog in Islamabad | Little Nest Montessori';
+      const blogDesc =
+        'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
+      const blogsHtml = html
+        .replace(/<title>[\s\S]*?<\/title>/, `<title>${blogTitle}</title>`)
+        .replace(
+          /<meta\s+name="description"\s+content="[^"]*"\s*\/>/,
+          `<meta name="description" content="${blogDesc}" />`,
+        )
+        .replace(
+          /<link rel="canonical" href="[^"]*"\s*\/>/,
+          '<link rel="canonical" href="https://www.littlenestschool.com/blogs" />',
+        )
+        .replace(
+          /<meta property="og:title" content="[^"]*"\s*\/>/,
+          `<meta property="og:title" content="${blogTitle}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/>/,
+          `<meta property="og:description" content="${blogDesc}" />`,
+        )
+        .replace(
+          /<meta property="og:url" content="[^"]*"\s*\/>/,
+          '<meta property="og:url" content="https://www.littlenestschool.com/blogs" />',
+        )
+        .replace(
+          /<meta property="og:image" content="[^"]*"\s*\/>/,
+          '<meta property="og:image" content="https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg" />',
+        )
+        .replace(/<link rel="preload" as="image"[^>]*>\s*/g, '');
+      fs.writeFileSync(path.join(outDir, 'blogs.html'), blogsHtml, 'utf8');
+
       // 2. Bundle App.tsx in-memory via esbuild and SSR-prerender initial Hero shell into <div id="root">
       const appEntry = path.resolve(__dirname, 'src/App.tsx');
       const result = await esbuild.build({

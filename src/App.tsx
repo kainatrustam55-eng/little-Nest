@@ -111,21 +111,21 @@ export default function App() {
       const blogDesc =
         'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
       document.title = blogTitle;
-      if (canonicalLink) canonicalLink.href = 'https://littlenestschool.com/blogs';
+      if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/blogs';
       if (metaDesc) metaDesc.content = blogDesc;
       if (ogTitle) ogTitle.content = blogTitle;
-      if (ogUrl) ogUrl.content = 'https://littlenestschool.com/blogs';
-      if (ogImage) ogImage.content = 'https://littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
+      if (ogUrl) ogUrl.content = 'https://www.littlenestschool.com/blogs';
+      if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
     } else {
       const homeTitle = 'Little Nest Montessori School | Preschool & Kindergarten in I-14/3 Islamabad';
       const homeDesc =
         'Little Nest Montessori School in Sector I-14/3 is a top Montessori, preschool & kindergarten school in Islamabad & Rawalpindi (ages 2–6). Admissions open!';
       document.title = homeTitle;
-      if (canonicalLink) canonicalLink.href = 'https://littlenestschool.com/';
+      if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/';
       if (metaDesc) metaDesc.content = homeDesc;
       if (ogTitle) ogTitle.content = homeTitle;
-      if (ogUrl) ogUrl.content = 'https://littlenestschool.com/';
-      if (ogImage) ogImage.content = 'https://littlenestschool.com/little-nest-classroom-shapes.png';
+      if (ogUrl) ogUrl.content = 'https://www.littlenestschool.com/';
+      if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-classroom-shapes.png';
     }
   }, [currentPage]);
 

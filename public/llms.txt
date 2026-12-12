@@ -4,7 +4,7 @@
 
 ## Core Information
 
-- **Official Website**: https://littlenestschool.com/
+- **Official Website**: https://www.littlenestschool.com/
 - **Campus Address**: House No. 1460, Street 76, Sector I-14/3, Islamabad, Pakistan
 - **School & Visiting Hours**: Monday – Friday, 8:30 AM – 12:00 PM
 - **Phone / WhatsApp**: +92 344 0555262
@@ -13,11 +13,11 @@
 
 ## Pages & Key Sections
 
-- [Home — Little Nest Montessori School](https://littlenestschool.com/): School overview, Playgroup, Nursery & Kindergarten programs, learning areas, daily morning schedule, verified 5.0 Google Reviews, online admissions, and campus tour booking.
-- [Montessori Programs (Playgroup, Nursery & Kindergarten)](https://littlenestschool.com/#programs): Early childhood stages for ages 2–3 (Playgroup), 3–4 (Nursery), and 4–6 (Kindergarten).
-- [Online Admission Form](https://littlenestschool.com/#admissions): Fast 1-minute admission inquiry form for Session 2026–27.
-- [Book a Campus Visit](https://littlenestschool.com/#book-visit): Schedule a morning classroom tour in Sector I-14/3, Islamabad.
-- [Parent Reviews](https://littlenestschool.com/#reviews): Verified 5.0-star parent testimonials from Islamabad & Rawalpindi families.
-- [Parenting Blog & Montessori Guide](https://littlenestschool.com/blogs): Guidance on toddler separation anxiety, choosing a Montessori school in Islamabad, and early-years development.
-- [XML Sitemap](https://littlenestschool.com/sitemap.xml): Search engine index of canonical pages and featured campus imagery.
-- [Agentic Resource Discovery Manifest](https://littlenestschool.com/.well-known/ard.json): Machine-readable service and contact manifest for Little Nest Montessori School.
+- [Home — Little Nest Montessori School](https://www.littlenestschool.com/): School overview, Playgroup, Nursery & Kindergarten programs, learning areas, daily morning schedule, verified 5.0 Google Reviews, online admissions, and campus tour booking.
+- [Montessori Programs (Playgroup, Nursery & Kindergarten)](https://www.littlenestschool.com/#programs): Early childhood stages for ages 2–3 (Playgroup), 3–4 (Nursery), and 4–6 (Kindergarten).
+- [Online Admission Form](https://www.littlenestschool.com/#admissions): Fast 1-minute admission inquiry form for Session 2026–27.
+- [Book a Campus Visit](https://www.littlenestschool.com/#book-visit): Schedule a morning classroom tour in Sector I-14/3, Islamabad.
+- [Parent Reviews](https://www.littlenestschool.com/#reviews): Verified 5.0-star parent testimonials from Islamabad & Rawalpindi families.
+- [Parenting Blog & Montessori Guide](https://www.littlenestschool.com/blogs): Guidance on toddler separation anxiety, choosing a Montessori school in Islamabad, and early-years development.
+- [XML Sitemap](https://www.littlenestschool.com/sitemap.xml): Search engine index of canonical pages and featured campus imagery.
+- [Agentic Resource Discovery Manifest](https://www.littlenestschool.com/.well-known/ard.json): Machine-readable service and contact manifest for Little Nest Montessori School.
