@@ -65,15 +65,22 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
           <div className="md:col-span-6 bg-gradient-to-b from-rose-50/95 via-white/95 to-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 border-2 border-rose-300 shadow-xl shadow-rose-200/50 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex items-center gap-3.5">
-                <div className="w-14 h-14 rounded-2xl bg-gradient-to-br from-amber-200 to-rose-200 p-0.5 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
+                <div className="w-24 h-[54px] rounded-2xl bg-[#FDF8EC] p-0.5 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
                   <img
-                    src="/logo.jpeg"
+                    src="/little-nest-org-logo.jpeg"
                     alt="Little Nest Montessori School Islamabad - Where Little Minds Grow"
-                    className="w-full h-full object-cover rounded-[14px]"
+                    width={2752}
+                    height={1536}
+                    className="w-full h-full object-contain rounded-[12px]"
                     referrerPolicy="no-referrer"
                     loading="lazy"
                     onError={(e) => {
-                      (e.currentTarget as HTMLElement).style.display = 'none';
+                      const img = e.currentTarget;
+                      if (!img.src.endsWith('/logo.jpeg')) {
+                        img.src = '/logo.jpeg';
+                      } else {
+                        img.style.display = 'none';
+                      }
                     }}
                   />
                 </div>

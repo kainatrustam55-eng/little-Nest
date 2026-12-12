@@ -30,19 +30,26 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           className="flex items-center gap-3 text-left group focus:outline-hidden cursor-pointer"
           id="brand-logo-btn"
         >
-          <div className="relative">
-            <div className="w-11 h-11 rounded-2xl bg-amber-100/90 border-2 border-amber-300 flex items-center justify-center text-2xl shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
+          <div className="relative shrink-0">
+            <div className="w-20 h-[45px] sm:w-24 sm:h-[54px] rounded-2xl bg-[#FDF8EC] border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
               <img
-                src="/logo.jpeg"
+                src="/little-nest-org-logo.jpeg"
                 alt="Little Nest Montessori School - Best Preschool in Sector I-14/3 Islamabad"
-                className="w-full h-full object-cover"
+                width={2752}
+                height={1536}
+                className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"
                 onError={(e) => {
-                  (e.currentTarget as HTMLElement).style.display = 'none';
+                  const img = e.currentTarget;
+                  if (!img.src.endsWith('/logo.jpeg')) {
+                    img.src = '/logo.jpeg';
+                  } else {
+                    img.style.display = 'none';
+                  }
                 }}
               />
             </div>
-            <span className="absolute -bottom-1 -right-1 text-sm animate-bounce">
+            <span className="absolute -bottom-1 -right-1 text-xs sm:text-sm animate-bounce pointer-events-none">
               ☀️
             </span>
           </div>
