@@ -129,87 +129,91 @@ export const AdmissionSection: React.FC<AdmissionSectionProps> = ({ initialProgr
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="border-b border-stone-100 pb-3 mb-2 flex items-center justify-between">
-                    <span className="text-xs font-child font-bold uppercase tracking-wider text-sky-800">
+                    <span className="text-xs font-child font-bold uppercase tracking-wider text-sky-900">
                       Step 1: Quick Details
                     </span>
-                    <span className="text-[11px] font-bold text-rose-500">
+                    <span className="text-[11px] font-bold text-rose-700">
                       * Required Fields
                     </span>
                   </div>
 
                   {/* Child's Name */}
                   <div>
-                    <label className="block text-xs font-bold text-stone-800 mb-1 flex items-center gap-1">
-                      <Baby className="w-3.5 h-3.5 text-stone-400" />
+                    <label htmlFor="admission-child-name" className="block text-xs font-bold text-stone-800 mb-1 flex items-center gap-1">
+                      <Baby className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                       <span>Child's Name *</span>
                     </label>
                     <input
+                      id="admission-child-name"
                       type="text"
                       required
                       value={childName}
                       onChange={(e) => setChildName(e.target.value)}
                       placeholder="e.g. Maryam Khan"
-                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                     />
                   </div>
 
                   {/* Child's Age */}
                   <div>
-                    <label className="block text-xs font-bold text-stone-800 mb-1">
+                    <label htmlFor="admission-child-age" className="block text-xs font-bold text-stone-800 mb-1">
                       Child's Age *
                     </label>
                     <input
+                      id="admission-child-age"
                       type="text"
                       required
                       value={childAge}
                       onChange={(e) => setChildAge(e.target.value)}
                       placeholder="e.g. 3 years 2 months"
-                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                     />
                   </div>
 
                   {/* Parent's Name */}
                   <div>
-                    <label className="block text-xs font-bold text-stone-800 mb-1 flex items-center gap-1">
-                      <User className="w-3.5 h-3.5 text-stone-400" />
+                    <label htmlFor="admission-parent-name" className="block text-xs font-bold text-stone-800 mb-1 flex items-center gap-1">
+                      <User className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                       <span>Parent's Name *</span>
                     </label>
                     <input
+                      id="admission-parent-name"
                       type="text"
                       required
                       value={parentName}
                       onChange={(e) => setParentName(e.target.value)}
                       placeholder="e.g. Aisha Malik"
-                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                     />
                   </div>
 
                   {/* Phone Number */}
                   <div>
-                    <label className="block text-xs font-bold text-stone-800 mb-1 flex items-center gap-1">
-                      <Phone className="w-3.5 h-3.5 text-stone-400" />
+                    <label htmlFor="admission-phone" className="block text-xs font-bold text-stone-800 mb-1 flex items-center gap-1">
+                      <Phone className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                       <span>Phone Number *</span>
                     </label>
                     <input
+                      id="admission-phone"
                       type="tel"
                       required
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="e.g. 0344 0555262"
-                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                      className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                     />
                   </div>
 
                   {/* Program applying for */}
-                  <div>
-                    <label className="block text-xs font-bold text-stone-800 mb-1.5">
+                  <div role="group" aria-labelledby="admission-program-label">
+                    <p id="admission-program-label" className="block text-xs font-bold text-stone-800 mb-1.5">
                       Program applying for:
-                    </label>
+                    </p>
                     <div className="grid grid-cols-3 gap-2 sm:gap-3">
                       {[
-                        { name: 'Playgroup', icon: '🧸', color: 'bg-gradient-to-r from-sky-400 to-cyan-500 text-white border-sky-400 shadow-md shadow-sky-200/50' },
-                        { name: 'Nursery', icon: '🎨', color: 'bg-gradient-to-r from-rose-400 to-pink-500 text-white border-rose-400 shadow-md shadow-rose-200/50' },
-                        { name: 'Kindergarten', icon: '🎓', color: 'bg-gradient-to-r from-lime-500 to-emerald-500 text-white border-lime-400 shadow-md shadow-lime-200/50' },
+                        { name: 'Playgroup', icon: '🧸', color: 'bg-gradient-to-r from-sky-600 to-cyan-700 text-white border-sky-700 shadow-md shadow-sky-200/50' },
+                        { name: 'Nursery', icon: '🎨', color: 'bg-gradient-to-r from-rose-600 to-pink-700 text-white border-rose-700 shadow-md shadow-rose-200/50' },
+                        { name: 'Kindergarten', icon: '🎓', color: 'bg-gradient-to-r from-lime-700 to-emerald-700 text-white border-lime-800 shadow-md shadow-lime-200/50' },
                       ].map((item) => (
                         <button
                           type="button"
@@ -232,7 +236,7 @@ export const AdmissionSection: React.FC<AdmissionSectionProps> = ({ initialProgr
                   <div className="pt-3">
                     <button
                       type="submit"
-                      className="w-full py-4 rounded-full font-child font-black text-sm text-white bg-gradient-to-r from-[#F43F5E] via-[#FB7185] to-[#F43F5E] hover:from-[#E11D48] hover:to-[#F43F5E] transition-all shadow-lg hover:shadow-2xl shadow-rose-300/60 flex items-center justify-center gap-2 group cursor-pointer hover:scale-102 active:scale-98"
+                      className="w-full py-4 rounded-full font-child font-black text-sm text-white bg-gradient-to-r from-[#E11D48] via-[#BE123C] to-[#E11D48] hover:from-[#BE123C] hover:to-[#9F1239] transition-all shadow-lg hover:shadow-2xl shadow-rose-300/60 flex items-center justify-center gap-2 group cursor-pointer hover:scale-102 active:scale-98"
                       id="submit-admission-app-btn"
                     >
                       <span className="tracking-wide">✨ Submit Application to Little Nest</span>

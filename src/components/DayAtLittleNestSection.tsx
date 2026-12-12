@@ -67,11 +67,11 @@ export const DayAtLittleNestSection: React.FC = () => {
                         }`}
                       >
                         <div className="flex items-center justify-between gap-2 mb-2">
-                          <span className="inline-flex items-center gap-1.5 text-xs font-child font-black text-sky-800 bg-sky-100 px-3 py-1 rounded-full border border-sky-300">
-                            <Clock className="w-3.5 h-3.5 text-sky-600" />
+                          <span className="inline-flex items-center gap-1.5 text-xs font-child font-black text-sky-900 bg-sky-100 px-3 py-1 rounded-full border border-sky-300">
+                            <Clock className="w-3.5 h-3.5 text-sky-800" />
                             <span>{step.time}</span>
                           </span>
-                          <span className="text-[11px] font-child font-black text-rose-800 bg-rose-100 border border-rose-300 px-3 py-0.5 rounded-full shadow-2xs">
+                          <span className="text-[11px] font-child font-black text-rose-900 bg-rose-100 border border-rose-300 px-3 py-0.5 rounded-full shadow-2xs">
                             {step.badge}
                           </span>
                         </div>

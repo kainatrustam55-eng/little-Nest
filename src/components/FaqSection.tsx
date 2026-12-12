@@ -6,11 +6,11 @@ export const FaqSection: React.FC = () => {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   const faqThemeColors = [
-    { border: 'border-sky-300 bg-sky-50/50', iconBg: 'bg-sky-500 text-white', dot: 'bg-sky-400' },
-    { border: 'border-rose-300 bg-rose-50/50', iconBg: 'bg-rose-500 text-white', dot: 'bg-rose-400' },
-    { border: 'border-lime-300 bg-lime-50/50', iconBg: 'bg-lime-500 text-white', dot: 'bg-lime-400' },
-    { border: 'border-amber-300 bg-amber-50/50', iconBg: 'bg-amber-500 text-white', dot: 'bg-amber-400' },
-    { border: 'border-purple-300 bg-purple-50/50', iconBg: 'bg-purple-500 text-white', dot: 'bg-purple-400' },
+    { border: 'border-sky-300 bg-sky-50/50', iconBg: 'bg-sky-700 text-white', dot: 'bg-sky-600' },
+    { border: 'border-rose-300 bg-rose-50/50', iconBg: 'bg-rose-700 text-white', dot: 'bg-rose-600' },
+    { border: 'border-lime-300 bg-lime-50/50', iconBg: 'bg-lime-700 text-white', dot: 'bg-lime-600' },
+    { border: 'border-amber-300 bg-amber-50/50', iconBg: 'bg-amber-700 text-white', dot: 'bg-amber-600' },
+    { border: 'border-purple-300 bg-purple-50/50', iconBg: 'bg-purple-700 text-white', dot: 'bg-purple-600' },
   ];
 
   const toggle = (idx: number) => {
@@ -60,7 +60,9 @@ export const FaqSection: React.FC = () => {
                 }`}
               >
                 <button
+                  type="button"
                   onClick={() => toggle(idx)}
+                  aria-expanded={isOpen}
                   className="w-full text-left p-5 sm:p-6 flex items-center justify-between gap-4 focus:outline-hidden cursor-pointer"
                 >
                   <span className="font-child text-base sm:text-lg font-black text-stone-900 flex items-center gap-2.5">

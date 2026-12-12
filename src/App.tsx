@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { HeroBanner } from './components/HeroBanner';
 import { WhyLittleNest } from './components/WhyLittleNest';
@@ -10,12 +10,21 @@ import { GoogleReviewsSection } from './components/GoogleReviewsSection';
 import { AdmissionSection } from './components/AdmissionSection';
 import { BookVisitSection } from './components/BookVisitSection';
 import { ContactSection } from './components/ContactSection';
-import { BlogsPage } from './components/BlogsPage';
 import { FaqSection } from './components/FaqSection';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
-import { ApplyModal } from './components/ApplyModal';
-import { AdmissionsNewsletterPopup } from './components/AdmissionsNewsletterPopup';
+
+const BlogsPage = lazy(() =>
+  import('./components/BlogsPage').then((m) => ({ default: m.BlogsPage }))
+);
+const ApplyModal = lazy(() =>
+  import('./components/ApplyModal').then((m) => ({ default: m.ApplyModal }))
+);
+const AdmissionsNewsletterPopup = lazy(() =>
+  import('./components/AdmissionsNewsletterPopup').then((m) => ({
+    default: m.AdmissionsNewsletterPopup,
+  }))
+);
 
 type AppPage = 'home' | 'blogs';
 
@@ -119,10 +128,12 @@ export default function App() {
 
       <main className="grow">
         {currentPage === 'blogs' ? (
-          <BlogsPage
-            onOpenApply={() => setIsApplyModalOpen(true)}
-            onScrollTo={handleScrollTo}
-          />
+          <Suspense fallback={<div className="py-24 text-center text-sm font-semibold text-stone-600">Loading parenting guides...</div>}>
+            <BlogsPage
+              onOpenApply={() => setIsApplyModalOpen(true)}
+              onScrollTo={handleScrollTo}
+            />
+          </Suspense>
         ) : (
           <>
             {/* 1. Hero: Top Logo Banner + LITTLE NEST where little minds grow + Apply Now | Book a Visit */}
@@ -187,18 +198,20 @@ export default function App() {
         onScrollTo={handleScrollTo}
       />
 
-      {/* 1-Minute Apply Modal */}
-      <ApplyModal
-        isOpen={isApplyModalOpen}
-        onClose={() => setIsApplyModalOpen(false)}
-      />
+      <Suspense fallback={null}>
+        {isApplyModalOpen && (
+          <ApplyModal
+            isOpen={isApplyModalOpen}
+            onClose={() => setIsApplyModalOpen(false)}
+          />
+        )}
 
-      {/* Admissions Open 2026-27 Pamphlet & Newsletter Popup (Main Page) */}
-      <AdmissionsNewsletterPopup
-        isMainPage={currentPage === 'home'}
-        onOpenApply={() => setIsApplyModalOpen(true)}
-        onScrollTo={handleScrollTo}
-      />
+        <AdmissionsNewsletterPopup
+          isMainPage={currentPage === 'home'}
+          onOpenApply={() => setIsApplyModalOpen(true)}
+          onScrollTo={handleScrollTo}
+        />
+      </Suspense>
     </div>
   );
 }

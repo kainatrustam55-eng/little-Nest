@@ -190,7 +190,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
               >
                 <div className="w-10 h-10 rounded-full bg-amber-50 border border-amber-200 overflow-hidden shrink-0 flex items-center justify-center">
                   <img
-                    src="/logo.jpeg"
+                    src="/little-nest-org-logo.webp"
                     alt="Little Nest Montessori School"
                     className="w-full h-full object-cover"
                     referrerPolicy="no-referrer"
@@ -333,7 +333,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
                   <button
                     type="button"
                     onClick={() => onScrollTo('book-visit')}
-                    className="px-6 py-3 rounded-full font-bold text-sm text-white bg-[#F43F5E] hover:bg-[#E11D48] transition-all shadow-sm hover:shadow-md cursor-pointer inline-flex items-center gap-2"
+                    className="px-6 py-3 rounded-full font-bold text-sm text-white bg-[#E11D48] hover:bg-[#BE123C] transition-all shadow-sm hover:shadow-md cursor-pointer inline-flex items-center gap-2"
                   >
                     <Calendar className="w-4 h-4" />
                     <span>Book a Morning Visit</span>

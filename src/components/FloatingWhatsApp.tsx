@@ -106,6 +106,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenApply,
           href={`tel:${SCHOOL_INFO.phone}`}
           className="w-12 h-12 rounded-full bg-white text-stone-800 shadow-lg border border-stone-200 flex items-center justify-center hover:bg-stone-50 hover:scale-105 transition-all"
           title="Call Little Nest Office (0344 0555262)"
+          aria-label="Call Little Nest Office (0344 0555262)"
           id="floating-call-btn"
         >
           <Phone className="w-5 h-5 text-emerald-800" />
@@ -114,7 +115,7 @@ export const FloatingWhatsApp: React.FC<FloatingWhatsAppProps> = ({ onOpenApply,
         {/* WhatsApp Button with Toggle */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="group flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#25D366] text-white shadow-xl hover:bg-[#20bd5a] hover:scale-105 transition-all cursor-pointer"
+          className="group flex items-center gap-2.5 px-4 py-3 rounded-full bg-[#15803D] text-white shadow-xl hover:bg-[#166534] hover:scale-105 transition-all cursor-pointer"
           id="floating-whatsapp-btn"
           aria-label="Ask Little Nest on WhatsApp"
         >

@@ -75,7 +75,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                   <span className="text-2xl font-extrabold text-stone-900 tabular-nums leading-none">
                     5.0
                   </span>
-                  <div className="flex items-center gap-0.5" aria-label="5 out of 5 stars">
+                  <div className="flex items-center gap-0.5" role="img" aria-label="5 out of 5 stars">
                     {[1, 2, 3, 4, 5].map((star) => (
                       <Star
                         key={star}
@@ -84,7 +84,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
                     ))}
                   </div>
                 </div>
-                <div className="text-xs font-semibold text-stone-500 mt-1">
+                <div className="text-xs font-semibold text-stone-600 mt-1">
                   Based on Google Maps Reviews
                 </div>
               </div>
@@ -153,7 +153,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
 
                 {/* 5-Star Rating Strip */}
                 <div className="flex items-center justify-between gap-2">
-                  <div className="flex items-center gap-1" aria-label={`${review.rating} out of 5 stars`}>
+                  <div className="flex items-center gap-1" role="img" aria-label={`${review.rating} out of 5 stars`}>
                     {[1, 2, 3, 4, 5].map((star) => (
                       <Star
                         key={star}
@@ -197,7 +197,7 @@ export const GoogleReviewsSection: React.FC<GoogleReviewsSectionProps> = ({
             <button
               type="button"
               onClick={() => onScrollTo('book-visit')}
-              className="px-5 py-3 rounded-full font-child font-bold text-xs sm:text-sm text-white bg-[#F43F5E] hover:bg-[#E11D48] transition-all shadow-sm hover:shadow-md cursor-pointer inline-flex items-center gap-1.5"
+              className="px-5 py-3 rounded-full font-child font-bold text-xs sm:text-sm text-white bg-[#E11D48] hover:bg-[#BE123C] transition-all shadow-sm hover:shadow-md cursor-pointer inline-flex items-center gap-1.5"
             >
               <Calendar className="w-4 h-4" />
               <span>Book a Morning Visit</span>

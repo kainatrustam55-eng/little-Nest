@@ -98,60 +98,64 @@ export const BookVisitSection: React.FC = () => {
             <form onSubmit={handleSubmit} className="space-y-5">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
-                    <User className="w-3.5 h-3.5 text-stone-400" />
+                  <label htmlFor="visit-parent-name" className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
+                    <User className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                     <span>Parent / Guardian Name *</span>
                   </label>
                   <input
+                    id="visit-parent-name"
                     type="text"
                     required
                     value={parentName}
                     onChange={(e) => setParentName(e.target.value)}
                     placeholder="e.g. Fatima Khan"
-                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
-                    <Phone className="w-3.5 h-3.5 text-stone-400" />
+                  <label htmlFor="visit-phone" className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
+                    <Phone className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                     <span>Phone / WhatsApp Number *</span>
                   </label>
                   <input
+                    id="visit-phone"
                     type="tel"
                     required
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
                     placeholder="e.g. 0344 0555262"
-                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
-                    <Calendar className="w-3.5 h-3.5 text-stone-400" />
+                  <label htmlFor="visit-date" className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
+                    <Calendar className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                     <span>Preferred Date *</span>
                   </label>
                   <input
+                    id="visit-date"
                     type="date"
                     required
                     value={preferredDate}
                     onChange={(e) => setPreferredDate(e.target.value)}
-                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
-                    <Clock className="w-3.5 h-3.5 text-stone-400" />
+                  <label htmlFor="visit-time" className="block text-xs font-bold text-stone-800 mb-1.5 flex items-center gap-1">
+                    <Clock className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                     <span>Preferred Time Slot *</span>
                   </label>
                   <select
+                    id="visit-time"
                     value={preferredTime}
                     onChange={(e) => setPreferredTime(e.target.value)}
-                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                    className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                   >
                     <option value="09:00 AM (Morning Circle & Arrival)">09:00 AM (Morning Circle & Arrival)</option>
                     <option value="09:30 AM (Classroom Work Observation)">09:30 AM (Classroom Work Observation)</option>
@@ -162,26 +166,27 @@ export const BookVisitSection: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-stone-800 mb-1.5">
+                <label htmlFor="visit-notes" className="block text-xs font-bold text-stone-800 mb-1.5">
                   Child's Age or Inquiries (Optional)
                 </label>
                 <input
+                  id="visit-notes"
                   type="text"
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   placeholder="e.g. My daughter is 3 years old, interested in Nursery"
-                  className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-200 focus:border-sky-500 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
+                  className="w-full px-4 py-3 text-sm rounded-2xl border border-stone-300 focus:border-sky-600 focus:ring-2 focus:ring-sky-200 focus:outline-hidden bg-stone-50/50"
                 />
               </div>
 
               <div className="pt-2 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <div className="flex items-center gap-2 text-xs text-stone-600 font-medium">
-                  <MapPin className="w-4 h-4 text-emerald-700 shrink-0" />
+                <div className="flex items-center gap-2 text-xs text-stone-700 font-medium">
+                  <MapPin className="w-4 h-4 text-emerald-700 shrink-0" aria-hidden="true" />
                   <span>Sector I-14/3, Islamabad (Visiting Hours: {SCHOOL_INFO.officeHours})</span>
                 </div>
                 <button
                   type="submit"
-                  className="w-full sm:w-auto px-8 py-3.5 rounded-full font-child font-black text-sm text-white bg-gradient-to-r from-[#F43F5E] via-[#FB7185] to-[#F43F5E] hover:from-[#E11D48] hover:to-[#FB7185] transition-all shadow-lg hover:shadow-2xl shadow-rose-300/60 flex items-center justify-center gap-2 cursor-pointer hover:scale-105 active:scale-95"
+                  className="w-full sm:w-auto px-8 py-3.5 rounded-full font-child font-black text-sm text-white bg-gradient-to-r from-[#E11D48] via-[#BE123C] to-[#E11D48] hover:from-[#BE123C] hover:to-[#9F1239] transition-all shadow-lg hover:shadow-2xl shadow-rose-300/60 flex items-center justify-center gap-2 cursor-pointer hover:scale-105 active:scale-95"
                   id="submit-book-visit-btn"
                 >
                   <Calendar className="w-4 h-4 text-white" />

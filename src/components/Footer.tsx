@@ -67,10 +67,10 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
               <div className="flex items-center gap-3.5">
                 <div className="w-24 h-[54px] rounded-2xl bg-[#FDF8EC] p-0.5 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
                   <img
-                    src="/little-nest-org-logo.jpeg"
+                    src="/little-nest-org-logo.webp"
                     alt="Little Nest Montessori School Islamabad - Where Little Minds Grow"
-                    width={2752}
-                    height={1536}
+                    width={440}
+                    height={246}
                     className="w-full h-full object-contain rounded-[12px]"
                     referrerPolicy="no-referrer"
                     loading="lazy"
@@ -86,11 +86,11 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                 </div>
                 <div>
                   <div className="font-child text-2xl sm:text-3xl font-black tracking-tight text-[#1E3A8A]">
-                    LITTLE <span className="text-[#F43F5E]">NEST</span>
+                    LITTLE <span className="text-[#E11D48]">NEST</span>
                   </div>
-                  <div className="text-xs font-black text-amber-600 flex items-center gap-1">
+                  <div className="text-xs font-black text-amber-800 flex items-center gap-1">
                     <span>Where Little Minds Grow</span>
-                    <span>🌱</span>
+                    <span aria-hidden="true">🌱</span>
                   </div>
                 </div>
               </div>
@@ -101,15 +101,15 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
               {/* Admission Banner with Bright Rainbow Gradient Fill */}
               <div className="p-4 rounded-2xl bg-gradient-to-r from-rose-100/90 via-amber-100/90 via-emerald-100/80 to-sky-100/90 border-2 border-rose-300 shadow-sm">
-                <div className="font-child font-black text-xs text-[#F43F5E] mb-1 flex items-center gap-1.5">
-                  <Sparkles className="w-4 h-4 text-amber-500 fill-amber-500" />
+                <div className="font-child font-black text-xs text-[#BE123C] mb-1 flex items-center gap-1.5">
+                  <Sparkles className="w-4 h-4 text-amber-600 fill-amber-500" />
                   <span>Admissions Open for Session 2026</span>
                 </div>
                 <div className="text-stone-800 text-xs font-bold leading-relaxed">
                   Playgroup (2–3 Yrs) • Nursery (3–4 Yrs) • Kindergarten (4–6 Yrs)
                 </div>
-                <div className="mt-2 text-[11px] text-stone-600 font-medium flex items-center gap-1">
-                  <MapPin className="w-3.5 h-3.5 text-rose-500 shrink-0" />
+                <div className="mt-2 text-[11px] text-stone-700 font-medium flex items-center gap-1">
+                  <MapPin className="w-3.5 h-3.5 text-rose-700 shrink-0" />
                   <span>Campus: House 1460, Street 76, Sector I-14/3, Islamabad</span>
                 </div>
               </div>
@@ -119,13 +119,13 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
             <div className="flex flex-wrap gap-2.5 pt-2">
               <button
                 onClick={onOpenApply}
-                className="px-5 py-2.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-rose-500 via-pink-500 to-rose-600 hover:from-rose-600 hover:to-pink-700 transition-all shadow-md shadow-rose-300/60 hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
+                className="px-5 py-2.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-rose-600 via-pink-600 to-rose-700 hover:from-rose-700 hover:to-pink-800 transition-all shadow-md shadow-rose-300/60 hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
               >
                 <span>✨ Apply Online</span>
               </button>
               <button
                 onClick={() => onScrollTo('book-visit')}
-                className="px-5 py-2.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-sky-500 to-cyan-600 hover:from-sky-600 hover:to-cyan-700 transition-all shadow-md shadow-sky-300/50 hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
+                className="px-5 py-2.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-sky-700 to-cyan-700 hover:from-sky-800 hover:to-cyan-800 transition-all shadow-md shadow-sky-300/50 hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
               >
                 <span>📅 Book Visit</span>
               </button>
@@ -133,7 +133,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                 href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-4 py-2.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 transition-all shadow-md shadow-emerald-300/50 hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
+                className="px-4 py-2.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-emerald-700 to-teal-700 hover:from-emerald-800 hover:to-teal-800 transition-all shadow-md shadow-emerald-300/50 hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
               >
                 <MessageCircle className="w-3.5 h-3.5" />
                 <span>WhatsApp</span>
@@ -195,7 +195,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
 
           {/* Card 2: Campus & Visiting Desk with Amber Rainbow Fill */}
           <div className="md:col-span-6 bg-gradient-to-b from-amber-50/95 via-white/95 to-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 border-2 border-amber-300 shadow-xl shadow-amber-200/50 space-y-4">
-            <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-child font-black bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-xs">
+            <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-child font-black bg-gradient-to-r from-amber-700 to-orange-700 text-white shadow-xs">
               <span>🏫</span>
               <span>Campus & Visiting Desk</span>
             </div>

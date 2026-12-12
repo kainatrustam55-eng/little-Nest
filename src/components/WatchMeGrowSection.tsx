@@ -7,12 +7,12 @@ export const WatchMeGrowSection: React.FC = () => {
   const [selectedStage, setSelectedStage] = useState<GrowthJourneyStage>(GROWTH_JOURNEY[0]);
 
   const stepColors = [
-    { activeBg: 'bg-[#38BDF8] border-[#0284C7]', ring: 'ring-sky-200' },
-    { activeBg: 'bg-[#FB7185] border-[#E11D48]', ring: 'ring-rose-200' },
-    { activeBg: 'bg-[#84CC16] border-[#65A30D]', ring: 'ring-lime-200' },
-    { activeBg: 'bg-[#F59E0B] border-[#D97706]', ring: 'ring-amber-200' },
-    { activeBg: 'bg-[#A855F7] border-[#7E22CE]', ring: 'ring-purple-200' },
-    { activeBg: 'bg-[#14B8A6] border-[#0F766E]', ring: 'ring-teal-200' },
+    { activeBg: 'bg-[#0369A1] border-[#075985]', ring: 'ring-sky-200' },
+    { activeBg: 'bg-[#BE123C] border-[#9F1239]', ring: 'ring-rose-200' },
+    { activeBg: 'bg-[#3F6212] border-[#365314]', ring: 'ring-lime-200' },
+    { activeBg: 'bg-[#B45309] border-[#92400E]', ring: 'ring-amber-200' },
+    { activeBg: 'bg-[#7E22CE] border-[#6B21A8]', ring: 'ring-purple-200' },
+    { activeBg: 'bg-[#0F766E] border-[#115E59]', ring: 'ring-teal-200' },
   ];
 
   return (
@@ -113,13 +113,13 @@ export const WatchMeGrowSection: React.FC = () => {
 
               {/* Progress Flow navigation */}
               <div className="pt-2 flex items-center justify-between">
-                <span className="text-xs text-stone-500 font-bold">
+                <span className="text-xs text-stone-600 font-bold">
                   Step {selectedStage.step} of 6 in our developmental continuum
                 </span>
                 {selectedStage.step < 6 ? (
                   <button
                     onClick={() => setSelectedStage(GROWTH_JOURNEY[selectedStage.step])}
-                    className="font-child text-xs font-black text-[#0284C7] hover:text-[#0369A1] flex items-center gap-1 cursor-pointer hover:translate-x-1 transition-transform"
+                    className="font-child text-xs font-black text-[#0369A1] hover:text-[#1E3A8A] flex items-center gap-1 cursor-pointer hover:translate-x-1 transition-transform"
                   >
                     <span>Next: {GROWTH_JOURNEY[selectedStage.step].pillar}</span>
                     <ChevronRight className="w-4 h-4 stroke-[3]" />
@@ -127,7 +127,7 @@ export const WatchMeGrowSection: React.FC = () => {
                 ) : (
                   <button
                     onClick={() => setSelectedStage(GROWTH_JOURNEY[0])}
-                    className="font-child text-xs font-black text-[#0284C7] hover:text-[#0369A1] flex items-center gap-1 cursor-pointer hover:translate-x-1 transition-transform"
+                    className="font-child text-xs font-black text-[#0369A1] hover:text-[#1E3A8A] flex items-center gap-1 cursor-pointer hover:translate-x-1 transition-transform"
                   >
                     <span>Back to Step 1 (Confidence)</span>
                     <ChevronRight className="w-4 h-4 stroke-[3]" />

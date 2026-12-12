@@ -136,11 +136,20 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
             <div className="w-full max-w-md aspect-square rounded-2xl overflow-hidden bg-white shadow-md border border-white">
               {!posterError ? (
                 <img
-                  src="/little-nest-admissions-2026.png"
+                  src="/little-nest-admissions-2026.webp"
                   alt="Little Nest Montessori Admissions Open 2026-27 Pamphlet for Playgroup, Nursery and Kindergarten in Sector I-14/3 Islamabad"
+                  width={900}
+                  height={900}
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
-                  onError={() => setPosterError(true)}
+                  onError={(e) => {
+                    const img = e.currentTarget;
+                    if (!img.src.endsWith('/little-nest-admissions-2026.png')) {
+                      img.src = '/little-nest-admissions-2026.png';
+                    } else {
+                      setPosterError(true);
+                    }
+                  }}
                 />
               ) : (
                 <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-amber-100 via-rose-100 to-sky-100">
@@ -169,12 +178,12 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                   <Tag className="w-3.5 h-3.5 text-rose-600" />
                   <span>Admission Fee Discount Reserved</span>
                 </div>
-                <h3 className="text-2xl font-extrabold text-[#1E3A8A]">
+                <h2 className="text-2xl font-extrabold text-[#1E3A8A]">
                   Your Discount &amp; Admissions Guide Are On the Way!
-                </h3>
+                </h2>
                 <p className="text-sm text-stone-600 leading-relaxed">
                   We have registered <strong className="text-stone-900">{email}</strong> for our{' '}
-                  <strong className="text-[#F43F5E]">Special Admission Fee Discount</strong> on{' '}
+                  <strong className="text-[#BE123C]">Special Admission Fee Discount</strong> on{' '}
                   <strong className="text-stone-900">{selectedProgram}</strong> (Session 2026–27). Mention your email when booking a campus visit or applying online!
                 </p>
 
@@ -185,7 +194,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                       handleClose();
                       onOpenApply();
                     }}
-                    className="px-5 py-3 rounded-full font-bold text-xs text-white bg-[#F43F5E] hover:bg-[#E11D48] transition-all shadow-sm cursor-pointer inline-flex items-center justify-center gap-1.5"
+                    className="px-5 py-3 rounded-full font-bold text-xs text-white bg-[#E11D48] hover:bg-[#BE123C] transition-all shadow-sm cursor-pointer inline-flex items-center justify-center gap-1.5"
                   >
                     <Sparkles className="w-3.5 h-3.5" />
                     <span>Apply Online &amp; Claim Discount</span>
@@ -233,10 +242,10 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
 
                 <form onSubmit={handleSubmit} className="space-y-3.5">
                   {/* Age Group / Program Interest */}
-                  <div>
-                    <label className="block text-xs font-bold text-stone-800 mb-1.5">
+                  <div role="group" aria-labelledby="newsletter-program-label">
+                    <p id="newsletter-program-label" className="block text-xs font-bold text-stone-800 mb-1.5">
                       Select Child’s Program:
-                    </label>
+                    </p>
                     <div className="grid grid-cols-3 gap-2">
                       {['Playgroup (2–3 Yrs)', 'Nursery (3–4 Yrs)', 'Kindergarten (4–6 Yrs)'].map(
                         (prog) => {
@@ -300,7 +309,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="w-full py-3.5 px-5 rounded-full font-bold text-sm text-white bg-gradient-to-r from-[#F43F5E] to-[#E11D48] hover:from-[#E11D48] hover:to-[#BE123C] transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
+                    className="w-full py-3.5 px-5 rounded-full font-bold text-sm text-white bg-gradient-to-r from-[#E11D48] to-[#BE123C] hover:from-[#BE123C] hover:to-[#9F1239] transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 cursor-pointer disabled:opacity-70"
                   >
                     {submitting ? (
                       <>

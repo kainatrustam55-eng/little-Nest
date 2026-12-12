@@ -66,9 +66,9 @@ export const LearningAreasSection: React.FC = () => {
                 </p>
               </div>
 
-              <div className="mt-5 pt-3 border-t border-stone-200/60 flex items-center justify-between text-xs font-child font-bold text-stone-700 group-hover:text-sky-700 transition-colors">
+              <div className="mt-5 pt-3 border-t border-stone-200/60 flex items-center justify-between text-xs font-child font-bold text-stone-800 group-hover:text-sky-900 transition-colors">
                 <span className="group-hover:translate-x-0.5 transition-transform">View Full Experience</span>
-                <ChevronRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform stroke-[3] text-sky-600" />
+                <ChevronRight className="w-4 h-4 group-hover:translate-x-1.5 transition-transform stroke-[3] text-sky-800" />
               </div>
             </div>
           ))}
@@ -80,7 +80,7 @@ export const LearningAreasSection: React.FC = () => {
             <div className="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-7 shadow-2xl border-2 border-sky-100 relative">
               <button
                 onClick={() => setSelectedArea(null)}
-                className="absolute top-4 right-4 p-2 rounded-full text-stone-400 hover:text-stone-700 hover:bg-stone-100 transition-colors cursor-pointer"
+                className="absolute top-4 right-4 p-2 rounded-full text-stone-600 hover:text-stone-900 hover:bg-stone-100 transition-colors cursor-pointer"
                 aria-label="Close"
               >
                 <X className="w-5 h-5" />
@@ -91,13 +91,13 @@ export const LearningAreasSection: React.FC = () => {
                   {selectedArea.icon}
                 </span>
                 <div>
-                  <span className="text-[11px] font-child font-bold text-sky-800 bg-sky-50 px-3 py-0.5 rounded-full">
+                  <span className="text-[11px] font-child font-bold text-sky-900 bg-sky-100 px-3 py-0.5 rounded-full">
                     Little Nest Experience
                   </span>
                   <h3 className="font-child text-2xl font-black text-stone-900 mt-1">
                     {selectedArea.title}
                   </h3>
-                  <div className="text-xs text-stone-500 font-medium">
+                  <div className="text-xs text-stone-600 font-medium">
                     {selectedArea.subtitle}
                   </div>
                 </div>
@@ -109,15 +109,15 @@ export const LearningAreasSection: React.FC = () => {
                 </p>
               </div>
 
-              <div className="text-xs text-stone-500 flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-amber-500 shrink-0" />
+              <div className="text-xs text-stone-600 flex items-center gap-2">
+                <Sparkles className="w-4 h-4 text-amber-600 shrink-0" />
                 <span>Nurtured every day in Playgroup, Nursery, and Kindergarten.</span>
               </div>
 
               <div className="mt-5 pt-3 border-t border-stone-100 flex justify-end">
                 <button
                   onClick={() => setSelectedArea(null)}
-                  className="px-6 py-2.5 rounded-full font-child font-bold text-xs text-white bg-sky-600 hover:bg-sky-700 transition-colors cursor-pointer"
+                  className="px-6 py-2.5 rounded-full font-child font-bold text-xs text-white bg-sky-700 hover:bg-sky-800 transition-colors cursor-pointer"
                 >
                   Close Experience
                 </button>

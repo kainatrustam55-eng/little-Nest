@@ -53,7 +53,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               {/* Vibrant Main Headline */}
               <h1 className="font-child text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15] text-[#1E3A8A]">
                 Little Nest Montessori School
-                <span className="block text-xl sm:text-2xl lg:text-[1.9rem] text-[#F43F5E] mt-2 drop-shadow-xs font-black leading-snug">
+                <span className="block text-xl sm:text-2xl lg:text-[1.9rem] text-[#E11D48] mt-2 drop-shadow-xs font-black leading-snug">
                   Best Montessori, Preschool, Playgroup &amp; Kindergarten in Islamabad &amp; Rawalpindi
                 </span>
               </h1>
@@ -64,15 +64,15 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               </div>
 
               {/* Keyword-Rich Subtitle for SEO & Parents */}
-              <p className="text-stone-600 font-medium text-sm sm:text-base max-w-lg leading-relaxed pt-1">
-                Looking for the best <strong className="font-bold text-stone-800">school near me</strong> or top <strong className="font-bold text-stone-800">Montessori near me</strong>? Welcome to <strong className="font-bold text-stone-800">Little Nest Montessori</strong> — the #1 rated preschool, playgroup, and kindergarten in Islamabad & Rawalpindi, located in Sector I-14/3. Nurturing joyful independence, bilingual phonics, and hands-on discovery.
+              <p className="text-stone-700 font-medium text-sm sm:text-base max-w-lg leading-relaxed pt-1">
+                Looking for the best <strong className="font-bold text-stone-900">school near me</strong> or top <strong className="font-bold text-stone-900">Montessori near me</strong>? Welcome to <strong className="font-bold text-stone-900">Little Nest Montessori</strong> — the #1 rated preschool, playgroup, and kindergarten in Islamabad &amp; Rawalpindi, located in Sector I-14/3. Nurturing joyful independence, bilingual phonics, and hands-on discovery.
               </p>
 
               {/* Action Buttons (Pill buttons matching reference: Enroll Now pink + Learn More white) */}
               <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
                 <button
                   onClick={onOpenApply}
-                  className="px-7 py-3.5 rounded-full font-child font-black text-sm text-white bg-[#F43F5E] hover:bg-[#E11D48] transition-all shadow-md hover:shadow-xl flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
+                  className="px-7 py-3.5 rounded-full font-child font-black text-sm text-white bg-[#E11D48] hover:bg-[#BE123C] transition-all shadow-md hover:shadow-xl flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
                   id="hero-enroll-now-btn"
                 >
                   <span>Enroll Now</span>
@@ -81,7 +81,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
 
                 <button
                   onClick={() => onScrollTo('book-visit')}
-                  className="px-7 py-3.5 rounded-full font-child font-bold text-sm text-stone-700 bg-white hover:bg-stone-50 transition-all border-2 border-stone-200 hover:border-sky-300 shadow-xs flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
+                  className="px-7 py-3.5 rounded-full font-child font-bold text-sm text-stone-800 bg-white hover:bg-stone-50 transition-all border-2 border-stone-300 hover:border-sky-400 shadow-xs flex items-center gap-2 hover:scale-105 active:scale-95 cursor-pointer"
                   id="hero-learn-more-btn"
                 >
                   <span>Book a Visit</span>
@@ -90,7 +90,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
 
                 <button
                   onClick={() => onScrollTo('programs')}
-                  className="px-5 py-3.5 rounded-full font-child font-bold text-xs text-sky-700 hover:text-sky-900 transition-colors"
+                  className="px-5 py-3.5 rounded-full font-child font-bold text-xs text-sky-900 hover:text-[#1E3A8A] transition-colors cursor-pointer"
                 >
                   Explore Classes 🧸
                 </button>
@@ -135,31 +135,33 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               <div className="relative z-10 w-full max-w-sm rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-white ring-2 ring-sky-200/80">
                 <div className="aspect-[3/4] w-full overflow-hidden bg-amber-50 relative">
                   <img
-                    src="/little-nest-classroom-shapes.png"
+                    src="/little-nest-classroom-shapes.webp"
                     alt="Little Nest Montessori School preschool students learning with shape puzzles and workbooks in Sector I-14/3, Islamabad"
-                    width={1086}
-                    height={1448}
+                    width={700}
+                    height={933}
                     fetchPriority="high"
                     className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                     onError={(e) => {
                       const img = e.currentTarget;
-                      if (img.src !== SCHOOL_IMAGES.learningActivity) {
+                      if (!img.src.endsWith('/little-nest-classroom-shapes.png')) {
+                        img.src = '/little-nest-classroom-shapes.png';
+                      } else if (img.src !== SCHOOL_IMAGES.learningActivity) {
                         img.src = SCHOOL_IMAGES.learningActivity;
                       }
                     }}
                   />
                   {/* Bottom overlay pill on photo */}
-                  <div className="absolute bottom-3 left-3 right-3 bg-white/90 backdrop-blur-xs px-3.5 py-2 rounded-2xl border border-white/80 shadow-xs flex items-center justify-between">
+                  <div className="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-xs px-3.5 py-2 rounded-2xl border border-white/80 shadow-xs flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <div className="w-6 h-6 rounded-full bg-rose-100 text-rose-600 flex items-center justify-center text-xs font-bold">
+                      <div className="w-6 h-6 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center text-xs font-bold">
                         ❤️
                       </div>
-                      <div className="text-[11px] font-black text-stone-800">
+                      <div className="text-[11px] font-black text-stone-900">
                         Happy Minds • Safe Hands
                       </div>
                     </div>
-                    <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full">
+                    <span className="text-[10px] font-bold text-emerald-800 bg-emerald-100 px-2 py-0.5 rounded-full">
                       I-14/3 Islamabad
                     </span>
                   </div>
@@ -172,31 +174,31 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   🎨
                 </div>
                 <div className="text-left">
-                  <div className="text-xs font-black text-stone-800">Hands-on Learning</div>
-                  <div className="text-[10px] text-stone-500">Every child learns at their own pace</div>
+                  <div className="text-xs font-black text-stone-900">Hands-on Learning</div>
+                  <div className="text-[10px] text-stone-600">Every child learns at their own pace</div>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* 3. FOUR VIBRANT COLOR FEATURE CARDS (Kids Edition with Rich Gradients & Hover Bounce) */}
+          {/* 3. FOUR VIBRANT COLOR FEATURE CARDS (WCAG AA Accessible Contrast) */}
           <div className="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            {/* Card 1: Play & Learn (Sky Blue to Cyan) */}
-            <div className="bg-gradient-to-br from-[#38BDF8] to-[#0284C7] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
+            {/* Card 1: Play & Learn */}
+            <div className="bg-gradient-to-br from-[#0284C7] to-[#0369A1] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
               <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white/15 rounded-full pointer-events-none group-hover:scale-125 transition-transform" />
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
                   <div className="flex items-center gap-2">
-                    <span className="text-2xl group-hover:scale-125 group-hover:rotate-12 transition-transform">🧩</span>
-                    <h3 className="font-child text-lg font-black tracking-wide">Play & Learn</h3>
+                    <span className="text-2xl group-hover:scale-125 group-hover:rotate-12 transition-transform" aria-hidden="true">🧩</span>
+                    <h2 className="font-child text-lg font-black tracking-wide">Play &amp; Learn</h2>
                   </div>
-                  <span className="text-[10px] font-child font-black bg-white/25 backdrop-blur-xs px-2.5 py-0.5 rounded-full">
+                  <span className="text-[10px] font-child font-black bg-sky-950/35 px-2.5 py-0.5 rounded-full">
                     Ages 2-6
                   </span>
                 </div>
 
                 {/* Circular Photo */}
-                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-sky-200 ring-2 ring-white/50">
+                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-sky-800 ring-2 ring-white/50">
                   <img
                     src={SCHOOL_IMAGES.learningActivity}
                     alt="Play & Learn Montessori sensorial activities at Little Nest Montessori Islamabad"
@@ -206,36 +208,36 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   />
                 </div>
 
-                <p className="text-xs text-sky-50 leading-relaxed text-center mb-5 font-medium">
+                <p className="text-xs text-white leading-relaxed text-center mb-5 font-medium">
                   Fun Montessori sensorial activities that encourage curiosity, motor skills, and creative problem-solving.
                 </p>
               </div>
 
               <button
                 onClick={() => onScrollTo('programs')}
-                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#0284C7] bg-white hover:bg-sky-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
+                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#0369A1] bg-white hover:bg-sky-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
               >
                 <span>Read More</span>
                 <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
               </button>
             </div>
 
-            {/* Card 2: Growing Together (Strawberry Rose to Bubblegum Pink) */}
-            <div className="bg-gradient-to-br from-[#FB7185] to-[#F43F5E] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
+            {/* Card 2: Growing Together */}
+            <div className="bg-gradient-to-br from-[#E11D48] to-[#BE123C] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
               <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white/15 rounded-full pointer-events-none group-hover:scale-125 transition-transform" />
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
                   <div className="flex items-center gap-2">
-                    <span className="text-2xl group-hover:scale-125 group-hover:-rotate-12 transition-transform">💛</span>
-                    <h3 className="font-child text-lg font-black tracking-wide">Growing Together</h3>
+                    <span className="text-2xl group-hover:scale-125 group-hover:-rotate-12 transition-transform" aria-hidden="true">💛</span>
+                    <h2 className="font-child text-lg font-black tracking-wide">Growing Together</h2>
                   </div>
-                  <span className="text-[10px] font-child font-black bg-white/25 backdrop-blur-xs px-2.5 py-0.5 rounded-full">
+                  <span className="text-[10px] font-child font-black bg-rose-950/35 px-2.5 py-0.5 rounded-full">
                     Social Joy
                   </span>
                 </div>
 
                 {/* Circular Photo */}
-                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-rose-200 ring-2 ring-white/50">
+                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-rose-800 ring-2 ring-white/50">
                   <img
                     src={SCHOOL_IMAGES.outdoorPlay}
                     alt="Growing Together in outdoor play and social development at Little Nest I-14 Islamabad"
@@ -245,36 +247,36 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   />
                 </div>
 
-                <p className="text-xs text-rose-50 leading-relaxed text-center mb-5 font-medium">
+                <p className="text-xs text-white leading-relaxed text-center mb-5 font-medium">
                   Building confidence, friendships, sharing, emotional intelligence, and mutual respect in circle time.
                 </p>
               </div>
 
               <button
                 onClick={() => onScrollTo('parents')}
-                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#E11D48] bg-white hover:bg-rose-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
+                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#BE123C] bg-white hover:bg-rose-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
               >
                 <span>Read More</span>
                 <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
               </button>
             </div>
 
-            {/* Card 3: Smart Start (Apple Lime to Fresh Green) */}
-            <div className="bg-gradient-to-br from-[#A3E635] to-[#65A30D] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
+            {/* Card 3: Smart Start */}
+            <div className="bg-gradient-to-br from-[#4D7C0F] to-[#3F6212] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
               <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white/15 rounded-full pointer-events-none group-hover:scale-125 transition-transform" />
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
                   <div className="flex items-center gap-2">
-                    <span className="text-2xl group-hover:scale-125 group-hover:rotate-12 transition-transform">📖</span>
-                    <h3 className="font-child text-lg font-black tracking-wide">Smart Start</h3>
+                    <span className="text-2xl group-hover:scale-125 group-hover:rotate-12 transition-transform" aria-hidden="true">📖</span>
+                    <h2 className="font-child text-lg font-black tracking-wide">Smart Start</h2>
                   </div>
-                  <span className="text-[10px] font-child font-black bg-white/25 backdrop-blur-xs px-2.5 py-0.5 rounded-full">
-                    Phonics & Math
+                  <span className="text-[10px] font-child font-black bg-lime-950/35 px-2.5 py-0.5 rounded-full">
+                    Phonics &amp; Math
                   </span>
                 </div>
 
                 {/* Circular Photo */}
-                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-lime-200 ring-2 ring-white/50">
+                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-lime-800 ring-2 ring-white/50">
                   <img
                     src={SCHOOL_IMAGES.artCreative}
                     alt="Smart Start phonics and early mathematics at Little Nest Montessori Islamabad"
@@ -284,36 +286,36 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   />
                 </div>
 
-                <p className="text-xs text-lime-50 leading-relaxed text-center mb-5 font-medium">
+                <p className="text-xs text-white leading-relaxed text-center mb-5 font-medium">
                   Early language phonics, mathematical exploration, and practical life skills designed for bright futures.
                 </p>
               </div>
 
               <button
                 onClick={() => onScrollTo('programs')}
-                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#65A30D] bg-white hover:bg-lime-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
+                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#3F6212] bg-white hover:bg-lime-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
               >
                 <span>Read More</span>
                 <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
               </button>
             </div>
 
-            {/* Card 4: Safe & Caring (Sunshine Tangerine to Amber) */}
-            <div className="bg-gradient-to-br from-[#FBBF24] to-[#D97706] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
+            {/* Card 4: Safe & Caring */}
+            <div className="bg-gradient-to-br from-[#B45309] to-[#92400E] rounded-3xl p-6 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 border-2 border-white/40">
               <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-white/15 rounded-full pointer-events-none group-hover:scale-125 transition-transform" />
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
                   <div className="flex items-center gap-2">
-                    <span className="text-2xl group-hover:scale-125 group-hover:-rotate-12 transition-transform">🛡️</span>
-                    <h3 className="font-child text-lg font-black tracking-wide">Safe & Caring</h3>
+                    <span className="text-2xl group-hover:scale-125 group-hover:-rotate-12 transition-transform" aria-hidden="true">🛡️</span>
+                    <h2 className="font-child text-lg font-black tracking-wide">Safe &amp; Caring</h2>
                   </div>
-                  <span className="text-[10px] font-child font-black bg-white/25 backdrop-blur-xs px-2.5 py-0.5 rounded-full">
+                  <span className="text-[10px] font-child font-black bg-amber-950/35 px-2.5 py-0.5 rounded-full">
                     Peace of Mind
                   </span>
                 </div>
 
                 {/* Circular Photo */}
-                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-amber-200 ring-2 ring-white/50">
+                <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-white shadow-lg mb-4 bg-amber-800 ring-2 ring-white/50">
                   <img
                     src={SCHOOL_IMAGES.learningActivity}
                     alt="Safe and caring Montessori early learning environment in Sector I-14/3 Islamabad"
@@ -323,14 +325,14 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   />
                 </div>
 
-                <p className="text-xs text-amber-50 leading-relaxed text-center mb-5 font-medium">
+                <p className="text-xs text-white leading-relaxed text-center mb-5 font-medium">
                   A safe, happy, and home-like nurturing environment in Sector I-14/3 for every single child to thrive.
                 </p>
               </div>
 
               <button
                 onClick={() => onScrollTo('contact')}
-                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#D97706] bg-white hover:bg-amber-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
+                className="w-full py-2.5 rounded-full font-child font-black text-xs text-[#92400E] bg-white hover:bg-amber-50 shadow-md flex items-center justify-center gap-1 transition-all cursor-pointer hover:scale-105 active:scale-95"
               >
                 <span>Read More</span>
                 <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />

@@ -53,9 +53,9 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
             <Sparkles className="w-3.5 h-3.5 text-amber-700" />
             <span>Admissions Open 2026</span>
           </div>
-          <h3 className="text-xl sm:text-2xl font-black text-[#193223]">
+          <h2 className="text-xl sm:text-2xl font-black text-[#193223]">
             Apply for Admission
-          </h3>
+          </h2>
           <p className="text-xs text-stone-600 mt-1">
             Little Nest Montessori • Sector I-14/3, Islamabad
           </p>
@@ -63,10 +63,10 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
 
         {submitted ? (
           <div className="text-center py-6 space-y-3">
-            <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 mx-auto flex items-center justify-center text-xl">
+            <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-800 mx-auto flex items-center justify-center text-xl">
               ✓
             </div>
-            <h4 className="text-lg font-bold text-stone-900">Application Sent</h4>
+            <h3 className="text-lg font-bold text-stone-900">Application Sent</h3>
             <p className="text-xs text-stone-600">
               We have forwarded your details to our admissions desk on WhatsApp.
             </p>
@@ -80,11 +80,12 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
         ) : (
           <form onSubmit={handleSend} className="space-y-3.5">
             <div>
-              <label className="text-xs font-bold text-stone-700 block mb-1 flex items-center gap-1">
-                <Baby className="w-3.5 h-3.5 text-stone-400" />
+              <label htmlFor="apply-child-name" className="text-xs font-bold text-stone-700 block mb-1 flex items-center gap-1">
+                <Baby className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                 <span>Child's Name *</span>
               </label>
               <input
+                id="apply-child-name"
                 type="text"
                 required
                 value={childName}
@@ -95,10 +96,11 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
             </div>
 
             <div>
-              <label className="text-xs font-bold text-stone-700 block mb-1">
+              <label htmlFor="apply-child-age" className="text-xs font-bold text-stone-700 block mb-1">
                 Child's Age *
               </label>
               <input
+                id="apply-child-age"
                 type="text"
                 required
                 value={childAge}
@@ -109,11 +111,12 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
             </div>
 
             <div>
-              <label className="text-xs font-bold text-stone-700 block mb-1 flex items-center gap-1">
-                <User className="w-3.5 h-3.5 text-stone-400" />
+              <label htmlFor="apply-parent-name" className="text-xs font-bold text-stone-700 block mb-1 flex items-center gap-1">
+                <User className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                 <span>Parent's Name *</span>
               </label>
               <input
+                id="apply-parent-name"
                 type="text"
                 required
                 value={parentName}
@@ -124,11 +127,12 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
             </div>
 
             <div>
-              <label className="text-xs font-bold text-stone-700 block mb-1 flex items-center gap-1">
-                <Phone className="w-3.5 h-3.5 text-stone-400" />
+              <label htmlFor="apply-phone" className="text-xs font-bold text-stone-700 block mb-1 flex items-center gap-1">
+                <Phone className="w-3.5 h-3.5 text-stone-500" aria-hidden="true" />
                 <span>Phone Number *</span>
               </label>
               <input
+                id="apply-phone"
                 type="tel"
                 required
                 value={phone}
@@ -138,10 +142,10 @@ export const ApplyModal: React.FC<ApplyModalProps> = ({ isOpen, onClose, default
               />
             </div>
 
-            <div>
-              <label className="text-xs font-bold text-stone-700 block mb-1">
+            <div role="group" aria-labelledby="apply-program-label">
+              <p id="apply-program-label" className="text-xs font-bold text-stone-700 block mb-1">
                 Program applying for:
-              </label>
+              </p>
               <div className="grid grid-cols-3 gap-1.5">
                 {['Playgroup', 'Nursery', 'Kindergarten'].map((prog) => (
                   <button

@@ -23,11 +23,11 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
       return {
         cardBg: 'bg-gradient-to-b from-sky-50/80 to-white',
         cardBorder: 'border-2 border-sky-300 hover:border-sky-400 shadow-lg shadow-sky-100/60',
-        badgeBg: 'bg-gradient-to-r from-sky-400 to-cyan-500',
+        badgeBg: 'bg-gradient-to-r from-sky-700 to-cyan-700',
         badgeText: 'text-white',
         borderHover: 'hover:border-sky-400',
         tagBg: 'bg-sky-100/70 text-sky-950 border-2 border-sky-200',
-        btnBg: 'bg-gradient-to-r from-sky-400 to-cyan-600 hover:from-sky-500 hover:to-cyan-700 text-white shadow-md shadow-sky-300/40',
+        btnBg: 'bg-gradient-to-r from-sky-600 to-cyan-700 hover:from-sky-700 hover:to-cyan-800 text-white shadow-md shadow-sky-300/40',
         icon: '🧸',
       };
     }
@@ -35,22 +35,22 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
       return {
         cardBg: 'bg-gradient-to-b from-rose-50/80 to-white',
         cardBorder: 'border-2 border-rose-300 hover:border-rose-400 shadow-lg shadow-rose-100/60',
-        badgeBg: 'bg-gradient-to-r from-rose-400 to-pink-500',
+        badgeBg: 'bg-gradient-to-r from-rose-600 to-pink-700',
         badgeText: 'text-white',
         borderHover: 'hover:border-rose-400',
         tagBg: 'bg-rose-100/70 text-rose-950 border-2 border-rose-200',
-        btnBg: 'bg-gradient-to-r from-rose-500 to-pink-600 hover:from-rose-600 hover:to-pink-700 text-white shadow-md shadow-rose-300/40',
+        btnBg: 'bg-gradient-to-r from-rose-600 to-pink-700 hover:from-rose-700 hover:to-pink-800 text-white shadow-md shadow-rose-300/40',
         icon: '🎨',
       };
     }
     return {
       cardBg: 'bg-gradient-to-b from-lime-50/80 to-white',
       cardBorder: 'border-2 border-lime-300 hover:border-lime-400 shadow-lg shadow-lime-100/60',
-      badgeBg: 'bg-gradient-to-r from-lime-500 to-emerald-500',
+      badgeBg: 'bg-gradient-to-r from-lime-700 to-emerald-700',
       badgeText: 'text-white',
       borderHover: 'hover:border-lime-400',
       tagBg: 'bg-lime-100/70 text-lime-950 border-2 border-lime-200',
-      btnBg: 'bg-gradient-to-r from-lime-600 to-emerald-600 hover:from-lime-700 hover:to-emerald-700 text-white shadow-md shadow-lime-300/40',
+      btnBg: 'bg-gradient-to-r from-lime-700 to-emerald-700 hover:from-lime-800 hover:to-emerald-800 text-white shadow-md shadow-lime-300/40',
       icon: '🎓',
     };
   };
@@ -122,7 +122,7 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
                       <h3 className="font-child text-2xl font-black text-[#1E3A8A] tracking-tight">
                         Montessori {program.name}
                       </h3>
-                      <div className="text-xs font-bold text-stone-500">
+                      <div className="text-xs font-bold text-stone-600">
                         {program.tagline} • Little Nest I-14/3
                       </div>
                     </div>

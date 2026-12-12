@@ -60,7 +60,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenApply, onS
                     href={`https://maps.google.com/?q=${encodeURIComponent(SCHOOL_INFO.address)}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-xs font-child font-black text-sky-600 hover:text-sky-800 mt-3 hover:translate-x-1 transition-transform"
+                    className="inline-flex items-center gap-1.5 text-xs font-child font-black text-sky-800 hover:text-sky-950 mt-3 hover:translate-x-1 transition-transform"
                   >
                     <Navigation className="w-3.5 h-3.5" />
                     <span>Get Directions on Google Maps</span>
@@ -156,21 +156,21 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenApply, onS
                   <Sparkles className="w-3.5 h-3.5 text-amber-500 fill-amber-500" />
                   <span>Connect On Social Media</span>
                 </span>
-                <span className="text-[11px] font-bold text-rose-500">Live Classroom Updates</span>
+                <span className="text-[11px] font-bold text-rose-700">Live Classroom Updates</span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                 <a
                   href={SCHOOL_INFO.instagramUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2.5 rounded-2xl bg-gradient-to-r from-purple-600 via-rose-500 to-amber-500 text-white flex items-center gap-2 font-child font-bold text-xs shadow-md shadow-rose-200/50 hover:scale-102 active:scale-95 transition-all"
+                  className="p-2.5 rounded-2xl bg-gradient-to-r from-purple-700 via-rose-700 to-amber-700 text-white flex items-center gap-2 font-child font-bold text-xs shadow-md shadow-rose-200/50 hover:scale-102 active:scale-95 transition-all"
                   title="Follow Little Nest on Instagram"
                 >
                   <div className="w-7 h-7 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
                     <Instagram className="w-4 h-4 text-white" />
                   </div>
                   <div className="truncate text-left">
-                    <div className="text-[10px] text-white/85 leading-none">Instagram</div>
+                    <div className="text-[10px] text-white/95 leading-none">Instagram</div>
                     <div className="text-xs font-black truncate">@littlenest</div>
                   </div>
                 </a>
@@ -179,14 +179,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenApply, onS
                   href={SCHOOL_INFO.facebookUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="p-2.5 rounded-2xl bg-[#1877F2] text-white flex items-center gap-2 font-child font-bold text-xs shadow-md shadow-blue-200/50 hover:scale-102 active:scale-95 transition-all"
+                  className="p-2.5 rounded-2xl bg-[#1558B0] text-white flex items-center gap-2 font-child font-bold text-xs shadow-md shadow-blue-200/50 hover:scale-102 active:scale-95 transition-all"
                   title="Follow Little Nest on Facebook"
                 >
                   <div className="w-7 h-7 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
                     <Facebook className="w-4 h-4 text-white" />
                   </div>
                   <div className="truncate text-left">
-                    <div className="text-[10px] text-white/85 leading-none">Facebook</div>
+                    <div className="text-[10px] text-white/95 leading-none">Facebook</div>
                     <div className="text-xs font-black truncate">Facebook Page</div>
                   </div>
                 </a>
@@ -243,7 +243,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenApply, onS
                 href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}?text=Assalam-o-Alaikum!%20I%20would%20like%20directions%20to%20Little%20Nest%20in%20I-14/3.`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-6 py-3.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 transition-all shadow-md shadow-emerald-200 flex items-center gap-1.5 cursor-pointer hover:scale-105 active:scale-95"
+                className="px-6 py-3.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-emerald-700 to-teal-800 hover:from-emerald-800 hover:to-teal-900 transition-all shadow-md shadow-emerald-200 flex items-center gap-1.5 cursor-pointer hover:scale-105 active:scale-95"
               >
                 <MessageCircle className="w-4 h-4" />
                 <span>Ask for Location on WhatsApp</span>

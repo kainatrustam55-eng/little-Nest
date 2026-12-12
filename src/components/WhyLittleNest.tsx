@@ -148,16 +148,16 @@ export const WhyLittleNest: React.FC<WhyLittleNestProps> = ({ onOpenApply, onScr
         {/* Bottom Callout Banner in Rainbow Cotton Candy Gradient */}
         <div className="bg-gradient-to-r from-pink-100 via-sky-100 via-emerald-100 to-amber-100 p-6 sm:p-8 rounded-3xl border-2 border-white shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-center sm:text-left">
-            <h4 className="font-child text-xl sm:text-2xl font-black text-[#1E3A8A]">
+            <h3 className="font-child text-xl sm:text-2xl font-black text-[#1E3A8A]">
               Want to see our Montessori classroom in action?
-            </h4>
+            </h3>
             <p className="text-xs sm:text-sm text-stone-700 mt-1 font-medium">
               We warmly invite parents for a morning walk-through during working hours.
             </p>
           </div>
           <button
             onClick={() => onScrollTo('book-visit')}
-            className="px-8 py-3.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 transition-all shadow-md shadow-pink-300/50 hover:shadow-xl shrink-0 flex items-center gap-1.5 cursor-pointer hover:scale-105 active:scale-95"
+            className="px-8 py-3.5 rounded-full font-child font-black text-xs text-white bg-gradient-to-r from-rose-600 to-pink-700 hover:from-rose-700 hover:to-pink-800 transition-all shadow-md shadow-pink-300/50 hover:shadow-xl shrink-0 flex items-center gap-1.5 cursor-pointer hover:scale-105 active:scale-95"
           >
             <span>Book a Visit</span>
             <ChevronRight className="w-4 h-4 stroke-[3]" />

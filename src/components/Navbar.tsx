@@ -33,10 +33,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           <div className="relative shrink-0">
             <div className="w-20 h-[45px] sm:w-24 sm:h-[54px] rounded-2xl bg-[#FDF8EC] border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
               <img
-                src="/little-nest-org-logo.jpeg"
+                src="/little-nest-org-logo.webp"
                 alt="Little Nest Montessori School - Best Preschool in Sector I-14/3 Islamabad"
-                width={2752}
-                height={1536}
+                width={440}
+                height={246}
                 className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"
                 onError={(e) => {
@@ -49,7 +49,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
                 }}
               />
             </div>
-            <span className="absolute -bottom-1 -right-1 text-xs sm:text-sm animate-bounce pointer-events-none">
+            <span className="absolute -bottom-1 -right-1 text-xs sm:text-sm animate-bounce pointer-events-none" aria-hidden="true">
               ☀️
             </span>
           </div>
@@ -57,12 +57,12 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           <div>
             <div className="flex items-center gap-1.5">
               <span className="font-child text-xl sm:text-2xl font-black tracking-tight text-[#1E3A8A]">
-                LITTLE <span className="text-[#F43F5E]">NEST</span>
+                LITTLE <span className="text-[#E11D48]">NEST</span>
               </span>
             </div>
-            <div className="text-[11px] font-bold text-amber-600 flex items-center gap-1 leading-none">
+            <div className="text-[11px] font-bold text-amber-800 flex items-center gap-1 leading-none">
               <span>Where Little Minds Grow</span>
-              <Heart className="w-3 h-3 text-rose-500 fill-rose-500 inline" />
+              <Heart className="w-3 h-3 text-rose-600 fill-rose-600 inline" aria-hidden="true" />
             </div>
           </div>
         </button>
@@ -71,7 +71,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
         <div className="hidden md:flex items-center gap-2 lg:gap-2.5">
           <a
             href={`tel:${SCHOOL_INFO.phone}`}
-            className="px-3.5 lg:px-4 py-2.5 rounded-full font-child font-bold text-xs text-white bg-emerald-600 hover:bg-emerald-700 transition-all shadow-md hover:shadow-lg flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"
+            className="px-3.5 lg:px-4 py-2.5 rounded-full font-child font-bold text-xs text-white bg-emerald-700 hover:bg-emerald-800 transition-all shadow-md hover:shadow-lg flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"
             id="nav-call-us-top-btn"
             title={`Call Little Nest at ${SCHOOL_INFO.phoneFormatted}`}
           >
@@ -81,7 +81,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={() => handleNavClick('book-visit')}
-            className="px-4 lg:px-5 py-2.5 rounded-full font-child font-bold text-xs text-white bg-[#F43F5E] hover:bg-[#E11D48] transition-all shadow-md hover:shadow-lg flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"
+            className="px-4 lg:px-5 py-2.5 rounded-full font-child font-bold text-xs text-white bg-[#E11D48] hover:bg-[#BE123C] transition-all shadow-md hover:shadow-lg flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"
             id="nav-book-visit-top-btn"
           >
             <Calendar className="w-3.5 h-3.5 text-white" />
@@ -90,10 +90,10 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
 
           <button
             onClick={onOpenApply}
-            className="px-4 lg:px-5 py-2.5 rounded-full font-child font-black text-xs uppercase tracking-wider text-white bg-sky-600 hover:bg-sky-700 transition-all shadow-md hover:shadow-lg flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"
+            className="px-4 lg:px-5 py-2.5 rounded-full font-child font-black text-xs uppercase tracking-wider text-white bg-sky-700 hover:bg-sky-800 transition-all shadow-md hover:shadow-lg flex items-center gap-1.5 hover:scale-105 active:scale-95 cursor-pointer"
             id="nav-apply-top-btn"
           >
-            <Sparkles className="w-3.5 h-3.5 text-amber-300" />
+            <Sparkles className="w-3.5 h-3.5 text-amber-200" />
             <span>Apply Now</span>
           </button>
 
@@ -136,7 +136,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
         <div className="flex items-center gap-2 md:hidden">
           <button
             onClick={onOpenApply}
-            className="px-3.5 py-1.5 rounded-full font-child font-bold text-xs text-white bg-[#F43F5E]"
+            className="px-3.5 py-1.5 rounded-full font-child font-bold text-xs text-white bg-[#E11D48]"
           >
             Apply Now
           </button>
@@ -220,7 +220,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           <button
             onClick={() => handleNavClick('blogs')}
             className={`transition-colors py-1 flex items-center gap-1 group cursor-pointer ${
-              currentPage === 'blogs' ? 'text-[#F43F5E] font-extrabold' : 'hover:text-[#F43F5E]'
+              currentPage === 'blogs' ? 'text-[#BE123C] font-extrabold' : 'hover:text-[#BE123C]'
             }`}
           >
             <span className="text-sm group-hover:scale-110 transition-transform">📖</span>
