@@ -139,9 +139,9 @@ export default function App() {
       if (ogUrl) ogUrl.content = canonicalUrl;
       if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-classroom-shapes.png';
     } else {
-      const homeTitle = 'Little Nest Montessori School | Preschool in I-14/3 Islamabad';
+      const homeTitle = 'Little Nest Montessori | Preschool in I-14/3 Islamabad';
       const homeDesc =
-        'Little Nest Montessori School in Sector I-14/3 is a top Montessori, preschool & kindergarten school in Islamabad & Rawalpindi (ages 2–6). Admissions open!';
+        'Little Nest Montessori in I-14/3 Islamabad offers Playgroup (2–3), Nursery (3–4) & Kindergarten (4–6) with an Oxford-based syllabus & Montessori learning.';
       document.title = homeTitle;
       if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/';
       if (metaDesc) metaDesc.content = homeDesc;

@@ -169,6 +169,7 @@ Disallow: /assets/aistudio/
 Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 # Sitemaps
 Sitemap: https://www.littlenestschool.com/sitemap.xml

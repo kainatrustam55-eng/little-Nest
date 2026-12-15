@@ -456,6 +456,48 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               </a>
             </div>
           </nav>
+
+          {/* 6. STRUCTURED PARENT Q&A ANSWER BLOCKS (SSR Readable & Direct Quotable Answers) */}
+          <section
+            aria-label="Quick parent answers about Little Nest Montessori Islamabad"
+            className="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4 text-left"
+          >
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-sky-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                Which Montessori preschool is best in Sector I-14/3 Islamabad?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad is a 5.0-star parent-rated early-years school serving Islamabad and Rawalpindi families. Small class sizes, trained female educators, a safe garden, daily WhatsApp updates, and hands-on Montessori materials help children ages 2 to 6 thrive happily without rote pressure.
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-rose-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                What programs and ages does Little Nest Montessori offer?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Little Nest Montessori offers three structured early childhood programs Monday through Friday from 8:30 AM to 12:00 PM: Playgroup for toddlers aged 2–3 years, Nursery for ages 3–4 years, and Kindergarten for ages 4–6 years. Children progress smoothly under one roof from sensory exploration into Grade 1 readiness.
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-emerald-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                How do children learn with your Oxford and Montessori curriculum?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Our classrooms pair an Oxford-based English and mathematics syllabus with Montessori-inspired hands-on learning. Children build independence through practical life trays, explore sensorial wooden tools, practice phonics and concrete counting, enjoy creative arts and outdoor play, learn gentle Islamic character values (Adab), and stay connected with parents through daily WhatsApp updates.
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-amber-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                How can parents book a visit or apply for 2026–27 admissions?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Parents can call or message our admissions desk directly on WhatsApp at +92 344 0555262, email littlenestschool55@gmail.com, or submit our one-minute online admission form. Morning campus visits in Sector I-14/3, Islamabad are available Monday through Friday between 8:30 AM and 12:00 PM with no stressful admission tests.
+              </p>
+            </article>
+          </section>
         </div>
       </section>
     </div>
