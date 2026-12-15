@@ -1,8 +1,8 @@
 {
   "$schema": "https://ard-manifest.org/schema/v1.json",
   "schema_version": "1.0",
-  "name": "Little Nest Montessori School",
-  "description": "Authentic Montessori preschool, playgroup, nursery, and kindergarten in Sector I-14/3, Islamabad serving Islamabad and Rawalpindi families (ages 2 to 6).",
+  "name": "Little Nest Montessori",
+  "description": "Early childhood education and preschool institution in I-14/3 Islamabad, Pakistan, offering Playgroup (2–3 Years), Nursery (3–4 Years), and Kindergarten (4–6 Years) with an Oxford-based syllabus and Montessori-inspired, hands-on learning.",
   "url": "https://www.littlenestschool.com/",
   "language": "en-PK",
   "location": {
@@ -14,39 +14,80 @@
     "longitude": 72.9723225
   },
   "contact": {
-    "phone": "+92-344-0555262",
+    "phone": "+923440555262",
     "whatsapp": "https://wa.me/923440555262",
     "email": "littlenestschool55@gmail.com"
   },
   "hours": "Monday to Friday, 08:30 AM - 12:00 PM PKT",
+  "programs": [
+    "Playgroup (2–3 Years)",
+    "Nursery (3–4 Years)",
+    "Kindergarten (4–6 Years)"
+  ],
+  "curriculum": "Oxford-based syllabus with Montessori-inspired, hands-on learning",
   "resources": [
     {
       "id": "home",
-      "name": "School Homepage",
+      "name": "Little Nest Montessori Homepage",
       "url": "https://www.littlenestschool.com/",
       "type": "text/html",
-      "description": "Overview of Little Nest Montessori School, programs, reviews, and admissions."
+      "description": "Overview of Little Nest Montessori, programs, reviews, and online admissions."
     },
     {
-      "id": "programs",
-      "name": "Montessori Programs",
-      "url": "https://www.littlenestschool.com/#programs",
+      "id": "montessori-i14-islamabad",
+      "name": "Montessori School in I-14/3 Islamabad",
+      "url": "https://www.littlenestschool.com/montessori-i14-islamabad",
       "type": "text/html",
-      "description": "Playgroup (2-3 yrs), Nursery (3-4 yrs), and Kindergarten (4-6 yrs) curriculum details."
+      "description": "School discovery page for Sector I-14/3 Islamabad."
     },
     {
-      "id": "admissions",
-      "name": "Online Admission Form",
-      "url": "https://www.littlenestschool.com/#admissions",
+      "id": "preschool-i14-islamabad",
+      "name": "Preschool in I-14 Islamabad",
+      "url": "https://www.littlenestschool.com/preschool-i14-islamabad",
       "type": "text/html",
-      "description": "Submit a student admission inquiry for Session 2026-27."
+      "description": "Preschool overview for Playgroup, Nursery & Kindergarten (ages 2–6)."
     },
     {
-      "id": "book-visit",
-      "name": "Book Campus Visit",
-      "url": "https://www.littlenestschool.com/#book-visit",
+      "id": "playgroup-i14-islamabad",
+      "name": "Playgroup in I-14 Islamabad",
+      "url": "https://www.littlenestschool.com/playgroup-i14-islamabad",
       "type": "text/html",
-      "description": "Schedule a guided morning tour at Sector I-14/3, Islamabad."
+      "description": "Playgroup admission guide for toddlers ages 2–3 years."
+    },
+    {
+      "id": "nursery-i14-islamabad",
+      "name": "Nursery School in I-14 Islamabad",
+      "url": "https://www.littlenestschool.com/nursery-i14-islamabad",
+      "type": "text/html",
+      "description": "Nursery admission guide for ages 3–4 years."
+    },
+    {
+      "id": "kindergarten-i14-islamabad",
+      "name": "Kindergarten in I-14 Islamabad",
+      "url": "https://www.littlenestschool.com/kindergarten-i14-islamabad",
+      "type": "text/html",
+      "description": "Kindergarten (KG) program guide for ages 4–6 years."
+    },
+    {
+      "id": "montessori-curriculum",
+      "name": "Montessori & Oxford Curriculum",
+      "url": "https://www.littlenestschool.com/montessori-curriculum",
+      "type": "text/html",
+      "description": "Oxford-based syllabus, Montessori hands-on learning, practical life, sensorial, English & math, Islamic values, and daily WhatsApp updates."
+    },
+    {
+      "id": "admissions-2026-27",
+      "name": "School Admissions 2026–27",
+      "url": "https://www.littlenestschool.com/admissions-2026-27",
+      "type": "text/html",
+      "description": "Session 2026–27 admission guide, age placement, and morning campus tour info."
+    },
+    {
+      "id": "about-little-nest",
+      "name": "About Little Nest Montessori",
+      "url": "https://www.littlenestschool.com/about-little-nest",
+      "type": "text/html",
+      "description": "School background, parent reviews, and official campus details."
     },
     {
       "id": "blogs",
@@ -60,7 +101,7 @@
       "name": "LLMs.txt",
       "url": "https://www.littlenestschool.com/llms.txt",
       "type": "text/plain",
-      "description": "LLM-friendly summary and canonical links for Little Nest Montessori School."
+      "description": "LLM-friendly summary and canonical links for Little Nest Montessori."
     },
     {
       "id": "sitemap",

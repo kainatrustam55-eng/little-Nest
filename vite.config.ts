@@ -10,6 +10,91 @@ import { defineConfig, type Plugin } from 'vite';
 
 const require = createRequire(import.meta.url);
 
+function escapeAttr(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function buildJsonLdScript(data: unknown): string {
+  const json = JSON.stringify(data, null, 2).replace(/<\/script/gi, '<\\/script');
+  return `<script type="application/ld+json">\n${json}\n</script>`;
+}
+
+function applyPageHeadMeta(
+  baseHtml: string,
+  opts: {
+    title: string;
+    description: string;
+    canonicalUrl: string;
+    ogImage: string;
+    pageSchemaHtml: string;
+  },
+): string {
+  const safeTitle = escapeHtml(opts.title);
+  const safeAttrTitle = escapeAttr(opts.title);
+  const safeAttrDesc = escapeAttr(opts.description);
+  const safeCanonical = escapeAttr(opts.canonicalUrl);
+  const safeOgImage = escapeAttr(opts.ogImage);
+
+  return baseHtml
+    .replace(/<title>[\s\S]*?<\/title>/, `<title>${safeTitle}</title>`)
+    .replace(
+      /<meta\s+name="description"\s+content="[^"]*"\s*\/>/,
+      `<meta name="description" content="${safeAttrDesc}" />`,
+    )
+    .replace(
+      /<link rel="canonical" href="[^"]*"\s*\/>/,
+      `<link rel="canonical" href="${safeCanonical}" />`,
+    )
+    .replace(
+      /<meta property="og:title" content="[^"]*"\s*\/>/,
+      `<meta property="og:title" content="${safeAttrTitle}" />`,
+    )
+    .replace(
+      /<meta\s+property="og:description"\s+content="[^"]*"\s*\/>/,
+      `<meta property="og:description" content="${safeAttrDesc}" />`,
+    )
+    .replace(
+      /<meta property="og:url" content="[^"]*"\s*\/>/,
+      `<meta property="og:url" content="${safeCanonical}" />`,
+    )
+    .replace(
+      /<meta property="og:image" content="[^"]*"\s*\/>/,
+      `<meta property="og:image" content="${safeOgImage}" />`,
+    )
+    .replace(
+      /<meta property="og:image:secure_url" content="[^"]*"\s*\/>/,
+      `<meta property="og:image:secure_url" content="${safeOgImage}" />`,
+    )
+    .replace(
+      /<meta name="twitter:title" content="[^"]*"\s*\/>/,
+      `<meta name="twitter:title" content="${safeAttrTitle}" />`,
+    )
+    .replace(
+      /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/>/,
+      `<meta name="twitter:description" content="${safeAttrDesc}" />`,
+    )
+    .replace(
+      /<meta name="twitter:image" content="[^"]*"\s*\/>/,
+      `<meta name="twitter:image" content="${safeOgImage}" />`,
+    )
+    .replace(/<link rel="preload" as="image"[^>]*>\s*/g, '')
+    .replace(
+      /<!-- PAGE_SCHEMA_START -->[\s\S]*?<!-- PAGE_SCHEMA_END -->/,
+      opts.pageSchemaHtml,
+    );
+}
+
 function inlineCssAndPrerenderPlugin(): Plugin {
   return {
     name: 'inline-css-and-prerender',
@@ -50,38 +135,6 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         html = html.replace('</head>', inlineStyle);
       }
 
-      // Create dedicated /blogs.html for Cloudflare Pages with accurate canonical, <=70-char title & SSR H1 for search engines
-      const blogTitle = 'Montessori School Blog in Islamabad | Little Nest Montessori';
-      const blogDesc =
-        'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
-      let blogsHtml = html
-        .replace(/<title>[\s\S]*?<\/title>/, `<title>${blogTitle}</title>`)
-        .replace(
-          /<meta\s+name="description"\s+content="[^"]*"\s*\/>/,
-          `<meta name="description" content="${blogDesc}" />`,
-        )
-        .replace(
-          /<link rel="canonical" href="[^"]*"\s*\/>/,
-          '<link rel="canonical" href="https://www.littlenestschool.com/blogs" />',
-        )
-        .replace(
-          /<meta property="og:title" content="[^"]*"\s*\/>/,
-          `<meta property="og:title" content="${blogTitle}" />`,
-        )
-        .replace(
-          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/>/,
-          `<meta property="og:description" content="${blogDesc}" />`,
-        )
-        .replace(
-          /<meta property="og:url" content="[^"]*"\s*\/>/,
-          '<meta property="og:url" content="https://www.littlenestschool.com/blogs" />',
-        )
-        .replace(
-          /<meta property="og:image" content="[^"]*"\s*\/>/,
-          '<meta property="og:image" content="https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg" />',
-        )
-        .replace(/<link rel="preload" as="image"[^>]*>\s*/g, '');
-
       const assetPlugin: esbuild.Plugin = {
         name: 'vite-asset-url-resolver',
         setup(build) {
@@ -96,12 +149,76 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         },
       };
 
+      // 2. Create /blogs.html with accurate canonical, <=70-char title, SSR H1 & BlogPosting JSON-LD
+      const blogTitle = 'Montessori School Blog in Islamabad | Little Nest Montessori';
+      const blogDesc =
+        'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
+      const blogUrl = 'https://www.littlenestschool.com/blogs';
+      const blogImage = 'https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
+      const blogSchemaHtml = [
+        buildJsonLdScript({
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          '@id': `${blogUrl}#webpage`,
+          url: blogUrl,
+          name: blogTitle,
+          description: blogDesc,
+          inLanguage: 'en-PK',
+          isPartOf: { '@id': 'https://www.littlenestschool.com/#website' },
+          about: { '@id': 'https://www.littlenestschool.com/#school' },
+          primaryImageOfPage: {
+            '@type': 'ImageObject',
+            url: blogImage,
+            width: 1376,
+            height: 768,
+          },
+        }),
+        buildJsonLdScript({
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.littlenestschool.com/' },
+            { '@type': 'ListItem', position: 2, name: 'Parenting Blog & Guides', item: blogUrl },
+          ],
+        }),
+        buildJsonLdScript({
+          '@context': 'https://schema.org',
+          '@type': 'BlogPosting',
+          '@id': `${blogUrl}#article`,
+          mainEntityOfPage: { '@type': 'WebPage', '@id': `${blogUrl}#webpage` },
+          headline:
+            'Why Your Toddler Cries at School Drop-Off — And How to Choose the Right Montessori School in Islamabad Without the Guilt',
+          description:
+            'An honest, parent-first guide to separation anxiety, screen-time habits, rote worksheets, and what actually makes a Playgroup, Nursery, or Kindergarten feel like a safe second home in Islamabad and Rawalpindi.',
+          image: { '@type': 'ImageObject', url: blogImage, width: 1376, height: 768 },
+          datePublished: '2026-11-15',
+          dateModified: '2026-12-15',
+          inLanguage: 'en-PK',
+          articleSection: 'Parenting & Early Years Guide',
+          author: {
+            '@type': 'Organization',
+            name: 'Little Nest Montessori Educators',
+            url: 'https://www.littlenestschool.com/',
+          },
+          publisher: { '@id': 'https://www.littlenestschool.com/#school' },
+        }),
+      ].join('\n    ');
+
+      let blogsHtml = applyPageHeadMeta(html, {
+        title: blogTitle,
+        description: blogDesc,
+        canonicalUrl: blogUrl,
+        ogImage: blogImage,
+        pageSchemaHtml: blogSchemaHtml,
+      });
+
       const blogsResult = await esbuild.build({
         stdin: {
           contents: `
             import React from 'react';
             import { Navbar } from './src/components/Navbar';
             import { BlogsPage } from './src/components/BlogsPage';
+            import { Footer } from './src/components/Footer';
             import { FloatingWhatsApp } from './src/components/FloatingWhatsApp';
             export default function BlogsPrerender() {
               const noop = () => {};
@@ -111,6 +228,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
                   <main className="grow">
                     <BlogsPage onOpenApply={noop} onScrollTo={noop} />
                   </main>
+                  <Footer onScrollTo={noop} onOpenApply={noop} />
                   <FloatingWhatsApp onOpenApply={noop} onScrollTo={noop} />
                 </div>
               );
@@ -142,7 +260,127 @@ function inlineCssAndPrerenderPlugin(): Plugin {
       }
       fs.writeFileSync(path.join(outDir, 'blogs.html'), blogsHtml, 'utf8');
 
-      // 2. Bundle App.tsx in-memory via esbuild and SSR-prerender initial Hero shell into <div id="root">
+      // 3. Emit SSR-prerendered static HTML files for all 8 dedicated parent & SEO pages
+      const dedicatedResult = await esbuild.build({
+        stdin: {
+          contents: `
+            import React from 'react';
+            import { DEDICATED_PAGES } from './src/data/dedicatedPagesData';
+            import { Navbar } from './src/components/Navbar';
+            import { DedicatedSeoPage } from './src/components/DedicatedSeoPage';
+            import { Footer } from './src/components/Footer';
+            import { FloatingWhatsApp } from './src/components/FloatingWhatsApp';
+            export { DEDICATED_PAGES };
+            export function DedicatedPageShell({ slug }: { slug: any }) {
+              const noop = () => {};
+              return (
+                <div className="min-h-screen bg-[#FFFDF9] text-stone-900 font-['Plus_Jakarta_Sans',sans-serif] selection:bg-emerald-200 selection:text-emerald-950 flex flex-col antialiased">
+                  <Navbar onOpenApply={noop} onScrollTo={noop} currentPage="home" />
+                  <main className="grow">
+                    <DedicatedSeoPage slug={slug} onOpenApply={noop} onScrollTo={noop} />
+                  </main>
+                  <Footer onScrollTo={noop} onOpenApply={noop} />
+                  <FloatingWhatsApp onOpenApply={noop} onScrollTo={noop} />
+                </div>
+              );
+            }
+          `,
+          resolveDir: __dirname,
+          loader: 'tsx',
+        },
+        bundle: true,
+        write: false,
+        platform: 'node',
+        format: 'cjs',
+        jsx: 'automatic',
+        target: 'node20',
+        external: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
+        plugins: [assetPlugin],
+      });
+
+      const dedicatedCode = dedicatedResult.outputFiles[0]?.text;
+      if (dedicatedCode) {
+        interface DedicatedPageStub {
+          slug: string;
+          title: string;
+          metaDescription: string;
+          breadcrumbLabel: string;
+          faqs: Array<{ question: string; answer: string }>;
+        }
+        const mod: {
+          exports: {
+            DEDICATED_PAGES?: DedicatedPageStub[];
+            DedicatedPageShell?: React.ComponentType<{ slug: string }>;
+          };
+        } = { exports: {} };
+        const fn = new Function('exports', 'require', 'module', dedicatedCode);
+        fn(mod.exports, require, mod);
+        const pagesList = mod.exports.DEDICATED_PAGES || [];
+        const DedicatedShell = mod.exports.DedicatedPageShell;
+
+        for (const page of pagesList) {
+          const canonicalUrl = `https://www.littlenestschool.com/${page.slug}`;
+          const pageSchemaHtml = [
+            buildJsonLdScript({
+              '@context': 'https://schema.org',
+              '@type': 'WebPage',
+              '@id': `${canonicalUrl}#webpage`,
+              url: canonicalUrl,
+              name: page.title,
+              description: page.metaDescription,
+              inLanguage: 'en-PK',
+              isPartOf: { '@id': 'https://www.littlenestschool.com/#website' },
+              about: { '@id': 'https://www.littlenestschool.com/#school' },
+              primaryImageOfPage: {
+                '@type': 'ImageObject',
+                url: 'https://www.littlenestschool.com/little-nest-classroom-shapes.webp',
+              },
+            }),
+            buildJsonLdScript({
+              '@context': 'https://schema.org',
+              '@type': 'BreadcrumbList',
+              itemListElement: [
+                { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.littlenestschool.com/' },
+                { '@type': 'ListItem', position: 2, name: page.breadcrumbLabel, item: canonicalUrl },
+              ],
+            }),
+            buildJsonLdScript({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: page.faqs.map((faq) => ({
+                '@type': 'Question',
+                name: faq.question,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: faq.answer,
+                },
+              })),
+            }),
+          ].join('\n    ');
+
+          let pageHtml = applyPageHeadMeta(html, {
+            title: page.title,
+            description: page.metaDescription,
+            canonicalUrl,
+            ogImage: 'https://www.littlenestschool.com/little-nest-classroom-shapes.png',
+            pageSchemaHtml,
+          });
+
+          if (DedicatedShell) {
+            const pagePrerendered = renderToString(
+              React.createElement(DedicatedShell, { slug: page.slug }),
+            );
+            pageHtml = pageHtml.replace(
+              '<div id="root"></div>',
+              `<div id="root">${pagePrerendered}</div>`,
+            );
+          }
+
+          fs.writeFileSync(path.join(outDir, `${page.slug}.html`), pageHtml, 'utf8');
+        }
+      }
+
+      // 4. Bundle App.tsx in-memory via esbuild and SSR-prerender initial Hero shell into <div id="root">
       const appEntry = path.resolve(__dirname, 'src/App.tsx');
       const result = await esbuild.build({
         entryPoints: [appEntry],

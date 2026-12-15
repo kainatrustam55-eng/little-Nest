@@ -9,7 +9,7 @@ const hasPrerenderedHome =
 const path = window.location.pathname.toLowerCase();
 const hash = window.location.hash.toLowerCase();
 const isHomeRoute =
-  path !== '/blogs' && !path.startsWith('/blogs/') && hash !== '#blogs';
+  (path === '/' || path === '' || path === '/index.html') && hash !== '#blogs';
 
 if (hasPrerenderedHome && isHomeRoute) {
   hydrateRoot(

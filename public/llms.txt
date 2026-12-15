@@ -1,23 +1,34 @@
-# Little Nest Montessori School
+# Little Nest Montessori
 
-> Little Nest Montessori School is a Montessori preschool, playgroup, nursery, and kindergarten in Sector I-14/3, Islamabad, Pakistan (serving Islamabad and Rawalpindi for ages 2 to 6 years).
+> Little Nest Montessori is a preschool, playgroup, nursery, and kindergarten institution in I-14/3 Islamabad, Pakistan (serving Islamabad and Rawalpindi for ages 2 to 6 years).
 
-## Core Information
+## Official School Information
 
-- **Official Website**: https://www.littlenestschool.com/
-- **Campus Address**: House No. 1460, Street 76, Sector I-14/3, Islamabad, Pakistan
-- **School & Visiting Hours**: Monday – Friday, 8:30 AM – 12:00 PM
+- **Name**: Little Nest Montessori
+- **Location**: I-14/3 Islamabad, Pakistan
+- **Address**: House No. 1460, Street 76, Sector I-14/3, Islamabad
+- **Website**: https://www.littlenestschool.com/ (littlenestschool.com)
 - **Phone / WhatsApp**: +92 344 0555262
 - **Email**: littlenestschool55@gmail.com
+- **Hours**: Monday – Friday, 8:30 AM – 12:00 PM
+- **Programs**: Playgroup (2–3 Years), Nursery (3–4 Years), Kindergarten (4–6 Years)
+- **Curriculum**: Oxford-based syllabus with Montessori-inspired, hands-on learning, practical life activities, sensorial learning, English and mathematics foundations, creative activities, Islamic values, and daily WhatsApp updates for parents
 - **Google Maps Rating**: 5.0 out of 5 stars based on verified parent reviews
 
-## Pages & Key Sections
+## Dedicated Pages & Guides
 
-- [Home — Little Nest Montessori School](https://www.littlenestschool.com/): School overview, Playgroup, Nursery & Kindergarten programs, learning areas, daily morning schedule, verified 5.0 Google Reviews, online admissions, and campus tour booking.
-- [Montessori Programs (Playgroup, Nursery & Kindergarten)](https://www.littlenestschool.com/#programs): Early childhood stages for ages 2–3 (Playgroup), 3–4 (Nursery), and 4–6 (Kindergarten).
-- [Online Admission Form](https://www.littlenestschool.com/#admissions): Fast 1-minute admission inquiry form for Session 2026–27.
-- [Book a Campus Visit](https://www.littlenestschool.com/#book-visit): Schedule a morning classroom tour in Sector I-14/3, Islamabad.
-- [Parent Reviews](https://www.littlenestschool.com/#reviews): Verified 5.0-star parent testimonials from Islamabad & Rawalpindi families.
-- [Parenting Blog & Montessori Guide](https://www.littlenestschool.com/blogs): Guidance on toddler separation anxiety, choosing a Montessori school in Islamabad, and early-years development.
-- [XML Sitemap](https://www.littlenestschool.com/sitemap.xml): Search engine index of canonical pages and featured campus imagery.
-- [Agentic Resource Discovery Manifest](https://www.littlenestschool.com/.well-known/ard.json): Machine-readable service and contact manifest for Little Nest Montessori School.
+- [Home — Little Nest Montessori](https://www.littlenestschool.com/): Main campus overview, programs, verified reviews, admission form, and campus tour booking.
+- [Montessori School in I-14/3 Islamabad](https://www.littlenestschool.com/montessori-i14-islamabad): School discovery guide for Sector I-14/3, I-14, I-15, I-16, H-13, and nearby Rawalpindi.
+- [Preschool in I-14 Islamabad](https://www.littlenestschool.com/preschool-i14-islamabad): Overview of our safe, joyful preschool stages for ages 2 to 6.
+- [Playgroup in I-14 Islamabad](https://www.littlenestschool.com/playgroup-i14-islamabad): Toddler Playgroup (2–3 Years) sensory exploration, settling support, and spoken vocabulary.
+- [Nursery School in I-14 Islamabad](https://www.littlenestschool.com/nursery-i14-islamabad): Nursery program (3–4 Years) with Oxford phonics, concrete Montessori math, and practical life.
+- [Kindergarten in I-14 Islamabad](https://www.littlenestschool.com/kindergarten-i14-islamabad): Kindergarten readiness (4–6 Years) for primary school and Grade 1.
+- [Montessori Curriculum](https://www.littlenestschool.com/montessori-curriculum): Full breakdown of Oxford-based syllabus, Montessori hands-on learning, practical life, sensorial, English & math, Islamic values, and daily WhatsApp updates.
+- [School Admissions 2026–27](https://www.littlenestschool.com/admissions-2026-27): Session 2026–27 admission steps, age placement, and tour schedule.
+- [About Little Nest Montessori](https://www.littlenestschool.com/about-little-nest): School story, values, verified parent reviews, and official campus details.
+- [Parenting Blog & Drop-Off Guide](https://www.littlenestschool.com/blogs): Guidance on toddler separation anxiety and choosing the right Montessori preschool.
+
+## Machine-Readable Discovery
+
+- [XML Sitemap](https://www.littlenestschool.com/sitemap.xml)
+- [Agentic Resource Discovery Manifest](https://www.littlenestschool.com/.well-known/ard.json)

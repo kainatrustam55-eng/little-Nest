@@ -100,56 +100,151 @@
       fbq('init', '1455438496527023');
       fbq('track', 'PageView');
     </script>
-    <!-- Little Nest Montessori Structured Data -->
+    <!-- Little Nest Montessori Structured Data (Unified Organization + Preschool + LocalBusiness) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Preschool",
+      "@type": ["Preschool", "EducationalOrganization", "LocalBusiness"],
       "@id": "https://www.littlenestschool.com/#school",
       "name": "Little Nest Montessori",
+      "legalName": "Little Nest Montessori School",
+      "alternateName": [
+        "Little Nest Montessori School",
+        "Little Nest Preschool Islamabad",
+        "Little Nest Montessori I-14"
+      ],
+      "slogan": "Where Little Minds Grow",
       "url": "https://www.littlenestschool.com/",
-      "description": "Little Nest Montessori is an early childhood education and preschool institution in I-14/3 Islamabad, Pakistan, offering Playgroup, Nursery and Kindergarten programs with a hands-on, Montessori-inspired learning approach.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.littlenestschool.com/little-nest-org-logo.webp",
+        "width": 440,
+        "height": 246
+      },
+      "image": [
+        "https://www.littlenestschool.com/little-nest-classroom-shapes.webp",
+        "https://www.littlenestschool.com/little-nest-cloud-banner.webp"
+      ],
+      "description": "Little Nest Montessori is an early childhood education and preschool institution in I-14/3 Islamabad, Pakistan, offering Playgroup (2–3 Years), Nursery (3–4 Years) and Kindergarten (4–6 Years) with an Oxford-based syllabus and Montessori-inspired, hands-on learning.",
       "telephone": "+923440555262",
       "email": "littlenestschool55@gmail.com",
+      "priceRange": "$$",
+      "hasMap": "https://maps.google.com/?q=Sector+I-14/3+Islamabad+Pakistan",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "House No. 1460, Street 76, Sector I-14/3",
         "addressLocality": "Islamabad",
         "addressRegion": "Islamabad Capital Territory",
+        "postalCode": "44000",
         "addressCountry": "PK"
       },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 33.6268846,
+        "longitude": 72.9723225
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Islamabad" },
+        { "@type": "City", "name": "Rawalpindi" },
+        { "@type": "AdministrativeArea", "name": "Sector I-14, Islamabad" },
+        { "@type": "AdministrativeArea", "name": "Sector I-15, Islamabad" },
+        { "@type": "AdministrativeArea", "name": "Sector I-16, Islamabad" },
+        { "@type": "AdministrativeArea", "name": "Sector H-13, Islamabad" },
+        { "@type": "AdministrativeArea", "name": "Sector G-13, Islamabad" },
+        { "@type": "AdministrativeArea", "name": "Westridge, Rawalpindi" },
+        { "@type": "AdministrativeArea", "name": "Peshawar Road, Rawalpindi" },
+        { "@type": "AdministrativeArea", "name": "Saddar, Rawalpindi" }
+      ],
       "openingHours": "Mo-Fr 08:30-12:00",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:30",
+          "closes": "12:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/littlenestmontessori55/",
+        "https://www.facebook.com/profile.php?id=61594545655031",
+        "https://x.com/LittleNest55"
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Educational Programs",
         "itemListElement": [
           {
-            "@type": "OfferCatalog",
-            "name": "Playgroup",
-            "description": "Playgroup program for children aged 2–3 years."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Course",
+              "name": "Playgroup",
+              "description": "Playgroup program for children aged 2–3 years with sensory exploration, spoken language, practical life skills, and daily WhatsApp updates."
+            }
           },
           {
-            "@type": "OfferCatalog",
-            "name": "Nursery",
-            "description": "Nursery program for children aged 3–4 years."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Course",
+              "name": "Nursery",
+              "description": "Nursery program for children aged 3–4 years combining an Oxford-based syllabus, English phonics, concrete Montessori numeracy, and creative arts."
+            }
           },
           {
-            "@type": "OfferCatalog",
-            "name": "Kindergarten",
-            "description": "Kindergarten program for children aged 4–6 years."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Course",
+              "name": "Kindergarten",
+              "description": "Kindergarten program for children aged 4–6 years building reading fluency, concrete math operations, Islamic values, and Grade 1 readiness."
+            }
           }
         ]
       },
       "knowsAbout": [
         "Montessori education",
+        "Oxford-based syllabus",
         "Early childhood education",
         "Practical life activities",
         "Sensorial learning",
+        "English and mathematics foundations",
+        "Creative activities and Islamic values",
         "Activity-based learning",
         "Child development",
         "Playgroup education",
         "Nursery education",
         "Kindergarten education"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "4",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Queen komal Faisal" },
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "An excellent Montessori school with a warm, welcoming, and child-friendly atmosphere. The teachers are supportive and attentive, the activities are thoughtfully designed, and children get wonderful opportunities to learn, explore, and grow. Truly a lovely place for little learners. Highly recommended!"
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Malik Mohsin Awan" },
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "We had a wonderful experience visiting the Montessori school! The environment was very welcoming, clean, and child-friendly. The staff was extremely polite, helpful, and professional, which made us feel very comfortable. We were really impressed by the learning atmosphere and the care given to the children. Overall, it was a lovely visit, and we are very satisfied with our experience!"
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Fatima Raza" },
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "I am extremely satisfied with this Montessori school and very happy with the care and education provided to the children. The teachers are kind, patient, caring, and genuinely dedicated to helping every child learn and grow at their own pace. The school provides a safe, friendly, and engaging environment where children can learn through fun and meaningful activities."
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Faiza Naeem" },
+          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5", "worstRating": "1" },
+          "reviewBody": "I am very happy with the overall experience at this school. The teachers are caring, supportive, and dedicated to helping students learn and grow. The school provides a positive and welcoming environment where children feel comfortable and motivated to study."
+        }
       ]
     }
     </script>
@@ -169,47 +264,47 @@
       "@type": "WebSite",
       "@id": "https://www.littlenestschool.com/#website",
       "url": "https://www.littlenestschool.com/",
-      "name": "Little Nest Montessori School",
+      "name": "Little Nest Montessori",
       "alternateName": [
         "Little Nest Montessori School",
         "Little Nest Preschool Islamabad",
         "Little Nest School Islamabad"
       ],
-      "description": "Little Nest Montessori School in Sector I-14/3 is a leading Montessori, preschool, and kindergarten school in Islamabad & Rawalpindi (ages 2–6). Where Little Minds Grow.",
-      "keywords": "school in Islamabad, best school in Islamabad, Montessori school in Islamabad, preschool in Islamabad, playgroup in Islamabad, kindergarten in Islamabad, school in I-14 Islamabad",
+      "description": "Little Nest Montessori in Sector I-14/3, Islamabad offers Playgroup (2–3 Years), Nursery (3–4 Years) and Kindergarten (4–6 Years) with an Oxford-based syllabus and Montessori-inspired, hands-on learning.",
       "inLanguage": "en-PK",
       "publisher": {
-        "@id": "https://www.littlenestschool.com/#organization"
+        "@id": "https://www.littlenestschool.com/#school"
       }
     }
     </script>
 
-    <!-- Schema.org JSON-LD: WebPage & Primary Featured Classroom Photo for Search Snippets -->
+    <!-- PAGE_SCHEMA_START -->
+    <!-- Schema.org JSON-LD: WebPage & Primary Featured Classroom Photo -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebPage",
       "@id": "https://www.littlenestschool.com/#webpage",
       "url": "https://www.littlenestschool.com/",
-      "name": "Little Nest Montessori School | Preschool & Kindergarten in I-14/3 Islamabad",
-      "description": "Little Nest Montessori School in Sector I-14/3, Islamabad & Rawalpindi offers authentic Playgroup, Nursery & Kindergarten programs (ages 2–6).",
+      "name": "Little Nest Montessori School | Preschool in I-14/3 Islamabad",
+      "description": "Little Nest Montessori School in Sector I-14/3 is a top Montessori, preschool & kindergarten school in Islamabad & Rawalpindi (ages 2–6). Admissions open!",
       "inLanguage": "en-PK",
       "isPartOf": {
         "@id": "https://www.littlenestschool.com/#website"
       },
       "about": {
-        "@id": "https://www.littlenestschool.com/#organization"
+        "@id": "https://www.littlenestschool.com/#school"
       },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "@id": "https://www.littlenestschool.com/#primaryimage",
-        "url": "https://www.littlenestschool.com/little-nest-classroom-shapes.png",
-        "contentUrl": "https://www.littlenestschool.com/little-nest-classroom-shapes.png",
-        "width": 1086,
-        "height": 1448,
-        "caption": "Montessori children exploring shapes and workbook learning at Little Nest Montessori School in Sector I-14/3, Islamabad"
+        "url": "https://www.littlenestschool.com/little-nest-classroom-shapes.webp",
+        "contentUrl": "https://www.littlenestschool.com/little-nest-classroom-shapes.webp",
+        "width": 700,
+        "height": 933,
+        "caption": "Montessori children exploring shapes and workbook learning at Little Nest Montessori in Sector I-14/3, Islamabad"
       },
-      "thumbnailUrl": "https://www.littlenestschool.com/little-nest-classroom-shapes.png"
+      "thumbnailUrl": "https://www.littlenestschool.com/little-nest-classroom-shapes.webp"
     }
     </script>
 
@@ -229,210 +324,6 @@
     }
     </script>
 
-    <!-- Schema.org JSON-LD: EducationalOrganization / School -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": ["School", "EducationalOrganization"],
-      "@id": "https://www.littlenestschool.com/#organization",
-      "name": "Little Nest Montessori School",
-      "legalName": "Little Nest Montessori School",
-      "slogan": "Where Little Minds Grow",
-      "hasMap": "https://maps.google.com/?q=Sector+I-14/3+Islamabad+Pakistan",
-      "alternateName": [
-        "Little Nest Montessori School",
-        "Little Nest Montessori Islamabad",
-        "Little Nest Preschool Islamabad",
-        "Little Nest Montessori I-14"
-      ],
-      "sameAs": [
-        "https://www.instagram.com/littlenestmontessori55/",
-        "https://www.facebook.com/profile.php?id=61594545655031",
-        "https://x.com/LittleNest55"
-      ],
-      "url": "https://www.littlenestschool.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://www.littlenestschool.com/logo.jpeg"
-      },
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://www.littlenestschool.com/little-nest-classroom-shapes.png",
-        "width": 1086,
-        "height": 1448
-      },
-      "description": "Little Nest Montessori School in Sector I-14/3 is a leading early-years school in Islamabad & Rawalpindi offering authentic Montessori Playgroup, Nursery, and Kindergarten programs (ages 2–6) with certified educators, bilingual phonics, and hands-on discovery.",
-      "knowsAbout": [
-        "Early Childhood Education",
-        "Montessori Education",
-        "School in Islamabad",
-        "Preschool and Playgroup",
-        "Kindergarten Readiness",
-        "Bilingual English and Urdu Phonics"
-      ],
-      "telephone": "+92-344-0555262",
-      "email": "littlenestschool55@gmail.com",
-      "priceRange": "$$",
-      "areaServed": [
-        {
-          "@type": "City",
-          "name": "Islamabad"
-        },
-        {
-          "@type": "City",
-          "name": "Rawalpindi"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Sector I-14, Islamabad"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Sector I-15, Islamabad"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Sector I-16, Islamabad"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Sector H-13, Islamabad"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Sector G-13, Islamabad"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Westridge, Rawalpindi"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Peshawar Road, Rawalpindi"
-        },
-        {
-          "@type": "AdministrativeArea",
-          "name": "Saddar, Rawalpindi"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "House No. 1460, Street 76, Sector I-14/3",
-        "addressLocality": "Islamabad",
-        "addressRegion": "Islamabad Capital Territory",
-        "postalCode": "44000",
-        "addressCountry": "PK"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 33.6268846,
-        "longitude": 72.9723225
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "4",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Queen komal Faisal"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "reviewBody": "An excellent Montessori school with a warm, welcoming, and child-friendly atmosphere. The teachers are supportive and attentive, the activities are thoughtfully designed, and children get wonderful opportunities to learn, explore, and grow. Truly a lovely place for little learners. Highly recommended!"
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Malik Mohsin Awan"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "reviewBody": "We had a wonderful experience visiting the Montessori school! The environment was very welcoming, clean, and child-friendly. The staff was extremely polite, helpful, and professional, which made us feel very comfortable. We were really impressed by the learning atmosphere and the care given to the children. Overall, it was a lovely visit, and we are very satisfied with our experience!"
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Fatima Raza"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "reviewBody": "I am extremely satisfied with this Montessori school and very happy with the care and education provided to the children. The teachers are kind, patient, caring, and genuinely dedicated to helping every child learn and grow at their own pace. The school provides a safe, friendly, and engaging environment where children can learn through fun and meaningful activities."
-        },
-        {
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": "Faiza Naeem"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          },
-          "reviewBody": "I am very happy with the overall experience at this school. The teachers are caring, supportive, and dedicated to helping students learn and grow. The school provides a positive and welcoming environment where children feel comfortable and motivated to study."
-        }
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "08:30",
-          "closes": "12:00"
-        }
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Montessori Programs",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Montessori Playgroup",
-              "description": "Sensory exploration, language awakening, social comfort & joyful independence for toddlers ages 2 to 3 years in Islamabad."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Montessori Nursery",
-              "description": "Bilingual phonics, concrete numeracy, practical life autonomy & rich artistic expression for children ages 3 to 4 years in Islamabad."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Course",
-              "name": "Montessori Kindergarten",
-              "description": "Reading fluency, mathematical operations, scientific inquiry, Islamic values & primary school readiness for children ages 4 to 6 years in Islamabad."
-            }
-          }
-        ]
-      }
-    }
-    </script>
 
     <!-- Schema.org JSON-LD: FAQPage for Rich Search Snippets -->
     <script type="application/ld+json">
@@ -539,50 +430,7 @@
       ]
     }
     </script>
-
-    <!-- Schema.org JSON-LD: BlogPosting for Parent Guide Article -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": "https://www.littlenestschool.com/blogs",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.littlenestschool.com/blogs"
-      },
-      "headline": "Why Your Toddler Cries at School Drop-Off — And How to Choose the Right Montessori School in Islamabad Without the Guilt",
-      "description": "An honest, parent-first guide to separation anxiety, screen-time habits, rote worksheets, and what actually makes a Playgroup, Nursery, or Kindergarten feel like a safe second home in Islamabad and Rawalpindi.",
-      "image": {
-        "@type": "ImageObject",
-        "url": "https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg",
-        "width": 1376,
-        "height": 768
-      },
-      "datePublished": "2026-11-15",
-      "dateModified": "2026-11-15",
-      "inLanguage": "en-PK",
-      "articleSection": "Parenting & Early Years Guide",
-      "keywords": [
-        "Montessori school in Islamabad",
-        "best Montessori school in Islamabad",
-        "preschool in Islamabad",
-        "playgroup in Islamabad",
-        "toddler separation anxiety school",
-        "Nursery and Kindergarten Islamabad",
-        "Sector I-14 Islamabad school",
-        "preschool Rawalpindi",
-        "Little Nest Montessori"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Little Nest Montessori Educators",
-        "url": "https://www.littlenestschool.com/"
-      },
-      "publisher": {
-        "@id": "https://www.littlenestschool.com/#organization"
-      }
-    }
-    </script>
+    <!-- PAGE_SCHEMA_END -->
 
     <script type="text/javascript">
       //Initialize Klaviyo object on page load

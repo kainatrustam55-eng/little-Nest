@@ -1,0 +1,587 @@
+export type DedicatedPageSlug =
+  | 'montessori-i14-islamabad'
+  | 'preschool-i14-islamabad'
+  | 'playgroup-i14-islamabad'
+  | 'nursery-i14-islamabad'
+  | 'kindergarten-i14-islamabad'
+  | 'montessori-curriculum'
+  | 'admissions-2026-27'
+  | 'about-little-nest';
+
+export type PagePhotoSource =
+  | 'classroomShapes'
+  | 'cloudBanner'
+  | 'admissionsPoster'
+  | 'learningActivity'
+  | 'outdoorPlay'
+  | 'artCreative'
+  | 'blogMorningWelcome'
+  | 'blogMontessoriMaterials'
+  | 'blogCalmClassroom';
+
+export interface DedicatedPageSection {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+}
+
+export interface DedicatedPageFAQ {
+  question: string;
+  answer: string;
+}
+
+export interface DedicatedPageData {
+  slug: DedicatedPageSlug;
+  navLabel: string;
+  breadcrumbLabel: string;
+  searchIntent: string;
+  title: string; // <= 68 chars for Bing & Google
+  metaDescription: string;
+  h1: string;
+  eyebrow: string;
+  lead: string;
+  photoSource: PagePhotoSource;
+  photoAlt: string;
+  photoCaption: string;
+  highlights: { label: string; value: string }[];
+  sections: DedicatedPageSection[];
+  faqs: DedicatedPageFAQ[];
+  relatedSlugs: DedicatedPageSlug[];
+}
+
+export const DEDICATED_PAGES: DedicatedPageData[] = [
+  {
+    slug: 'montessori-i14-islamabad',
+    navLabel: 'Montessori in I-14/3 Islamabad',
+    breadcrumbLabel: 'Montessori in I-14/3 Islamabad',
+    searchIntent: 'School discovery',
+    title: 'Montessori School in I-14/3 Islamabad | Little Nest Montessori',
+    metaDescription:
+      'Discover Little Nest Montessori at House 1460, Street 76, Sector I-14/3 Islamabad. Playgroup, Nursery & Kindergarten with Oxford-based syllabus & hands-on Montessori learning.',
+    h1: 'Montessori School in I-14/3 Islamabad — Little Nest Montessori',
+    eyebrow: 'Sector I-14/3, Islamabad • Ages 2 to 6',
+    lead:
+      'Little Nest Montessori is a warm, purpose-built early childhood institution at House No. 1460, Street 76, Sector I-14/3, Islamabad, serving families across I-14, I-15, I-16, H-13, and nearby Rawalpindi neighborhoods.',
+    photoSource: 'blogMontessoriMaterials',
+    photoAlt:
+      'Montessori learning materials and wooden sensorial tools at Little Nest Montessori in Sector I-14/3 Islamabad',
+    photoCaption:
+      'Prepared Montessori shelves designed for calm, focused exploration in Sector I-14/3, Islamabad.',
+    highlights: [
+      { label: 'Campus Address', value: 'House No. 1460, Street 76, Sector I-14/3, Islamabad' },
+      { label: 'Programs Offered', value: 'Playgroup (2–3), Nursery (3–4), Kindergarten (4–6)' },
+      { label: 'Learning Approach', value: 'Oxford-based syllabus with Montessori-inspired hands-on learning' },
+      { label: 'Parent Communication', value: 'Daily WhatsApp classroom & progress updates' },
+    ],
+    sections: [
+      {
+        heading: 'A Neighborhood Montessori Campus Close to Home in I-14/3',
+        paragraphs: [
+          'For young children aged 2 to 6, long daily commutes in city traffic drain energy before the school day even begins. Little Nest Montessori was founded right inside Sector I-14/3, Islamabad so toddlers and preschoolers can arrive calm, alert, and happy within minutes of leaving home.',
+          'Families from I-14/1, I-14/2, I-14/3, I-14/4, Sector I-15, Sector I-16, H-13, and nearby Peshawar Road / Westridge Rawalpindi reach our campus cleanly along a quiet residential street without crowded commercial traffic at drop-off.',
+        ],
+        bullets: [
+          'Morning schedule: Monday to Friday, 8:30 AM – 12:00 PM',
+          'Child-sized furniture, tactile wooden Montessori trays, and safe outdoor play garden',
+          'Trained female educators maintaining warm, attentive child-to-teacher ratios',
+          'Transparent parent partnership with daily WhatsApp updates on classroom activities',
+        ],
+      },
+      {
+        heading: 'Combining an Oxford-Based Syllabus with Hands-On Montessori Practice',
+        paragraphs: [
+          'Parents in Islamabad often look for a school that honors Maria Montessori’s hands-on philosophy while preparing children smoothly for reputable primary schools. At Little Nest Montessori, children work with sensorial, practical life, and concrete math materials alongside structured Oxford-based English and numeracy foundations.',
+          'Instead of rushing preschoolers into passive rote copying, every concept is introduced first through touch, spoken phonics, and everyday movement—so confidence develops naturally before formal writing.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where exactly is Little Nest Montessori located in Islamabad?',
+        answer:
+          'We are located at House No. 1460, Street 76, Sector I-14/3, Islamabad, Pakistan—minutes from I-14/1, I-14/2, I-15, I-16, H-13, and Peshawar Road Rawalpindi.',
+      },
+      {
+        question: 'What ages and classes are open at Little Nest Montessori?',
+        answer:
+          'Admissions are open for Playgroup (ages 2–3 years), Nursery (ages 3–4 years), and Kindergarten (ages 4–6 years).',
+      },
+      {
+        question: 'How can parents visit the Sector I-14/3 campus before applying?',
+        answer:
+          'Parents can schedule a morning tour (Monday–Friday, 8:30 AM – 12:00 PM) via our Book Visit form or by calling/WhatsApp at +92 344 0555262.',
+      },
+    ],
+    relatedSlugs: ['preschool-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27', 'about-little-nest'],
+  },
+  {
+    slug: 'preschool-i14-islamabad',
+    navLabel: 'Preschool in I-14 Islamabad',
+    breadcrumbLabel: 'Preschool in I-14 Islamabad',
+    searchIntent: 'Preschool search',
+    title: 'Preschool in I-14 Islamabad | Little Nest Montessori School',
+    metaDescription:
+      'Looking for a caring preschool in I-14 Islamabad? Little Nest Montessori offers Playgroup, Nursery & KG (ages 2–6), Oxford-based syllabus, and daily WhatsApp updates.',
+    h1: 'Preschool in I-14 Islamabad — Safe, Joyful Early Learning',
+    eyebrow: 'Preschool in I-14 Islamabad • Ages 2 to 6 Years',
+    lead:
+      'Little Nest Montessori gives children in Sector I-14 Islamabad a calm, loving first school experience built around hands-on discovery, language confidence, Islamic manners, and daily WhatsApp communication with parents.',
+    photoSource: 'classroomShapes',
+    photoAlt:
+      'Preschool students exploring wooden shapes and early learning workbooks at Little Nest Montessori in I-14 Islamabad',
+    photoCaption:
+      'Hands-on shape matching and early workbook readiness in our I-14/3 preschool classroom.',
+    highlights: [
+      { label: 'Preschool Stages', value: 'Playgroup (2–3 Yrs) • Nursery (3–4 Yrs) • Kindergarten (4–6 Yrs)' },
+      { label: 'Location', value: 'Sector I-14/3, Islamabad (near I-15, I-16 & Rawalpindi)' },
+      { label: 'Daily Hours', value: 'Monday – Friday, 8:30 AM – 12:00 PM' },
+      { label: 'Syllabus & Approach', value: 'Oxford-based syllabus + Montessori hands-on learning' },
+    ],
+    sections: [
+      {
+        heading: 'What Parents Should Expect From a Quality Preschool in I-14',
+        paragraphs: [
+          'A great preschool is measured by how safe a child feels walking through the door each morning. At Little Nest Montessori, our classrooms are thoughtfully scaled to a young child’s height, free from harsh noise or screen dependency, and guided by patient female educators who know every child’s temperament.',
+          'Each morning balances calm Montessori work time, circle-time storytelling, outdoor fresh-air play, creative art, and respectful Islamic social habits (Adab) such as greeting with Salam, sharing kindly, and saying Shukriya.',
+        ],
+        bullets: [
+          'Warm settling-in routine for first-time preschoolers',
+          'Practical life skills: pouring, fastening, tidying up, and personal hygiene',
+          'Bilingual spoken confidence alongside Oxford English phonics & early math',
+          'Daily WhatsApp updates keeping parents informed without waiting for term reports',
+        ],
+      },
+      {
+        heading: 'Seamless Progression From Playgroup to Kindergarten',
+        paragraphs: [
+          'Because all three early-years stages—Playgroup, Nursery, and Kindergarten—operate under one roof in Sector I-14/3, children never have to switch schools between ages 2 and 6. Educators coordinate closely across levels so each student steps up when ready.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Little Nest Montessori accept beginners who have never been to preschool before?',
+        answer:
+          'Yes! Most toddlers join us as their very first preschool at age 2 or 3. Our gentle separation approach allows children to bond comfortably with their classroom guide.',
+      },
+      {
+        question: 'Do parents receive regular updates about their preschooler’s day?',
+        answer:
+          'Yes, parents receive daily WhatsApp updates sharing highlights of activities, routines, and milestones.',
+      },
+      {
+        question: 'What are the preschool timings in Sector I-14/3?',
+        answer:
+          'Morning preschool hours run Monday through Friday from 8:30 AM to 12:00 PM.',
+      },
+    ],
+    relatedSlugs: ['playgroup-i14-islamabad', 'nursery-i14-islamabad', 'kindergarten-i14-islamabad', 'admissions-2026-27'],
+  },
+  {
+    slug: 'playgroup-i14-islamabad',
+    navLabel: 'Playgroup in I-14 Islamabad',
+    breadcrumbLabel: 'Playgroup in I-14 Islamabad',
+    searchIntent: 'Toddler admission',
+    title: 'Playgroup in I-14 Islamabad (Ages 2–3) | Little Nest',
+    metaDescription:
+      'Gentle Playgroup admission in Sector I-14/3 Islamabad for toddlers ages 2–3 years. Sensory play, spoken language, fine motor growth & daily WhatsApp parent updates.',
+    h1: 'Playgroup in I-14 Islamabad for Toddlers (Ages 2–3 Years)',
+    eyebrow: 'Playgroup Program • Ages 2 to 3 Years',
+    lead:
+      'Our Playgroup program in Sector I-14/3, Islamabad welcomes 2-to-3-year-olds with patience, gentle sensory stations, circle songs, and calm separation support designed around how toddlers actually learn.',
+    photoSource: 'learningActivity',
+    photoAlt:
+      'Toddlers in Playgroup working with colorful Montessori sensorial cylinders and sorting materials in I-14 Islamabad',
+    photoCaption:
+      'Toddler sensorial exploration and joyful fine-motor activities in Playgroup at Sector I-14/3.',
+    highlights: [
+      { label: 'Age Group', value: '2 – 3 Years (Toddlers)' },
+      { label: 'Core Focus', value: 'Emotional comfort, spoken vocabulary, sensory play & motor control' },
+      { label: 'Classroom Hours', value: '8:30 AM – 12:00 PM (Monday – Friday)' },
+      { label: 'Parent Peace of Mind', value: 'Gentle settling routine + daily WhatsApp updates' },
+    ],
+    sections: [
+      {
+        heading: 'Gentle Separation Support for First-Time School Parents',
+        paragraphs: [
+          'Letting go of a two-year-old at the school gate is an emotional milestone for parents as well as toddlers. At Little Nest Montessori, teachers greet each child at eye level, invite them toward an engaging water-pouring or wooden cylinder tray, and send parents timely WhatsApp reassurance once their toddler settles into play.',
+          'We never force toddlers into silent sitting or premature pencil holding. Instead, Playgroup builds the hand strength, spoken curiosity, and emotional trust that make Nursery and Kindergarten effortless later.',
+        ],
+        bullets: [
+          'Montessori practical life trays: spooning, pouring, transferring, and folding',
+          'Tactile sensorial puzzles, stacking blocks, and color matching baskets',
+          'Action rhymes, picture books, and everyday English & Urdu vocabulary building',
+          'Safe outdoor garden time, group snack manners, and cooperative play',
+        ],
+      },
+      {
+        heading: 'Skills Toddlers Gain in Playgroup',
+        paragraphs: [
+          'By the end of the Playgroup year, parents notice calmer morning routines, richer two-to-four-word sentences, better pincer grasp from pegging and clay work, and genuine excitement to greet friends and teachers.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the minimum age for Playgroup admission in I-14 Islamabad?',
+        answer:
+          'Children can join Playgroup starting at 2 years old (2–3 years bracket).',
+      },
+      {
+        question: 'Is Playgroup focused on writing or play-based Montessori activities?',
+        answer:
+          'Playgroup focuses on sensory play, practical life coordination, spoken language, songs, and finger-strengthening activities—giving tiny hands strong pre-writing readiness without stressful drills.',
+      },
+      {
+        question: 'How do I know if my toddler stops crying after drop-off?',
+        answer:
+          'Our teachers provide prompt WhatsApp updates and photos so parents have complete peace of mind during the settling-in days.',
+      },
+    ],
+    relatedSlugs: ['nursery-i14-islamabad', 'preschool-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27'],
+  },
+  {
+    slug: 'nursery-i14-islamabad',
+    navLabel: 'Nursery School in I-14 Islamabad',
+    breadcrumbLabel: 'Nursery School in I-14 Islamabad',
+    searchIntent: 'Nursery admission',
+    title: 'Nursery School in I-14 Islamabad (Ages 3–4) | Little Nest',
+    metaDescription:
+      'Nursery admission in I-14/3 Islamabad for children ages 3–4 years. Oxford-based English phonics, concrete Montessori math, practical life & creative art at Little Nest.',
+    h1: 'Nursery School in I-14 Islamabad (Ages 3–4 Years)',
+    eyebrow: 'Nursery Program • Ages 3 to 4 Years',
+    lead:
+      'Designed for curious 3-to-4-year-olds in Sector I-14 Islamabad, our Nursery program blends Oxford-based early literacy and number foundations with tactile Montessori sandpaper letters, counting rods, and practical life independence.',
+    photoSource: 'artCreative',
+    photoAlt:
+      'Nursery students engaging in creative art, phonics, and Montessori hands-on activities at Little Nest Islamabad',
+    photoCaption:
+      'Creative expression, phonetic discovery, and concentration skills in Nursery.',
+    highlights: [
+      { label: 'Age Group', value: '3 – 4 Years' },
+      { label: 'Curriculum', value: 'Oxford-based syllabus + Montessori-inspired hands-on materials' },
+      { label: 'Key Pillars', value: 'English phonics, early math 1–20, practical life & creative arts' },
+      { label: 'Campus & Hours', value: 'Sector I-14/3, Islamabad · 8:30 AM – 12:00 PM' },
+    ],
+    sections: [
+      {
+        heading: 'From Spoken Words to Joyful Phonics & Counting',
+        paragraphs: [
+          'Between ages 3 and 4, children enter an extraordinary sensitive period for sounds, patterns, and independence. In Nursery at Little Nest Montessori, students trace sandpaper letter shapes with their fingers while hearing crisp phonetic sounds alongside structured Oxford English reading foundations.',
+          'In mathematics, children handle Montessori number rods and spindle boxes so quantities from 1 to 20 carry real physical meaning before they write numerals in workbooks.',
+        ],
+        bullets: [
+          'Oxford-aligned English letter sounds, picture-word association, and oral blending',
+          'Tactile number rods, spindle boxes, and shape geometry cabinets',
+          'Practical life skills: buttoning, zipping, pouring, cleaning spills, and caring for plants',
+          'Painting, scissor skills, clay modeling, Islamic stories, and daily WhatsApp updates',
+        ],
+      },
+      {
+        heading: 'Developing Calm Focus & Classroom Independence',
+        paragraphs: [
+          'Nursery children learn how to select an activity from a low shelf, carry it respectfully to a work mat, complete the task independently, and return every piece neatly—habits that benefit both academics and home life.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can my 3-year-old join Nursery directly without Playgroup?',
+        answer:
+          'Yes! Children aged 3 to 4 years can enroll directly in Nursery even if they did not attend Playgroup previously.',
+      },
+      {
+        question: 'What syllabus do Nursery students follow at Little Nest Montessori?',
+        answer:
+          'Nursery combines an Oxford-based early-years syllabus for English and numeracy with Montessori-inspired hands-on practical life and sensorial apparatus.',
+      },
+      {
+        question: 'Are Islamic values included in the Nursery daily routine?',
+        answer:
+          'Yes, children practice gentle everyday Adab—short morning Duas, gratitude, honesty, cleanliness, and kindness toward classmates.',
+      },
+    ],
+    relatedSlugs: ['playgroup-i14-islamabad', 'kindergarten-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27'],
+  },
+  {
+    slug: 'kindergarten-i14-islamabad',
+    navLabel: 'Kindergarten in I-14 Islamabad',
+    breadcrumbLabel: 'Kindergarten in I-14 Islamabad',
+    searchIntent: 'KG admission',
+    title: 'Kindergarten in I-14 Islamabad (Ages 4–6) | Little Nest',
+    metaDescription:
+      'Kindergarten (KG) in I-14/3 Islamabad for ages 4–6. Oxford-based reading fluency, Montessori math operations, science discovery & Grade 1 readiness at Little Nest.',
+    h1: 'Kindergarten in I-14 Islamabad (Ages 4–6 Years)',
+    eyebrow: 'Kindergarten Program • Ages 4 to 6 Years',
+    lead:
+      'Little Nest Montessori’s Kindergarten (KG) in Sector I-14/3, Islamabad equips 4-to-6-year-olds with confident English reading, concrete arithmetic operations, expressive writing, Islamic values, and seamless readiness for Grade 1.',
+    photoSource: 'blogCalmClassroom',
+    photoAlt:
+      'Kindergarten students focused on independent reading, writing, and Montessori activities in Sector I-14/3 Islamabad',
+    photoCaption:
+      'Confident reading, math comprehension, and joyful preparation for primary school.',
+    highlights: [
+      { label: 'Age Group', value: '4 – 6 Years' },
+      { label: 'Academic Foundation', value: 'Oxford-based syllabus with Montessori concrete learning' },
+      { label: 'Primary Readiness', value: 'Reading fluency, addition/subtraction, sentence writing & Urdu' },
+      { label: 'Daily Updates', value: 'Ongoing parent communication via daily WhatsApp updates' },
+    ],
+    sections: [
+      {
+        heading: 'Confident Readers, Thinkers, and Problem Solvers',
+        paragraphs: [
+          'Kindergarten parents want reassurance that their child will transition effortlessly into primary school interviews and Grade 1 classrooms in Islamabad or Rawalpindi. Rather than dry memorization, Little Nest Kindergarten bridges Montessori concrete apparatus with an Oxford-based English and mathematics syllabus.',
+          'Students blend digraphs and sight words into independent reading, write neat short sentences with proper spacing, and explore place value, addition, and subtraction through hands-on bead materials and structured practice.',
+        ],
+        bullets: [
+          'English reading comprehension, storytelling, dictation, and neat handwriting',
+          'Mathematics: numbers up to 100+, concrete addition/subtraction, time, and geometry',
+          'Urdu reading and simple sentence recognition alongside English confidence',
+          'Science & Cultural Studies: plants, seasons, maps, solar system, and Islamic character',
+        ],
+      },
+      {
+        heading: 'Poised Communication & Positive School Habits',
+        paragraphs: [
+          'By graduation, Little Nest Kindergarteners can articulate ideas clearly in front of peers, organize their own stationery and bags, collaborate respectfully, and look forward to primary school with confidence.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Kindergarten prepare children for reputable primary schools in Islamabad?',
+        answer:
+          'Yes. Our combination of an Oxford-based syllabus, phonics fluency, concrete mathematics, and confident spoken communication prepares Kindergarten graduates smoothly for Grade 1.',
+      },
+      {
+        question: 'What ages are eligible for Kindergarten at Little Nest Montessori?',
+        answer:
+          'Kindergarten serves children aged 4 to 6 years.',
+      },
+      {
+        question: 'How are parents kept updated on Kindergarten progress?',
+        answer:
+          'Along with regular parent check-ins, families receive daily WhatsApp updates highlighting lessons, creative work, and classroom milestones.',
+      },
+    ],
+    relatedSlugs: ['nursery-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27', 'about-little-nest'],
+  },
+  {
+    slug: 'montessori-curriculum',
+    navLabel: 'Montessori Curriculum',
+    breadcrumbLabel: 'Montessori Curriculum',
+    searchIntent: 'Learning approach',
+    title: 'Montessori & Oxford Curriculum | Little Nest Islamabad',
+    metaDescription:
+      'Explore Little Nest Montessori’s curriculum in I-14/3 Islamabad: Oxford-based syllabus, Montessori hands-on learning, practical life, sensorial, English, math, Islamic values & daily WhatsApp updates.',
+    h1: 'Our Montessori & Oxford Curriculum — How Children Learn',
+    eyebrow: 'Learning Approach • Playgroup, Nursery & Kindergarten',
+    lead:
+      'At Little Nest Montessori in Sector I-14/3, Islamabad, every school morning pairs a structured Oxford-based syllabus with authentic, Montessori-inspired hands-on learning—plus daily WhatsApp updates so parents stay connected every step of the way.',
+    photoSource: 'blogMorningWelcome',
+    photoAlt:
+      'Montessori teacher welcoming student and guiding hands-on materials at Little Nest Montessori Islamabad',
+    photoCaption:
+      'Guided discovery combining Oxford foundations, Montessori materials, and warm teacher mentorship.',
+    highlights: [
+      { label: 'Core Syllabus', value: 'Oxford-based English & numeracy foundations' },
+      { label: 'Pedagogy', value: 'Montessori-inspired, hands-on activity-based learning' },
+      { label: 'Character & Creativity', value: 'Art, crafts, outdoor play & gentle Islamic values (Adab)' },
+      { label: 'Parent Updates', value: 'Daily WhatsApp updates sharing real classroom moments' },
+    ],
+    sections: [
+      {
+        heading: 'Oxford-Based Syllabus with Montessori-Inspired Hands-On Learning',
+        paragraphs: [
+          'Children learn deepest when their hands and minds work together. Rather than asking toddlers and preschoolers to memorize pages blindly, we follow a carefully paced Oxford-based syllabus brought alive through Montessori-inspired, hands-on materials.',
+          'Before a child writes a letter or solves a sum on paper in their Oxford workbook, they touch the texture, manipulate wooden shapes or counting rods, and understand the concept physically.',
+        ],
+      },
+      {
+        heading: 'Practical Life Activities & Sensorial Learning',
+        paragraphs: [
+          'Practical life exercises sit at the heart of every Montessori classroom because real-world independence builds concentration and self-respect. Children pour water calmly without spilling, scoop grains, polish, button dressing frames, fold cloths, and care for plants and shared shelves.',
+          'Sensorial learning trays—pink towers, knobbed cylinders, color tablets, geometric solids, and sound boxes—sharpen observation, size comparison, pattern recognition, and fine motor coordination.',
+        ],
+      },
+      {
+        heading: 'English & Mathematics Foundations',
+        paragraphs: [
+          'Language development progresses from rich bilingual conversation and nursery rhymes in Playgroup, through sandpaper phonics and sound blending in Nursery, to confident reading comprehension, vocabulary building, and neat sentence writing in Kindergarten.',
+          'Mathematics starts with tactile quantity awareness (number rods, spindle boxes, bead bars) and advances smoothly into place value, number operations, comparisons, and shapes aligned with our Oxford-based progression.',
+        ],
+      },
+      {
+        heading: 'Creative Activities, Islamic Values & Daily WhatsApp Updates',
+        paragraphs: [
+          'Childhood belongs to imagination and moral warmth. Every week includes painting, clay work, storytelling, garden play, and joyful Islamic character education—practicing short daily Duas, truthfulness, gratitude, respect for elders, and caring for friends.',
+          'To keep families genuinely involved, parents receive daily WhatsApp updates sharing classroom activities, learning highlights, and cheerful photos—so you always feel close to your child’s morning at Little Nest.',
+        ],
+        bullets: [
+          'Oxford-based syllabus paced naturally to each age stage (2–3, 3–4, 4–6 years)',
+          'Montessori practical life stations for independence, patience, and coordination',
+          'Sensorial trays building focus, logic, and pre-math perception',
+          'Phonetic English & concrete math foundations without stressful rote cramming',
+          'Creative crafts, outdoor gross-motor play, and gentle Islamic values (Adab)',
+          'Daily WhatsApp updates straight from our Sector I-14/3 campus',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why combine an Oxford-based syllabus with Montessori learning?',
+        answer:
+          'Montessori materials build real conceptual understanding, focus, and motor control, while the Oxford-based syllabus provides structured English and math progression recognized by primary schools across Islamabad.',
+      },
+      {
+        question: 'Are practical life and sensorial activities included every day?',
+        answer:
+          'Yes! Every morning schedule (8:30 AM – 12:00 PM) includes hands-on practical life and sensorial work alongside circle time, phonics, math, outdoor play, and creative art.',
+      },
+      {
+        question: 'How do daily WhatsApp updates work for parents?',
+        answer:
+          'Teachers share daily classroom updates and highlights directly with parents via WhatsApp so you know what your child explored, practiced, and enjoyed each morning.',
+      },
+    ],
+    relatedSlugs: ['playgroup-i14-islamabad', 'nursery-i14-islamabad', 'kindergarten-i14-islamabad', 'admissions-2026-27'],
+  },
+  {
+    slug: 'admissions-2026-27',
+    navLabel: 'School Admissions 2026–27',
+    breadcrumbLabel: 'Admissions 2026–27',
+    searchIntent: 'Admission information',
+    title: 'School Admissions 2026–27 I-14 Islamabad | Little Nest',
+    metaDescription:
+      'Apply for Session 2026–27 at Little Nest Montessori, Sector I-14/3 Islamabad. Open seats in Playgroup (2–3), Nursery (3–4) & Kindergarten (4–6) with morning campus tours.',
+    h1: 'School Admissions 2026–27 — Little Nest Montessori Islamabad',
+    eyebrow: 'Session 2026–27 Admissions Open • Sector I-14/3',
+    lead:
+      'Admissions are now open for Session 2026–27 at Little Nest Montessori (House No. 1460, Street 76, Sector I-14/3, Islamabad) across Playgroup, Nursery, and Kindergarten—with limited discounted admission fee seats available.',
+    photoSource: 'admissionsPoster',
+    photoAlt:
+      'Little Nest Montessori Admissions Open 2026-27 poster for Playgroup, Nursery and Kindergarten in Sector I-14/3 Islamabad',
+    photoCaption:
+      'Session 2026–27 admissions open for ages 2 to 6 at Little Nest Montessori, Sector I-14/3.',
+    highlights: [
+      { label: 'Open Programs', value: 'Playgroup (2–3 Yrs) • Nursery (3–4 Yrs) • Kindergarten (4–6 Yrs)' },
+      { label: 'Campus Address', value: 'House No. 1460, Street 76, Sector I-14/3, Islamabad' },
+      { label: 'Tour & Office Hours', value: 'Monday – Friday, 8:30 AM – 12:00 PM' },
+      { label: 'Direct Phone / WhatsApp', value: '+92 344 0555262' },
+    ],
+    sections: [
+      {
+        heading: 'Simple 3-Step Admission Process for Parents',
+        paragraphs: [
+          'Enrolling a young child should feel welcoming—not bureaucratic. Families can submit a 1-minute admission inquiry online, visit our Sector I-14/3 classrooms during morning hours (8:30 AM – 12:00 PM) to meet our teachers, and complete registration smoothly.',
+          'We keep class sizes intentionally small so every toddler and preschooler receives attentive care. Early applicants for Session 2026–27 can also inquire about our special admission fee discount.',
+        ],
+        bullets: [
+          'Step 1: Call/WhatsApp +92 344 0555262 or submit the online admission inquiry form',
+          'Step 2: Visit House No. 1460, Street 76, Sector I-14/3 with your child for a friendly tour',
+          'Step 3: Confirm placement in Playgroup, Nursery, or Kindergarten and start settling in',
+        ],
+      },
+      {
+        heading: 'Age Placement Guidelines for 2026–27',
+        paragraphs: [
+          'Placement is guided gently by age and developmental readiness: Playgroup welcomes 2–3 year olds, Nursery serves 3–4 year olds, and Kindergarten prepares 4–6 year olds for Grade 1.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I book a morning campus visit before paying fees?',
+        answer:
+          'Call or WhatsApp us at +92 344 0555262 (or click Book a Visit below) to reserve a tour between 8:30 AM and 12:00 PM Monday through Friday.',
+      },
+      {
+        question: 'Is there an admission test for Playgroup or Nursery?',
+        answer:
+          'No stressful test! We hold a gentle, friendly meet-and-greet so your child feels comfortable with the teachers and classroom space.',
+      },
+      {
+        question: 'What documents are needed when confirming admission?',
+        answer:
+          'Typically a copy of the child’s Birth Certificate / B-Form, parent CNIC copy, and 2 passport-size photographs of the child.',
+      },
+    ],
+    relatedSlugs: ['playgroup-i14-islamabad', 'nursery-i14-islamabad', 'kindergarten-i14-islamabad', 'about-little-nest'],
+  },
+  {
+    slug: 'about-little-nest',
+    navLabel: 'About Little Nest Montessori',
+    breadcrumbLabel: 'About Little Nest',
+    searchIntent: 'School credibility',
+    title: 'About Little Nest Montessori | I-14/3 Islamabad',
+    metaDescription:
+      'Learn about Little Nest Montessori in Sector I-14/3 Islamabad: our nurturing team, Oxford-based & Montessori approach, verified 5.0 parent reviews & campus details.',
+    h1: 'About Little Nest Montessori — Where Little Minds Grow',
+    eyebrow: 'Our Story, Values & Campus • I-14/3 Islamabad',
+    lead:
+      'Founded to give families in Sector I-14 Islamabad and nearby Rawalpindi a warm, trustworthy early-years sanctuary, Little Nest Montessori combines genuine Montessori care, an Oxford-based syllabus, and verified 5.0-star parent trust.',
+    photoSource: 'outdoorPlay',
+    photoAlt:
+      'Happy children enjoying safe outdoor play in the garden at Little Nest Montessori Sector I-14/3 Islamabad',
+    photoCaption:
+      'Safe outdoor sunshine and joyful friendships at our Sector I-14/3 Islamabad campus.',
+    highlights: [
+      { label: 'Official School Name', value: 'Little Nest Montessori' },
+      { label: 'Campus Address', value: 'House No. 1460, Street 76, Sector I-14/3, Islamabad' },
+      { label: 'Contact & Email', value: '+92 344 0555262 · littlenestschool55@gmail.com' },
+      { label: 'Parent Rating', value: '5.0 / 5.0 Verified Google Reviews' },
+    ],
+    sections: [
+      {
+        heading: 'Built Around How Young Children Actually Thrive',
+        paragraphs: [
+          'Little Nest Montessori was created around a simple belief: early childhood should feel secure, curious, and joyful—never hurried or intimidating. Our classrooms in Sector I-14/3, Islamabad are bright, clean, child-proofed, and intentionally small-ratio.',
+          'Dedicated female educators guide Playgroup (2–3 years), Nursery (3–4 years), and Kindergarten (4–6 years) students through practical life independence, sensorial learning, Oxford-based English and mathematics, creative expression, and loving Islamic values (Adab).',
+        ],
+        bullets: [
+          'Official Campus: House No. 1460, Street 76, Sector I-14/3, Islamabad, Pakistan',
+          'Verified 5.0-star Google rating from local parents highlighting clean rooms and kind teachers',
+          'Open parent communication with daily WhatsApp updates',
+          'Academic & visiting hours: Monday – Friday, 8:30 AM – 12:00 PM',
+        ],
+      },
+      {
+        heading: 'Official School Information & Community Trust',
+        paragraphs: [
+          'We believe parents deserve complete transparency. You are welcome to visit our campus in person during school hours, inspect our Montessori trays and Oxford books, speak directly with our teachers, and read real parent testimonials before making a decision for your child.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What makes Little Nest Montessori different from crowded commercial schools?',
+        answer:
+          'Intentionally small class sizes, caring female teachers, authentic hands-on Montessori apparatus paired with an Oxford-based syllabus, daily WhatsApp updates, and a calm Sector I-14/3 residential campus.',
+      },
+      {
+        question: 'Can parents from Rawalpindi also enroll at Little Nest Montessori?',
+        answer:
+          'Yes! Many families from Westridge, Peshawar Road, and nearby Rawalpindi areas join us because Sector I-14/3 sits right along the Islamabad–Rawalpindi junction.',
+      },
+      {
+        question: 'How can I contact the Little Nest admissions office directly?',
+        answer:
+          'Call or WhatsApp +92 344 0555262, or email littlenestschool55@gmail.com Monday through Friday (8:30 AM – 12:00 PM).',
+      },
+    ],
+    relatedSlugs: ['montessori-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27', 'preschool-i14-islamabad'],
+  },
+];
+
+export const DEDICATED_PAGE_MAP: Record<DedicatedPageSlug, DedicatedPageData> =
+  DEDICATED_PAGES.reduce(
+    (acc, page) => {
+      acc[page.slug] = page;
+      return acc;
+    },
+    {} as Record<DedicatedPageSlug, DedicatedPageData>,
+  );
+
+export function isDedicatedPageSlug(value: string): value is DedicatedPageSlug {
+  return Object.prototype.hasOwnProperty.call(DEDICATED_PAGE_MAP, value);
+}

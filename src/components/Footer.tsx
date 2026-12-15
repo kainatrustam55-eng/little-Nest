@@ -1,6 +1,7 @@
 import React from 'react';
 import { SCHOOL_INFO } from '../data/schoolData';
-import { MapPin, Phone, Mail, Clock, MessageCircle, Heart, ArrowUp, Calendar, Sparkles, Send, ExternalLink, Smile, Instagram, Facebook } from 'lucide-react';
+import { DEDICATED_ROUTE_LIST } from '../data/dedicatedRoutes';
+import { MapPin, Phone, Mail, Clock, MessageCircle, Heart, ArrowUp, ArrowRight, Calendar, Sparkles, Send, ExternalLink, Smile, Instagram, Facebook, BookOpen } from 'lucide-react';
 import { XLogo } from './icons/XLogo';
 
 interface FooterProps {
@@ -295,13 +296,56 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
           </div>
         </div>
 
+        {/* 3. DEDICATED SCHOOL & PROGRAM GUIDE DIRECTORY */}
+        <section aria-label="Little Nest Montessori programs and guides" className="mt-8 bg-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-7 border-2 border-sky-200 shadow-lg">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-4">
+            <div className="flex items-center gap-2">
+              <BookOpen className="w-5 h-5 text-[#1E3A8A]" />
+              <h2 className="font-child text-lg sm:text-xl font-black text-[#1E3A8A]">
+                Explore Programs, Curriculum &amp; Admissions
+              </h2>
+            </div>
+            <span className="text-xs font-bold text-stone-700">
+              Little Nest Montessori · littlenestschool.com · Oxford-Based Syllabus &amp; Hands-On Learning
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+            {DEDICATED_ROUTE_LIST.map((route) => (
+              <a
+                key={route.slug}
+                href={`/${route.slug}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onScrollTo(route.slug);
+                }}
+                className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-sky-50/70 hover:bg-sky-100 border border-sky-200 text-xs font-bold text-[#1E3A8A] transition-colors"
+              >
+                <span>{route.navLabel}</span>
+                <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+              </a>
+            ))}
+            <a
+              href="/blogs"
+              onClick={(e) => {
+                e.preventDefault();
+                onScrollTo('blogs');
+              }}
+              className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-rose-50/80 hover:bg-rose-100 border border-rose-200 text-xs font-bold text-[#BE123C] transition-colors"
+            >
+              <span>Parenting Blog &amp; Drop-Off Guide</span>
+              <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+            </a>
+          </div>
+        </section>
+
         {/* 4. VIBRANT SHIMMERING RAINBOW ACCENT STRIP */}
         <div className="my-6 h-3 w-full rounded-full bg-gradient-to-r from-rose-500 via-amber-400 via-emerald-500 via-sky-500 to-purple-500 shadow-md" />
 
         {/* 5. BOTTOM COPYRIGHT & BACK TO TOP IN RAINBOW PILL CONTAINER */}
         <div className="p-4 sm:p-5 rounded-3xl bg-white/95 backdrop-blur-md border-2 border-pink-200 shadow-md flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-bold text-stone-700">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
-            <span>© {new Date().getFullYear()} {SCHOOL_INFO.fullName}. Sector I-14/3, Islamabad.</span>
+            <span>© {new Date().getFullYear()} Little Nest Montessori (littlenestschool.com). House No. 1460, Street 76, Sector I-14/3, Islamabad.</span>
             <div className="flex items-center gap-2">
               <a
                 href={SCHOOL_INFO.instagramUrl}

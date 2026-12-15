@@ -38,6 +38,12 @@ const ContactSection = lazy(loadContactSection);
 const FaqSection = lazy(loadFaqSection);
 const Footer = lazy(loadFooter);
 
+import { DEDICATED_ROUTE_MAP, isDedicatedRouteSlug } from './data/dedicatedRoutes';
+import type { DedicatedPageSlug } from './data/dedicatedPagesData';
+
+const DedicatedSeoPage = lazy(() =>
+  import('./components/DedicatedSeoPage').then((m) => ({ default: m.DedicatedSeoPage }))
+);
 const BlogsPage = lazy(() =>
   import('./components/BlogsPage').then((m) => ({ default: m.BlogsPage }))
 );
@@ -50,16 +56,20 @@ const AdmissionsNewsletterPopup = lazy(() =>
   }))
 );
 
-type AppPage = 'home' | 'blogs';
+type AppPage = 'home' | 'blogs' | DedicatedPageSlug;
 
 function getPageFromLocation(): AppPage {
   if (typeof window === 'undefined') {
     return 'home';
   }
   const path = window.location.pathname.toLowerCase();
+  const cleanPath = path.replace(/^\/+|\/+$/g, '').replace(/\.html$/, '');
   const hash = window.location.hash.toLowerCase();
-  if (path === '/blogs' || path.startsWith('/blogs/') || hash === '#blogs') {
+  if (cleanPath === 'blogs' || path.startsWith('/blogs/') || hash === '#blogs') {
     return 'blogs';
+  }
+  if (isDedicatedRouteSlug(cleanPath)) {
+    return cleanPath;
   }
   return 'home';
 }
@@ -67,7 +77,7 @@ function getPageFromLocation(): AppPage {
 export default function App() {
   const [isApplyModalOpen, setIsApplyModalOpen] = useState(false);
   const [currentPage, setCurrentPage] = useState<AppPage>(() => getPageFromLocation());
-  const [showBelowFold, setShowBelowFold] = useState(false);
+  const [showBelowFold, setShowBelowFold] = useState(() => getPageFromLocation() !== 'home');
 
   useEffect(() => {
     const handlePopState = () => {
@@ -103,6 +113,7 @@ export default function App() {
     const canonicalLink = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     const metaDesc = document.querySelector<HTMLMetaElement>('meta[name="description"]');
     const ogTitle = document.querySelector<HTMLMetaElement>('meta[property="og:title"]');
+    const ogDesc = document.querySelector<HTMLMetaElement>('meta[property="og:description"]');
     const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]');
     const ogImage = document.querySelector<HTMLMetaElement>('meta[property="og:image"]');
 
@@ -114,8 +125,19 @@ export default function App() {
       if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/blogs';
       if (metaDesc) metaDesc.content = blogDesc;
       if (ogTitle) ogTitle.content = blogTitle;
+      if (ogDesc) ogDesc.content = blogDesc;
       if (ogUrl) ogUrl.content = 'https://www.littlenestschool.com/blogs';
       if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
+    } else if (isDedicatedRouteSlug(currentPage)) {
+      const routeMeta = DEDICATED_ROUTE_MAP[currentPage];
+      const canonicalUrl = `https://www.littlenestschool.com/${routeMeta.slug}`;
+      document.title = routeMeta.title;
+      if (canonicalLink) canonicalLink.href = canonicalUrl;
+      if (metaDesc) metaDesc.content = routeMeta.metaDescription;
+      if (ogTitle) ogTitle.content = routeMeta.title;
+      if (ogDesc) ogDesc.content = routeMeta.metaDescription;
+      if (ogUrl) ogUrl.content = canonicalUrl;
+      if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-classroom-shapes.png';
     } else {
       const homeTitle = 'Little Nest Montessori School | Preschool in I-14/3 Islamabad';
       const homeDesc =
@@ -124,6 +146,7 @@ export default function App() {
       if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/';
       if (metaDesc) metaDesc.content = homeDesc;
       if (ogTitle) ogTitle.content = homeTitle;
+      if (ogDesc) ogDesc.content = homeDesc;
       if (ogUrl) ogUrl.content = 'https://www.littlenestschool.com/';
       if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-classroom-shapes.png';
     }
@@ -131,9 +154,20 @@ export default function App() {
 
   const handleScrollTo = (id: string) => {
     if (id === 'blogs') {
+      setShowBelowFold(true);
       if (currentPage !== 'blogs') {
         setCurrentPage('blogs');
         window.history.pushState({}, '', '/blogs');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      return;
+    }
+
+    if (isDedicatedRouteSlug(id)) {
+      setShowBelowFold(true);
+      if (currentPage !== id) {
+        setCurrentPage(id);
+        window.history.pushState({}, '', `/${id}`);
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
@@ -185,13 +219,21 @@ export default function App() {
       <Navbar
         onOpenApply={() => setIsApplyModalOpen(true)}
         onScrollTo={handleScrollTo}
-        currentPage={currentPage}
+        currentPage={currentPage === 'blogs' ? 'blogs' : 'home'}
       />
 
       <main className="grow">
         {currentPage === 'blogs' ? (
           <Suspense fallback={<div className="py-24 text-center text-sm font-semibold text-stone-600">Loading parenting guides...</div>}>
             <BlogsPage
+              onOpenApply={() => setIsApplyModalOpen(true)}
+              onScrollTo={handleScrollTo}
+            />
+          </Suspense>
+        ) : isDedicatedRouteSlug(currentPage) ? (
+          <Suspense fallback={<div className="py-24 text-center text-sm font-semibold text-stone-600">Loading school guide...</div>}>
+            <DedicatedSeoPage
+              slug={currentPage}
               onOpenApply={() => setIsApplyModalOpen(true)}
               onScrollTo={handleScrollTo}
             />
