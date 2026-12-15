@@ -65,6 +65,10 @@
 /assets/aistudio/*
   X-Robots-Tag: noindex, nofollow
 
+/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png
+  X-Robots-Tag: index, follow
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 

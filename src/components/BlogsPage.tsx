@@ -189,11 +189,13 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
                 itemScope
                 itemType="https://schema.org/Organization"
               >
-                <div className="w-10 h-10 rounded-full bg-amber-50 border border-amber-200 overflow-hidden shrink-0 flex items-center justify-center">
+                <div className="w-11 h-11 rounded-full bg-white p-1 border border-amber-300 overflow-hidden shrink-0 flex items-center justify-center shadow-xs">
                   <img
-                    src="/little-nest-org-logo.webp"
+                    src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
                     alt="Little Nest Montessori School"
-                    className="w-full h-full object-cover"
+                    width={1254}
+                    height={1254}
+                    className="w-full h-full object-contain scale-105"
                     referrerPolicy="no-referrer"
                     loading="lazy"
                     onError={(e) => {

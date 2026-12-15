@@ -32,13 +32,13 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           id="brand-logo-btn"
         >
           <span className="relative shrink-0 block">
-            <span className="w-20 h-[45px] sm:w-24 sm:h-[54px] rounded-2xl bg-[#FDF8EC] border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
+            <span className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white p-1 border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
               <img
-                src="/little-nest-org-logo.webp"
+                src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
                 alt="Little Nest Montessori School - Best Preschool in Sector I-14/3 Islamabad"
-                width={440}
-                height={246}
-                className="w-full h-full object-contain"
+                width={1254}
+                height={1254}
+                className="w-full h-full object-contain scale-105"
                 referrerPolicy="no-referrer"
                 onError={(e) => {
                   const img = e.currentTarget;

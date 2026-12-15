@@ -66,13 +66,13 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
           <div className="md:col-span-6 bg-gradient-to-b from-rose-50/95 via-white/95 to-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 border-2 border-rose-300 shadow-xl shadow-rose-200/50 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex items-center gap-3.5">
-                <div className="w-24 h-[54px] rounded-2xl bg-[#FDF8EC] p-0.5 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
+                <div className="w-16 h-16 sm:w-[72px] sm:h-[72px] rounded-full bg-white p-1.5 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
                   <img
-                    src="/little-nest-org-logo.webp"
+                    src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
                     alt="Little Nest Montessori School Islamabad - Where Little Minds Grow"
-                    width={440}
-                    height={246}
-                    className="w-full h-full object-contain rounded-[12px]"
+                    width={1254}
+                    height={1254}
+                    className="w-full h-full object-contain scale-105"
                     referrerPolicy="no-referrer"
                     loading="lazy"
                     onError={(e) => {
