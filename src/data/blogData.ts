@@ -177,5 +177,43 @@ export const SUPPLEMENTAL_BLOG_ARTICLES: SupplementalBlogArticle[] = [
     relatedSlug: 'admissions-2026-27',
     relatedLabel: 'View School Admissions 2026–27',
   },
+  {
+    id: 'montessori-school-fees-islamabad-i14-guide',
+    category: 'Fees & Value Guide',
+    publishedDate: 'December 2026',
+    title: 'Montessori School Fees in Islamabad & I-14: What Is Included & How to Choose an Affordable Preschool',
+    summary:
+      'Searching for an affordable Montessori school near you in Islamabad with transparent fees? Learn what preschool tuition typically covers and why neighborhood Montessori schools deliver better value.',
+    paragraphs: [
+      'Parents comparing Montessori school fees in Islamabad often discover huge price gaps between commercial franchise chains and warm residential campuses. Much of that extra cost pays for commercial real estate and corporate branding—not better classroom ratios for your two- to six-year-old.',
+      'At Little Nest Montessori in Sector I-14/3 Islamabad, fees are kept accessible for neighborhood families while providing full classroom Montessori apparatus, craft supplies, Oxford-based syllabus pacing, safe outdoor play, and daily WhatsApp updates—plus discounted admission fee seats for Session 2026–27.',
+    ],
+    bullets: [
+      'Classroom wooden apparatus, art materials, and daily WhatsApp updates included during morning hours (8:30 AM – 12:00 PM)',
+      'Grade-specific Oxford books & personal lunchbox snacks kept transparent so there are no surprise mid-year add-ons',
+      'Request the current Playgroup, Nursery & Kindergarten fee sheet directly on WhatsApp: +92 344 0555262',
+    ],
+    relatedSlug: 'montessori-fees-islamabad',
+    relatedLabel: 'Read Affordable Montessori Fees Guide',
+  },
+  {
+    id: 'childrens-house-hands-on-montessori-activities-islamabad',
+    category: 'Montessori Pedagogy',
+    publishedDate: 'December 2026',
+    title: 'Children’s House & Hands-On Montessori Activities in Islamabad: How Ages 2–6 Build Real Skills',
+    summary:
+      'Which Islamabad preschools use authentic hands-on Montessori activities instead of early worksheet cramming? Explore how Children’s House style shelves spark confident reading, math, and independence.',
+    paragraphs: [
+      'In Dr. Maria Montessori’s early-years framework, toddlers aged 2–3 settle into sensory and spoken language discovery (Playgroup), while ages 3–6 enter the Children’s House (Casa dei Bambini) stage across Practical Life, Sensorial learning, Phonics, Concrete Mathematics, and Cultural studies.',
+      'At Little Nest Montessori in I-14/3 Islamabad, students work daily with pouring pitchers, knobbed cylinders, Pink Tower blocks, Sandpaper Letters, Spindle Boxes, and Golden Beads paired with an Oxford-based syllabus—helping even shy children build quiet confidence before primary school.',
+    ],
+    bullets: [
+      'Playgroup (2–3 Years) builds vocabulary, practical life independence, and fine motor control gently',
+      'Nursery (3–4 Years) bridges phonetic sandpaper letters & counting rods with Oxford English',
+      'Kindergarten (4–6 Years) prepares young learners fluently for Grade 1 reading and arithmetic',
+    ],
+    relatedSlug: 'montessori-curriculum',
+    relatedLabel: 'Explore Montessori & Oxford Curriculum',
+  },
 ];
 

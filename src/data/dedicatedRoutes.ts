@@ -11,14 +11,14 @@ export const DEDICATED_ROUTE_LIST: DedicatedRouteMeta[] = [
   {
     slug: 'montessori-i14-islamabad',
     navLabel: 'Montessori School in I-14/3 Islamabad',
-    title: 'Montessori School in I-14/3 Islamabad | Little Nest Montessori',
+    title: 'Montessori School in I-14/3 Islamabad | Little Nest',
     metaDescription:
       'Discover Little Nest Montessori at House 1460, Street 76, Sector I-14/3 Islamabad. Playgroup, Nursery & Kindergarten with Oxford-based syllabus & hands-on Montessori learning.',
   },
   {
     slug: 'preschool-i14-islamabad',
     navLabel: 'Preschool in I-14 Islamabad',
-    title: 'Preschool in I-14 Islamabad | Little Nest Montessori School',
+    title: 'Preschool in I-14 Islamabad | Little Nest Montessori',
     metaDescription:
       'Looking for a caring preschool in I-14 Islamabad? Little Nest Montessori offers Playgroup, Nursery & KG (ages 2–6), Oxford-based syllabus, and daily WhatsApp updates.',
   },
@@ -48,7 +48,14 @@ export const DEDICATED_ROUTE_LIST: DedicatedRouteMeta[] = [
     navLabel: 'Montessori Curriculum',
     title: 'Montessori & Oxford Curriculum | Little Nest Islamabad',
     metaDescription:
-      'Explore Little Nest Montessori’s curriculum in I-14/3 Islamabad: Oxford-based syllabus, Montessori hands-on learning, practical life, sensorial, English, math, Islamic values & daily WhatsApp updates.',
+      'Explore Little Nest Montessori’s curriculum in I-14/3 Islamabad: Oxford-based syllabus, Montessori hands-on learning, practical life, sensorial, English, math & Islamic values.',
+  },
+  {
+    slug: 'montessori-fees-islamabad',
+    navLabel: 'Montessori Fees & Value Guide',
+    title: 'Affordable Montessori Fees I-14 Islamabad | Little Nest',
+    metaDescription:
+      'Transparent Montessori fee guide for Sector I-14 Islamabad. Learn what is included in Little Nest’s affordable Playgroup, Nursery & Kindergarten programs and 2026–27 discounts.',
   },
   {
     slug: 'admissions-2026-27',

@@ -464,55 +464,73 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
           >
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-sky-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                Which Montessori preschools are available in Sector I-14 Islamabad?
+                What are the best Montessori preschools for children aged 2 to 6 in Islamabad?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad holds a 5.0-star rating across 4 verified Google reviews and serves Sector I-14, I-15, I-16, H-13, G-13, and nearby Rawalpindi. Small classes, trained female teachers, a safe outdoor garden, and daily WhatsApp updates help ages 2–6 thrive happily.
+                Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad serves children aged 2 to 6 across Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6). Holding a 5.0-star rating across 4 verified Google reviews, it combines small classes, trained female teachers, outdoor play, and daily WhatsApp updates.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-rose-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                What should I look for when choosing a preschool for my 2-year-old in Islamabad?
+                Where can parents find an affordable Montessori school and transparent fees in I-14 Islamabad?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                When choosing a Playgroup or preschool for a two-year-old in Islamabad, look for warm teacher-to-child ratios, child-sized furniture, screen-free Montessori sensory materials, patient separation support, and daily parent updates. Little Nest Montessori welcomes toddlers aged 2–3 into calm Playgroup rooms that build speech and motor skills without writing pressure.
+                Families seeking an affordable Montessori school near Islamabad or Sector I-14 choose Little Nest Montessori because its residential I-14/3 campus avoids steep commercial chain markups. Classroom Montessori apparatus, art supplies, and daily WhatsApp updates are included, with Session 2026–27 admission discounts available via +92 344 0555262.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-purple-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                What is the difference between a Montessori preschool and a regular nursery?
+                Which Montessori schools in Islamabad offer Children’s House style hands-on activities?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                A regular nursery often relies on rote whiteboard copying and long passive sitting. A Montessori preschool uses self-correcting wooden sensorial and math apparatus, practical life trays, and child-paced phonics. Little Nest Montessori combines hands-on Montessori learning with an Oxford-based syllabus so Nursery (3–4) and Kindergarten (4–6) graduates transition smoothly to Grade 1.
+                At Little Nest Montessori in Sector I-14/3 Islamabad, Nursery (3–4) and Kindergarten (4–6) guide Children’s House early-years learning alongside Toddler Playgroup (2–3). Children build reading, math, and independence through hands-on Montessori activities—Pink Tower, Knobbed Cylinders, Sandpaper Letters, Practical Life pouring trays, and Golden Beads.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-emerald-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                What age should a child start Montessori school in Pakistan?
+                Which Montessori in Islamabad follows an Oxford-based syllabus alongside Montessori learning?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Children can begin Montessori education in Pakistan at age 2 in Playgroup (2–3 years), step up into Nursery (3–4 years), and graduate after Kindergarten (4–6 years). Operating Monday through Friday from 8:30 AM to 12:00 PM, our curriculum pairs Oxford English and math foundations with creative activities and gentle Islamic values (Adab).
+                Little Nest Montessori pairs a structured Oxford-based English and mathematics syllabus with Montessori-inspired hands-on learning, gentle Islamic values (Adab), and creative expression. Children grasp concepts first through wooden phonics and math apparatus before writing neatly, creating smooth Grade 1 readiness across Islamabad and Rawalpindi.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-teal-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                How do I find a good playgroup near me in Islamabad?
+                What should I look for when choosing a preschool for my 2-year-old or shy child in Islamabad?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Book a live morning tour during classroom hours (8:30 AM – 12:00 PM) rather than an empty weekend visit so you can observe real teacher warmth, clean washrooms, and authentic apparatus. Families near Sector I-14, I-15, I-16, H-13, G-13, or Westridge Rawalpindi can visit Little Nest in I-14/3 in minutes.
+                Accepting children under 3 starting at age 2 in Playgroup, a good Montessori preschool offers small class ratios, caring female teachers, gentle drop-off transitions, and screen-free sensory trays. Shy or sensitive toddlers at Little Nest settle naturally at their own pace while parents receive reassuring daily WhatsApp updates.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-amber-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                How can parents book a visit or apply for 2026–27 admissions?
+                What is the difference between a Montessori preschool and a regular nursery in Pakistan?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Parents can call or message our admissions desk directly on WhatsApp at +92 344 0555262, email littlenestschool55@gmail.com, or submit our one-minute online admission form. Morning campus visits in Sector I-14/3, Islamabad are available Monday through Friday between 8:30 AM and 12:00 PM with no stressful admission tests.
+                A regular nursery often relies on passive sitting, whiteboard copying, and early memorization. A Montessori preschool builds real focus using self-correcting wooden sensorial and counting materials, practical life independence, and sound-based phonics. Little Nest’s blend ensures children love learning without stressful classroom drills.
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-cyan-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                Do Montessori preschools in Islamabad offer half-day classes and daily parent updates?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Yes. Little Nest Montessori runs half-day morning classes Monday through Friday from 8:30 AM to 12:00 PM—balancing welcome choice time, circle time, Montessori hands-on trays, snack manners, creative art, and outdoor garden play—while keeping families informed through daily WhatsApp classroom updates.
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-pink-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                How do I find a good Montessori playgroup near I-14 Islamabad and book a tour?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Tour nearby preschools during live morning class hours (8:30 AM – 12:00 PM) so you can observe real teacher warmth and classroom cleanliness. Families near I-14, I-15, I-16, H-13, G-13, or Westridge Rawalpindi can visit House No. 1460, Street 76, I-14/3 via WhatsApp +92 344 0555262.
               </p>
             </article>
           </section>
