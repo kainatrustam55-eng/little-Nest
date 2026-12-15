@@ -32,23 +32,26 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           id="brand-logo-btn"
         >
           <span className="relative shrink-0 block">
-            <span className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white p-1 border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform overflow-hidden">
-              <img
-                src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
-                alt="Little Nest Montessori School - Best Preschool in Sector I-14/3 Islamabad"
-                width={1254}
-                height={1254}
-                className="w-full h-full object-contain scale-105"
-                referrerPolicy="no-referrer"
-                onError={(e) => {
-                  const img = e.currentTarget;
-                  if (!img.src.endsWith('/logo.jpeg')) {
-                    img.src = '/logo.jpeg';
-                  } else {
-                    img.style.display = 'none';
-                  }
-                }}
-              />
+            <span className="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white p-0.5 border-2 border-amber-300 flex items-center justify-center shadow-xs group-hover:shadow-md transition-shadow overflow-hidden">
+              <picture className="w-full h-full flex items-center justify-center">
+                <source srcSet="/little-nest-logo-256.png" type="image/png" />
+                <img
+                  src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
+                  alt="Little Nest Montessori School - Best Preschool in Sector I-14/3 Islamabad"
+                  width={256}
+                  height={256}
+                  className="w-full h-full object-contain"
+                  referrerPolicy="no-referrer"
+                  onError={(e) => {
+                    const img = e.currentTarget;
+                    if (!img.src.endsWith('/logo.jpeg')) {
+                      img.src = '/logo.jpeg';
+                    } else {
+                      img.style.display = 'none';
+                    }
+                  }}
+                />
+              </picture>
             </span>
             <span className="absolute -bottom-1 -right-1 text-xs sm:text-sm animate-bounce pointer-events-none" aria-hidden="true">
               ☀️

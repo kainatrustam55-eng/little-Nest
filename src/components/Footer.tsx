@@ -66,24 +66,27 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
           <div className="md:col-span-6 bg-gradient-to-b from-rose-50/95 via-white/95 to-white/95 backdrop-blur-md rounded-3xl p-6 sm:p-8 border-2 border-rose-300 shadow-xl shadow-rose-200/50 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex items-center gap-3.5">
-                <div className="w-16 h-16 sm:w-[72px] sm:h-[72px] rounded-full bg-white p-1.5 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
-                  <img
-                    src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
-                    alt="Little Nest Montessori School Islamabad - Where Little Minds Grow"
-                    width={1254}
-                    height={1254}
-                    className="w-full h-full object-contain scale-105"
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                    onError={(e) => {
-                      const img = e.currentTarget;
-                      if (!img.src.endsWith('/logo.jpeg')) {
-                        img.src = '/logo.jpeg';
-                      } else {
-                        img.style.display = 'none';
-                      }
-                    }}
-                  />
+                <div className="w-[72px] h-[72px] rounded-full bg-white p-1 border-2 border-amber-300 flex items-center justify-center overflow-hidden shrink-0 shadow-md">
+                  <picture className="w-full h-full flex items-center justify-center">
+                    <source srcSet="/little-nest-logo-256.png" type="image/png" />
+                    <img
+                      src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
+                      alt="Little Nest Montessori School Islamabad - Where Little Minds Grow"
+                      width={256}
+                      height={256}
+                      className="w-full h-full object-contain"
+                      referrerPolicy="no-referrer"
+                      loading="lazy"
+                      onError={(e) => {
+                        const img = e.currentTarget;
+                        if (!img.src.endsWith('/logo.jpeg')) {
+                          img.src = '/logo.jpeg';
+                        } else {
+                          img.style.display = 'none';
+                        }
+                      }}
+                    />
+                  </picture>
                 </div>
                 <div>
                   <div className="font-child text-2xl sm:text-3xl font-black tracking-tight text-[#1E3A8A]">

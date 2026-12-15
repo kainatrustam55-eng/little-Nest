@@ -189,19 +189,22 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
                 itemScope
                 itemType="https://schema.org/Organization"
               >
-                <div className="w-11 h-11 rounded-full bg-white p-1 border border-amber-300 overflow-hidden shrink-0 flex items-center justify-center shadow-xs">
-                  <img
-                    src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
-                    alt="Little Nest Montessori School"
-                    width={1254}
-                    height={1254}
-                    className="w-full h-full object-contain scale-105"
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                    onError={(e) => {
-                      (e.currentTarget as HTMLElement).style.display = 'none';
-                    }}
-                  />
+                <div className="w-12 h-12 rounded-full bg-white p-0.5 border border-amber-300 overflow-hidden shrink-0 flex items-center justify-center shadow-xs">
+                  <picture className="w-full h-full flex items-center justify-center">
+                    <source srcSet="/little-nest-logo-256.png" type="image/png" />
+                    <img
+                      src="/assets/aistudio/Sleeping_Bird_Family_in_Nest_8a72f227.png"
+                      alt="Little Nest Montessori School"
+                      width={256}
+                      height={256}
+                      className="w-full h-full object-contain"
+                      referrerPolicy="no-referrer"
+                      loading="lazy"
+                      onError={(e) => {
+                        (e.currentTarget as HTMLElement).style.display = 'none';
+                      }}
+                    />
+                  </picture>
                 </div>
                 <div className="text-xs leading-snug">
                   <div className="font-bold text-stone-900" itemProp="name">
