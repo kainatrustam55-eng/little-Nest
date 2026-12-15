@@ -157,6 +157,19 @@ export const DedicatedSeoPage: React.FC<DedicatedSeoPageProps> = ({
           </div>
         </header>
 
+        {/* 40–60 Word Direct Answer Summary for Parents & AI Extraction */}
+        <section
+          aria-label="Direct Answer Summary"
+          className="bg-sky-50/90 rounded-3xl p-5 sm:p-6 border-2 border-sky-200 mb-8 shadow-xs"
+        >
+          <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#BE123C] mb-1.5">
+            Quick Summary
+          </div>
+          <p className="text-sm sm:text-base font-semibold text-stone-900 leading-relaxed">
+            {page.directAnswer}
+          </p>
+        </section>
+
         {/* Key Highlights Grid */}
         <section aria-label="Key school details" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
           {page.highlights.map((item) => (
@@ -202,6 +215,51 @@ export const DedicatedSeoPage: React.FC<DedicatedSeoPageProps> = ({
                 )}
               </section>
             ))}
+
+            {page.comparisonTable && (
+              <section className="bg-white rounded-3xl p-6 sm:p-8 border border-sky-200 shadow-xs space-y-4">
+                <div className="space-y-1">
+                  <h2 className="font-child text-2xl sm:text-[1.65rem] font-extrabold text-[#1E3A8A] leading-snug">
+                    {page.comparisonTable.heading}
+                  </h2>
+                  {page.comparisonTable.caption && (
+                    <p className="text-xs sm:text-sm text-stone-600 font-medium">
+                      {page.comparisonTable.caption}
+                    </p>
+                  )}
+                </div>
+
+                <div className="overflow-x-auto rounded-2xl border border-stone-200">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead>
+                      <tr className="bg-sky-50 text-[#1E3A8A] border-b border-stone-200">
+                        {page.comparisonTable.headers.map((header) => (
+                          <th key={header} scope="col" className="px-4 py-3 font-extrabold">
+                            {header}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-stone-200">
+                      {page.comparisonTable.rows.map((row, rIdx) => (
+                        <tr key={rIdx} className="odd:bg-white even:bg-[#FFFDF9]">
+                          {row.map((cell, cIdx) => (
+                            <td
+                              key={cIdx}
+                              className={`px-4 py-3 align-top ${
+                                cIdx === 0 ? 'font-bold text-stone-900' : 'text-stone-700 font-medium'
+                              }`}
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+            )}
 
             {/* Frequently Asked Questions for this Page */}
             <section className="bg-white rounded-3xl p-6 sm:p-8 border border-sky-200 shadow-xs space-y-5">

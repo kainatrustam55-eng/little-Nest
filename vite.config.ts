@@ -183,7 +183,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         }),
         buildJsonLdScript({
           '@context': 'https://schema.org',
-          '@type': 'BlogPosting',
+          '@type': ['Article', 'BlogPosting'],
           '@id': `${blogUrl}#article`,
           mainEntityOfPage: { '@type': 'WebPage', '@id': `${blogUrl}#webpage` },
           headline:
@@ -195,12 +195,60 @@ function inlineCssAndPrerenderPlugin(): Plugin {
           dateModified: '2026-12-15',
           inLanguage: 'en-PK',
           articleSection: 'Parenting & Early Years Guide',
+          about: { '@id': 'https://www.littlenestschool.com/#school' },
           author: {
             '@type': 'Organization',
             name: 'Little Nest Montessori Educators',
             url: 'https://www.littlenestschool.com/',
           },
           publisher: { '@id': 'https://www.littlenestschool.com/#school' },
+        }),
+        buildJsonLdScript({
+          '@context': 'https://schema.org',
+          '@type': 'Blog',
+          '@id': `${blogUrl}#blog`,
+          url: blogUrl,
+          name: blogTitle,
+          description: blogDesc,
+          inLanguage: 'en-PK',
+          publisher: { '@id': 'https://www.littlenestschool.com/#school' },
+          blogPost: [
+            {
+              '@type': ['Article', 'BlogPosting'],
+              headline: 'How to Choose a Playgroup for a 2-Year-Old in Islamabad Without Guesswork',
+              url: `${blogUrl}#choose-playgroup-2-year-old-islamabad`,
+              datePublished: '2026-12-01',
+              author: { '@id': 'https://www.littlenestschool.com/#school' },
+            },
+            {
+              '@type': ['Article', 'BlogPosting'],
+              headline: 'Montessori vs Regular Nursery in Pakistan: What Parents Need to Know',
+              url: `${blogUrl}#montessori-vs-nursery-pakistan`,
+              datePublished: '2026-12-01',
+              author: { '@id': 'https://www.littlenestschool.com/#school' },
+            },
+            {
+              '@type': ['Article', 'BlogPosting'],
+              headline: 'Finding the Best Montessori Preschool in Sector I-14 Islamabad & Nearby Rawalpindi',
+              url: `${blogUrl}#best-montessori-preschool-i14-islamabad`,
+              datePublished: '2026-12-01',
+              author: { '@id': 'https://www.littlenestschool.com/#school' },
+            },
+            {
+              '@type': ['Article', 'BlogPosting'],
+              headline: 'Montessori School Fees in Islamabad & I-14: What Is Included & How to Choose an Affordable Preschool',
+              url: `${blogUrl}#montessori-school-fees-islamabad-i14-guide`,
+              datePublished: '2026-12-15',
+              author: { '@id': 'https://www.littlenestschool.com/#school' },
+            },
+            {
+              '@type': ['Article', 'BlogPosting'],
+              headline: 'Children’s House & Hands-On Montessori Activities in Islamabad: How Ages 2–6 Build Real Skills',
+              url: `${blogUrl}#childrens-house-hands-on-montessori-activities-islamabad`,
+              datePublished: '2026-12-15',
+              author: { '@id': 'https://www.littlenestschool.com/#school' },
+            },
+          ],
         }),
       ].join('\n    ');
 
@@ -303,6 +351,8 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         interface DedicatedPageStub {
           slug: string;
           title: string;
+          h1: string;
+          directAnswer?: string;
           metaDescription: string;
           breadcrumbLabel: string;
           faqs: Array<{ question: string; answer: string }>;
@@ -335,6 +385,24 @@ function inlineCssAndPrerenderPlugin(): Plugin {
                 '@type': 'ImageObject',
                 url: 'https://www.littlenestschool.com/little-nest-classroom-shapes.webp',
               },
+            }),
+            buildJsonLdScript({
+              '@context': 'https://schema.org',
+              '@type': 'Article',
+              '@id': `${canonicalUrl}#article`,
+              mainEntityOfPage: { '@type': 'WebPage', '@id': `${canonicalUrl}#webpage` },
+              headline: page.h1,
+              description: page.directAnswer || page.metaDescription,
+              image: {
+                '@type': 'ImageObject',
+                url: 'https://www.littlenestschool.com/little-nest-classroom-shapes.webp',
+              },
+              datePublished: '2026-11-15',
+              dateModified: '2026-12-15',
+              inLanguage: 'en-PK',
+              author: { '@id': 'https://www.littlenestschool.com/#school' },
+              publisher: { '@id': 'https://www.littlenestschool.com/#school' },
+              about: { '@id': 'https://www.littlenestschool.com/#school' },
             }),
             buildJsonLdScript({
               '@context': 'https://schema.org',

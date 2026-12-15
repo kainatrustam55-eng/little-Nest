@@ -58,6 +58,13 @@ export const DEDICATED_ROUTE_LIST: DedicatedRouteMeta[] = [
       'Transparent Montessori fee guide for Sector I-14 Islamabad. Learn what is included in Little Nest’s affordable Playgroup, Nursery & Kindergarten programs and 2026–27 discounts.',
   },
   {
+    slug: 'montessori-vs-nursery-islamabad',
+    navLabel: 'Montessori vs Nursery & Chains',
+    title: 'Montessori vs Regular Nursery Islamabad | Little Nest',
+    metaDescription:
+      'Compare Little Nest Montessori in I-14/3 Islamabad against regular rote nurseries and expensive chain preschools across fees, class size, curriculum & shy-child care.',
+  },
+  {
     slug: 'admissions-2026-27',
     navLabel: 'School Admissions 2026–27',
     title: 'School Admissions 2026–27 I-14 Islamabad | Little Nest',

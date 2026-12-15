@@ -511,6 +511,57 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
               </article>
             ))}
           </div>
+
+          {/* Scannable Comparison Table for Parents */}
+          <div className="bg-white rounded-3xl border border-sky-200 p-6 sm:p-8 shadow-xs space-y-4">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E3A8A]">
+                Quick Comparison: Neighborhood Montessori vs Regular Nursery &amp; Chain Preschools
+              </h2>
+              <a
+                href="/montessori-vs-nursery-islamabad"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onScrollTo('montessori-vs-nursery-islamabad');
+                }}
+                className="text-xs font-extrabold text-[#BE123C] hover:underline"
+              >
+                Read Full Comparison Guide →
+              </a>
+            </div>
+            <div className="overflow-x-auto rounded-2xl border border-stone-200">
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="bg-sky-50 text-[#1E3A8A] border-b border-stone-200">
+                    <th scope="col" className="px-4 py-3 font-extrabold">Comparison Point</th>
+                    <th scope="col" className="px-4 py-3 font-extrabold">Little Nest Montessori (I-14/3)</th>
+                    <th scope="col" className="px-4 py-3 font-extrabold">Regular Rote Nursery</th>
+                    <th scope="col" className="px-4 py-3 font-extrabold">Large Commercial Chains</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-stone-200">
+                  <tr className="bg-white">
+                    <td className="px-4 py-3 font-bold text-stone-900">Learning Method</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Hands-on Montessori trays + Oxford syllabus</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Board copying &amp; early memorization</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Workbooks with variable Montessori trays</td>
+                  </tr>
+                  <tr className="bg-[#FFFDF9]">
+                    <td className="px-4 py-3 font-bold text-stone-900">Class Size &amp; Shy Child Care</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Small ratios, gentle age-2+ Playgroup transition</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Standard desk seating</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Larger commercial campus groups</td>
+                  </tr>
+                  <tr className="bg-white">
+                    <td className="px-4 py-3 font-bold text-stone-900">Fee Value</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Affordable residential I-14/3 fees + 2026–27 discount</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Low fees, minimal tactile materials</td>
+                    <td className="px-4 py-3 text-stone-700 font-medium">Higher commercial &amp; franchise tuition</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
         </section>
       </div>
     </div>

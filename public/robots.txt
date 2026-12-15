@@ -53,6 +53,13 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
 
+User-agent: msnbot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
 # Anthropic (Claude Search, User Retrieval & Bot)
 User-agent: Claude-SearchBot
 Allow: /

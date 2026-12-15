@@ -68,6 +68,16 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 Looking for the best <strong className="font-bold text-stone-900">school near me</strong> or top <strong className="font-bold text-stone-900">Montessori near me</strong>? Welcome to <strong className="font-bold text-stone-900">Little Nest Montessori</strong> — the #1 rated preschool, playgroup, and kindergarten in Islamabad &amp; Rawalpindi, located in Sector I-14/3. Nurturing joyful independence, bilingual phonics, and hands-on discovery.
               </p>
 
+              {/* 40–60 Word Direct Answer Summary (Top-of-Page AI Extraction Block) */}
+              <div className="bg-white/95 rounded-2xl p-3.5 sm:p-4 border border-sky-200 shadow-xs text-left max-w-lg mx-auto lg:mx-0">
+                <div className="text-[10px] font-extrabold uppercase tracking-wider text-[#BE123C] mb-1">
+                  Quick Overview · Ages 2–6
+                </div>
+                <p className="text-xs sm:text-[13px] text-stone-800 leading-relaxed font-semibold">
+                  Little Nest Montessori at House 1460, Street 76, Sector I-14/3, Islamabad offers Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) Monday–Friday (8:30 AM – 12:00 PM). Blending an Oxford-based syllabus with Children’s House hands-on Montessori learning, affordable residential fees, small classes, and daily WhatsApp updates, it holds a 5.0 Google rating.
+                </p>
+              </div>
+
               {/* Action Buttons (Pill buttons matching reference: Enroll Now pink + Learn More white) */}
               <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
                 <button
@@ -533,6 +543,61 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 Tour nearby preschools during live morning class hours (8:30 AM – 12:00 PM) so you can observe real teacher warmth and classroom cleanliness. Families near I-14, I-15, I-16, H-13, G-13, or Westridge Rawalpindi can visit House No. 1460, Street 76, I-14/3 via WhatsApp +92 344 0555262.
               </p>
             </article>
+          </section>
+
+          {/* 7. SCANNABLE PLAIN-HTML PROGRAMS & VALUE COMPARISON TABLE */}
+          <section
+            aria-label="Little Nest Montessori programs and comparison overview"
+            className="mt-5 bg-white/95 rounded-3xl p-5 sm:p-6 border border-sky-200 shadow-xs text-left space-y-3"
+          >
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <h2 className="font-child text-lg sm:text-xl font-black text-[#1E3A8A]">
+                Programs, Learning Focus &amp; Value at a Glance (Ages 2–6)
+              </h2>
+              <a
+                href="/montessori-vs-nursery-islamabad"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onScrollTo('montessori-vs-nursery-islamabad');
+                }}
+                className="text-xs font-extrabold text-[#BE123C] hover:underline"
+              >
+                Full Montessori vs Nursery &amp; Chain Comparison →
+              </a>
+            </div>
+
+            <div className="overflow-x-auto rounded-2xl border border-stone-200">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="bg-sky-50 text-[#1E3A8A] border-b border-stone-200">
+                    <th scope="col" className="px-3.5 py-2.5 font-extrabold">Program</th>
+                    <th scope="col" className="px-3.5 py-2.5 font-extrabold">Ages</th>
+                    <th scope="col" className="px-3.5 py-2.5 font-extrabold">Hands-On Montessori &amp; Oxford Focus</th>
+                    <th scope="col" className="px-3.5 py-2.5 font-extrabold">Included &amp; Schedule</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-stone-200">
+                  <tr className="bg-white">
+                    <td className="px-3.5 py-2.5 font-bold text-stone-900">Playgroup</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">2–3 Years</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">Pouring trays, Pink Tower, sensory motor play &amp; bilingual spoken vocabulary</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">8:30–12:00 (Mon–Fri) · Class apparatus, art &amp; daily WhatsApp updates</td>
+                  </tr>
+                  <tr className="bg-[#FFFDF9]">
+                    <td className="px-3.5 py-2.5 font-bold text-stone-900">Nursery</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">3–4 Years</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">Children’s House Sandpaper Letters, Number Rods, Oxford early phonics &amp; practical life</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">8:30–12:00 (Mon–Fri) · Class apparatus, art &amp; daily WhatsApp updates</td>
+                  </tr>
+                  <tr className="bg-white">
+                    <td className="px-3.5 py-2.5 font-bold text-stone-900">Kindergarten</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">4–6 Years</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">Oxford reading &amp; sentences, Golden Beads math (+/-), Urdu, science &amp; Grade 1 prep</td>
+                    <td className="px-3.5 py-2.5 text-stone-700 font-medium">8:30–12:00 (Mon–Fri) · Class apparatus, art &amp; daily WhatsApp updates</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </section>
         </div>
       </section>
