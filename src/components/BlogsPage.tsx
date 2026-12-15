@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
-import { FEATURED_BLOG_POST } from '../data/blogData';
+import { FEATURED_BLOG_POST, SUPPLEMENTAL_BLOG_ARTICLES } from '../data/blogData';
 import { SCHOOL_IMAGES } from '../assets/images';
 import { SCHOOL_INFO } from '../data/schoolData';
+import { DEDICATED_ROUTE_LIST } from '../data/dedicatedRoutes';
 import { BlogImageKey } from '../types';
 import {
   ArrowLeft,
@@ -425,8 +426,92 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
+
+            {/* Dedicated Islamabad School Guides */}
+            <div className="bg-white rounded-3xl border border-stone-200/90 p-6 space-y-3">
+              <h3 className="text-xs font-extrabold uppercase tracking-widest text-stone-500">
+                Program &amp; Admission Guides
+              </h3>
+              <ul className="space-y-2">
+                {DEDICATED_ROUTE_LIST.map((route) => (
+                  <li key={route.slug}>
+                    <a
+                      href={`/${route.slug}`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onScrollTo(route.slug);
+                      }}
+                      className="flex items-center justify-between gap-2 text-xs font-bold text-[#1E3A8A] hover:text-[#BE123C] py-1 transition-colors"
+                    >
+                      <span>{route.navLabel}</span>
+                      <ArrowRight className="w-3 h-3 shrink-0" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </aside>
         </div>
+
+        {/* Supplemental Parent Guides for High-Intent Islamabad & Pakistan Searches */}
+        <section aria-label="More Montessori parenting guides for Islamabad" className="mt-14 space-y-6">
+          <div className="max-w-3xl">
+            <div className="text-xs font-extrabold uppercase tracking-widest text-[#BE123C] mb-1">
+              More Guides for Parents
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1E3A8A] tracking-tight">
+              Choosing Playgroup, Nursery &amp; Montessori in Islamabad
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {SUPPLEMENTAL_BLOG_ARTICLES.map((article) => (
+              <article
+                key={article.id}
+                id={article.id}
+                className="bg-white rounded-3xl border border-stone-200/90 p-6 shadow-xs flex flex-col justify-between space-y-4"
+              >
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between text-[11px] font-bold text-amber-800 uppercase tracking-wider">
+                    <span>{article.category}</span>
+                    <span className="text-stone-500">{article.publishedDate}</span>
+                  </div>
+                  <h3 className="text-lg font-extrabold text-stone-950 leading-snug">
+                    {article.title}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-stone-700 font-medium leading-relaxed">
+                    {article.summary}
+                  </p>
+                  {article.paragraphs.map((p, idx) => (
+                    <p key={idx} className="text-xs text-stone-600 leading-relaxed">
+                      {p}
+                    </p>
+                  ))}
+                  <ul className="space-y-1.5 pt-1">
+                    {article.bullets.map((b, bIdx) => (
+                      <li key={bIdx} className="flex items-start gap-2 text-xs text-stone-700 font-medium">
+                        <Check className="w-3.5 h-3.5 text-emerald-700 shrink-0 mt-0.5" />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <a
+                  href={`/${article.relatedSlug}`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onScrollTo(article.relatedSlug);
+                  }}
+                  className="pt-3 border-t border-stone-100 inline-flex items-center justify-between gap-2 text-xs font-extrabold text-[#1E3A8A] hover:text-[#BE123C] transition-colors"
+                >
+                  <span>{article.relatedLabel}</span>
+                  <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );

@@ -286,45 +286,45 @@ export const GROWTH_JOURNEY: GrowthJourneyStage[] = [
 
 export const FAQS: FAQItem[] = [
   {
-    question: 'Why is Little Nest Montessori ranked among the best schools in Islamabad for early years?',
+    question: 'What should I look for when choosing a preschool for my 2-year-old in Islamabad?',
     answer:
-      'As a leading early-years school in Islamabad located in Sector I-14/3, Little Nest Montessori School combines authentic Maria Montessori materials, certified loving female teachers, small class ratios, bilingual English and Urdu phonics, Islamic character values (Adab), and a safe outdoor play garden for Playgroup, Nursery, and Kindergarten students ages 2 to 6.',
+      'Look for small teacher-to-child ratios, patient female educators, child-sized wooden furniture, screen-free sensory trays, gentle separation support, and daily parent communication. At Little Nest Montessori in Sector I-14/3, toddlers build comfort, spoken vocabulary, and motor coordination naturally before formal writing drills.',
     category: 'General',
   },
   {
-    question: 'What age should my child start Montessori?',
+    question: 'Which Montessori preschools are available in Sector I-14 Islamabad?',
     answer:
-      'Children can start at Little Nest Montessori at age 2 in our Playgroup program. Ages 2 to 6 represent a vital sensitive period for sensorial exploration, language development, and self-reliance, making early immersion in a prepared environment ideal.',
-    category: 'Programs',
-  },
-  {
-    question: 'What is the difference between Playgroup, Nursery and Kindergarten?',
-    answer:
-      'Playgroup (ages 2–3) focuses on emotional settling, sensory materials, and oral vocabulary. Nursery (ages 3–4) introduces sandpaper phonics, concrete number rods, and practical life exercises. Kindergarten (ages 4–6) builds reading fluency, multi-digit arithmetic with Golden Beads, cultural geography, and full primary school readiness.',
-    category: 'Programs',
-  },
-  {
-    question: 'What do children learn in Montessori at Little Nest?',
-    answer:
-      'Children explore five core Montessori areas: Practical Life skills, Sensorial development, Language & Bilingual Phonics (English and Urdu), Early Mathematics with hands-on apparatus, and Cultural/Nature discovery, all enriched with gentle Islamic character values (Adab).',
-    category: 'Programs',
-  },
-  {
-    question: 'How does learning through play work in Montessori education?',
-    answer:
-      'As Dr. Maria Montessori observed, “Play is the work of the child.” In our prepared environment, children freely choose self-correcting tactile activities that feel like joyful games, building deep focus, motor control, problem-solving ability, and intrinsic motivation without stress.',
-    category: 'Programs',
-  },
-  {
-    question: 'How do I choose a Montessori school in Islamabad?',
-    answer:
-      'When choosing a Montessori school in Islamabad, look for certified Montessori educators, authentic self-correcting sensorial materials, child-sized furniture, a peaceful low teacher-to-child ratio, safe outdoor play areas, and a warm, loving atmosphere such as our campus in Sector I-14/3.',
+      'Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad is a 5.0-star parent-rated preschool (4 verified Google reviews) serving Sector I-14, I-15, I-16, H-13, G-13, and nearby Rawalpindi, offering Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) under one roof.',
     category: 'General',
   },
   {
-    question: 'How can I apply for admission or book a campus tour?',
+    question: 'How do I find a good playgroup near me in Islamabad?',
     answer:
-      'Parents can apply online through the 1-minute admission form on this website or schedule a morning tour by contacting our admissions desk via WhatsApp at +92 344 0555262. Visits are held Monday through Friday during school hours.',
+      'Visit neighborhood preschools during live morning class hours (8:30 AM – 12:00 PM) so you can hear teachers’ tone, check hygiene and garden safety, and verify daily parent updates. Families near I-14, H-13, G-13, and Peshawar Road can tour Little Nest Montessori by messaging +92 344 0555262.',
+    category: 'Admissions',
+  },
+  {
+    question: 'What age should a child start Montessori school in Pakistan?',
+    answer:
+      'Children can start at age 2 in Playgroup (2–3 years), progress to Nursery (3–4 years), and complete Kindergarten (4–6 years). Ages 2 to 6 form Dr. Maria Montessori’s Absorbent Mind window—ideal for sensory exploration, language acquisition, and joyful self-reliance.',
+    category: 'Programs',
+  },
+  {
+    question: 'What is the difference between a Montessori preschool and a regular nursery?',
+    answer:
+      'A regular nursery often relies on passive sitting, whiteboard copying, and memorization. A Montessori preschool uses self-correcting wooden sensorial and math apparatus, practical life stations, and child-paced phonics. Little Nest Montessori blends Montessori hands-on learning with an Oxford-based syllabus for smooth Grade 1 readiness.',
+    category: 'Programs',
+  },
+  {
+    question: 'What do children learn at Little Nest Montessori?',
+    answer:
+      'Children explore an Oxford-based English and mathematics syllabus alongside practical life independence, sensorial learning, creative crafts, safe garden play, and gentle Islamic character values (Adab), while parents receive daily WhatsApp updates.',
+    category: 'Programs',
+  },
+  {
+    question: 'How can I apply for 2026–27 admission or book a campus tour?',
+    answer:
+      'Submit our one-minute online admission form or schedule a morning visit Monday through Friday between 8:30 AM and 12:00 PM by calling or WhatsApping +92 344 0555262 or emailing littlenestschool55@gmail.com.',
     category: 'Admissions',
   },
 ];

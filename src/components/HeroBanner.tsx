@@ -464,28 +464,46 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
           >
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-sky-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                Which Montessori preschool is best in Sector I-14/3 Islamabad?
+                Which Montessori preschools are available in Sector I-14 Islamabad?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad is a 5.0-star parent-rated early-years school serving Islamabad and Rawalpindi families. Small class sizes, trained female educators, a safe garden, daily WhatsApp updates, and hands-on Montessori materials help children ages 2 to 6 thrive happily without rote pressure.
+                Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad holds a 5.0-star rating across 4 verified Google reviews and serves Sector I-14, I-15, I-16, H-13, G-13, and nearby Rawalpindi. Small classes, trained female teachers, a safe outdoor garden, and daily WhatsApp updates help ages 2–6 thrive happily.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-rose-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                What programs and ages does Little Nest Montessori offer?
+                What should I look for when choosing a preschool for my 2-year-old in Islamabad?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Little Nest Montessori offers three structured early childhood programs Monday through Friday from 8:30 AM to 12:00 PM: Playgroup for toddlers aged 2–3 years, Nursery for ages 3–4 years, and Kindergarten for ages 4–6 years. Children progress smoothly under one roof from sensory exploration into Grade 1 readiness.
+                When choosing a Playgroup or preschool for a two-year-old in Islamabad, look for warm teacher-to-child ratios, child-sized furniture, screen-free Montessori sensory materials, patient separation support, and daily parent updates. Little Nest Montessori welcomes toddlers aged 2–3 into calm Playgroup rooms that build speech and motor skills without writing pressure.
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-purple-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                What is the difference between a Montessori preschool and a regular nursery?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                A regular nursery often relies on rote whiteboard copying and long passive sitting. A Montessori preschool uses self-correcting wooden sensorial and math apparatus, practical life trays, and child-paced phonics. Little Nest Montessori combines hands-on Montessori learning with an Oxford-based syllabus so Nursery (3–4) and Kindergarten (4–6) graduates transition smoothly to Grade 1.
               </p>
             </article>
 
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-emerald-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                How do children learn with your Oxford and Montessori curriculum?
+                What age should a child start Montessori school in Pakistan?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Our classrooms pair an Oxford-based English and mathematics syllabus with Montessori-inspired hands-on learning. Children build independence through practical life trays, explore sensorial wooden tools, practice phonics and concrete counting, enjoy creative arts and outdoor play, learn gentle Islamic character values (Adab), and stay connected with parents through daily WhatsApp updates.
+                Children can begin Montessori education in Pakistan at age 2 in Playgroup (2–3 years), step up into Nursery (3–4 years), and graduate after Kindergarten (4–6 years). Operating Monday through Friday from 8:30 AM to 12:00 PM, our curriculum pairs Oxford English and math foundations with creative activities and gentle Islamic values (Adab).
+              </p>
+            </article>
+
+            <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-teal-100 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                How do I find a good playgroup near me in Islamabad?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Book a live morning tour during classroom hours (8:30 AM – 12:00 PM) rather than an empty weekend visit so you can observe real teacher warmth, clean washrooms, and authentic apparatus. Families near Sector I-14, I-15, I-16, H-13, G-13, or Westridge Rawalpindi can visit Little Nest in I-14/3 in minutes.
               </p>
             </article>
 
