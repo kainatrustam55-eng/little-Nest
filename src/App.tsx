@@ -257,6 +257,7 @@ export default function App() {
                 {/* 3. 🧸 Our Classes (Playgroup, Nursery, Kindergarten) */}
                 <ProgramsSection
                   onOpenApply={() => setIsApplyModalOpen(true)}
+                  onScrollTo={handleScrollTo}
                 />
 
                 {/* 4. 📚 Our Learning Areas (9 Experiential Areas) */}

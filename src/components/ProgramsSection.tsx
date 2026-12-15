@@ -7,9 +7,16 @@ import { Sparkles, ArrowRight, Check, CheckCircle2, Heart, Baby, BookOpen, Gradu
 
 interface ProgramsSectionProps {
   onOpenApply: () => void;
+  onScrollTo?: (id: string) => void;
 }
 
-export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply }) => {
+const PROGRAM_ROUTE_MAP: Record<string, { slug: string; label: string }> = {
+  playgroup: { slug: 'playgroup-i14-islamabad', label: 'Full Playgroup Guide (Ages 2–3)' },
+  nursery: { slug: 'nursery-i14-islamabad', label: 'Full Nursery Guide (Ages 3–4)' },
+  kindergarten: { slug: 'kindergarten-i14-islamabad', label: 'Full Kindergarten Guide (Ages 4–6)' },
+};
+
+export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply, onScrollTo }) => {
   const [activeModalProgram, setActiveModalProgram] = useState<Program | null>(null);
 
   const getCardImage = (key?: string) => {
@@ -172,8 +179,8 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
                     </div>
                   </div>
 
-                  {/* Card Button: View Program */}
-                  <div className="pt-4 border-t border-stone-100">
+                  {/* Card Button: View Program & Dedicated Guide Link */}
+                  <div className="pt-4 border-t border-stone-100 space-y-2.5">
                     <button
                       onClick={() => setActiveModalProgram(program)}
                       className={`w-full py-3 px-4 rounded-full font-child font-black text-xs ${theme.btnBg} transition-all flex items-center justify-center gap-1.5 shadow-sm hover:shadow-md cursor-pointer`}
@@ -182,11 +189,58 @@ export const ProgramsSection: React.FC<ProgramsSectionProps> = ({ onOpenApply })
                       <span>View Program</span>
                       <ChevronRight className="w-3.5 h-3.5 stroke-[3]" />
                     </button>
+                    {PROGRAM_ROUTE_MAP[program.id] && (
+                      <a
+                        href={`/${PROGRAM_ROUTE_MAP[program.id].slug}`}
+                        onClick={(e) => {
+                          if (onScrollTo) {
+                            e.preventDefault();
+                            onScrollTo(PROGRAM_ROUTE_MAP[program.id].slug);
+                          }
+                        }}
+                        className="w-full py-2 px-3 rounded-full text-[11px] font-bold text-[#1E3A8A] hover:text-[#BE123C] bg-white border border-stone-200 hover:border-sky-300 transition-colors flex items-center justify-center gap-1"
+                      >
+                        <span>{PROGRAM_ROUTE_MAP[program.id].label}</span>
+                        <ArrowRight className="w-3 h-3" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
             );
           })}
+        </div>
+
+        {/* Direct Link to Full Montessori & Oxford Curriculum & Admissions Pages */}
+        <div className="mb-10 flex flex-wrap items-center justify-center gap-3">
+          <a
+            href="/montessori-curriculum"
+            onClick={(e) => {
+              if (onScrollTo) {
+                e.preventDefault();
+                onScrollTo('montessori-curriculum');
+              }
+            }}
+            className="px-5 py-2.5 rounded-full text-xs font-bold text-[#1E3A8A] bg-sky-50 hover:bg-sky-100 border border-sky-200 transition-colors inline-flex items-center gap-1.5"
+          >
+            <BookOpen className="w-3.5 h-3.5" />
+            <span>Explore Oxford-Based Syllabus &amp; Montessori Curriculum</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </a>
+          <a
+            href="/admissions-2026-27"
+            onClick={(e) => {
+              if (onScrollTo) {
+                e.preventDefault();
+                onScrollTo('admissions-2026-27');
+              }
+            }}
+            className="px-5 py-2.5 rounded-full text-xs font-bold text-[#BE123C] bg-rose-50 hover:bg-rose-100 border border-rose-200 transition-colors inline-flex items-center gap-1.5"
+          >
+            <Sparkles className="w-3.5 h-3.5" />
+            <span>Admissions 2026–27 &amp; Fee Tour Guide</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </a>
         </div>
 
         {/* Modal when a parent clicks View Program */}

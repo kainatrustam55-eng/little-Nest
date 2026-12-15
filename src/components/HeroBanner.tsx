@@ -1,5 +1,6 @@
 import React from 'react';
 import { SCHOOL_IMAGES } from '../assets/images';
+import { DEDICATED_ROUTE_LIST } from '../data/dedicatedRoutes';
 import { CloudPictureFrame } from './CloudPictureFrame';
 import { PlayLearnGrowRibbon } from './PlayLearnGrowRibbon';
 import { CheckCircle2, ChevronRight, Star } from 'lucide-react';
@@ -415,6 +416,46 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               </div>
             </div>
           </div>
+
+          {/* 5. CRAWLABLE QUICK DIRECTORY & OFFICIAL SCHOOL IDENTITY FOR PARENTS & AI SEARCH */}
+          <nav
+            aria-label="School programs and parent guides"
+            className="mt-5 p-4 sm:p-5 bg-white/90 rounded-3xl border border-sky-100 shadow-xs text-center lg:text-left"
+          >
+            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-2 mb-3">
+              <div className="text-xs font-extrabold text-[#1E3A8A]">
+                Little Nest Montessori — House No. 1460, Street 76, Sector I-14/3, Islamabad · +92 344 0555262
+              </div>
+              <div className="text-[11px] font-semibold text-stone-600">
+                Oxford-based syllabus &amp; Montessori hands-on learning · Mon–Fri, 8:30 AM – 12:00 PM
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+              {DEDICATED_ROUTE_LIST.map((route) => (
+                <a
+                  key={route.slug}
+                  href={`/${route.slug}`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onScrollTo(route.slug);
+                  }}
+                  className="px-3 py-1.5 rounded-full text-[11px] font-bold text-[#1E3A8A] bg-sky-50 hover:bg-sky-100 border border-sky-200 transition-colors"
+                >
+                  {route.navLabel}
+                </a>
+              ))}
+              <a
+                href="/blogs"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onScrollTo('blogs');
+                }}
+                className="px-3 py-1.5 rounded-full text-[11px] font-bold text-[#BE123C] bg-rose-50 hover:bg-rose-100 border border-rose-200 transition-colors"
+              >
+                Parenting Blog &amp; Guides
+              </a>
+            </div>
+          </nav>
         </div>
       </section>
     </div>

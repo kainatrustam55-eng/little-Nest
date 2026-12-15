@@ -1,4 +1,7 @@
-# Robots.txt for Little Nest Montessori School
+# Robots.txt for Little Nest Montessori
+# Search & AI crawlers allowed 100% on public pages; private/internal paths protected.
+
+# OpenAI (ChatGPT Search & Retrieval)
 User-agent: OAI-SearchBot
 Allow: /
 Disallow: /assets/aistudio/
@@ -20,7 +23,15 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
 
+# Google (Search, Gemini & Images)
 User-agent: Googlebot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Googlebot-Image
 Allow: /
 Disallow: /assets/aistudio/
 Disallow: /admin/
@@ -34,6 +45,7 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
 
+# Microsoft Bing & Copilot
 User-agent: Bingbot
 Allow: /
 Disallow: /assets/aistudio/
@@ -41,6 +53,7 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
 
+# Anthropic (Claude Search, User Retrieval & Bot)
 User-agent: Claude-SearchBot
 Allow: /
 Disallow: /assets/aistudio/
@@ -69,7 +82,23 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
 
+# Perplexity AI
 User-agent: PerplexityBot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# Apple Intelligence & Spotlight
+User-agent: Applebot
 Allow: /
 Disallow: /assets/aistudio/
 Disallow: /admin/
@@ -83,6 +112,57 @@ Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
 
+# Meta AI, DuckDuckGo, Mistral, Cohere & CommonCrawl
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+User-agent: CCBot
+Allow: /
+Disallow: /assets/aistudio/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# All other compliant search and AI crawlers
 User-agent: *
 Allow: /
 Disallow: /assets/aistudio/
