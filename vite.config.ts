@@ -242,7 +242,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         platform: 'node',
         format: 'cjs',
         jsx: 'automatic',
-        target: 'node20',
+        target: 'node18',
         external: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
         plugins: [assetPlugin],
       });
@@ -293,7 +293,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         platform: 'node',
         format: 'cjs',
         jsx: 'automatic',
-        target: 'node20',
+        target: 'node18',
         external: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
         plugins: [assetPlugin],
       });
@@ -389,7 +389,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         platform: 'node',
         format: 'cjs',
         jsx: 'automatic',
-        target: 'node20',
+        target: 'node18',
         external: ['react', 'react-dom', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
         plugins: [assetPlugin],
       });
