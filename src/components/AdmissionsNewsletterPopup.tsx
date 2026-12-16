@@ -82,10 +82,10 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
         body: JSON.stringify({
           email: trimmedEmail,
           program_interest: selectedProgram,
-          offer_claimed: 'Special Admission Fee Discount (Session 2026-27)',
-          _subject: 'Admission Fee Discount Request & Parent Signup (2026-27) - Little Nest Montessori',
+          offer_claimed: '25% OFF on Admission Fee (Session 2026-27)',
+          _subject: '25% OFF Admission Fee Discount & Parent Signup (2026-27) - Little Nest Montessori',
           _template: 'table',
-          source: 'Admissions Fee Discount Popup (littlenestschool.com)',
+          source: 'Admissions 25% OFF Newsletter Popup (littlenestschool.com)',
         }),
       });
 
@@ -176,14 +176,14 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                 </div>
                 <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 text-xs font-extrabold uppercase tracking-wider">
                   <Tag className="w-3.5 h-3.5 text-rose-600" />
-                  <span>Admission Fee Discount Reserved</span>
+                  <span>25% OFF Admission Fee Reserved</span>
                 </div>
                 <h2 className="text-2xl font-extrabold text-[#1E3A8A]">
-                  Your Discount &amp; Admissions Guide Are On the Way!
+                  Your 25% OFF Discount &amp; Admissions Guide Are On the Way!
                 </h2>
                 <p className="text-sm text-stone-600 leading-relaxed">
-                  We have registered <strong className="text-stone-900">{email}</strong> for our{' '}
-                  <strong className="text-[#BE123C]">Special Admission Fee Discount</strong> on{' '}
+                  We have registered <strong className="text-stone-900">{email}</strong> for{' '}
+                  <strong className="text-[#BE123C]">25% OFF on Admission Fee</strong> for{' '}
                   <strong className="text-stone-900">{selectedProgram}</strong> (Session 2026–27). Mention your email when booking a campus visit or applying online!
                 </p>
 
@@ -197,7 +197,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                     className="px-5 py-3 rounded-full font-bold text-xs text-white bg-[#E11D48] hover:bg-[#BE123C] transition-all shadow-sm cursor-pointer inline-flex items-center justify-center gap-1.5"
                   >
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>Apply Online &amp; Claim Discount</span>
+                    <span>Apply Online &amp; Claim 25% OFF</span>
                   </button>
                   <button
                     type="button"
@@ -214,17 +214,22 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
               </div>
             ) : (
               <div className="space-y-4">
-                {/* Prominent Admission Fee Discount Callout Banner */}
-                <div className="rounded-2xl bg-gradient-to-r from-[#6D28D9] via-[#DB2777] to-[#F43F5E] p-4 text-white shadow-lg border border-white/20">
+                {/* Prominent 25% OFF Admission Fee Callout Banner */}
+                <div className="rounded-2xl bg-gradient-to-r from-[#6D28D9] via-[#DB2777] to-[#E11D48] p-4 sm:p-5 text-white shadow-lg border-2 border-amber-300/80">
                   <div className="flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-widest text-amber-200">
                     <Tag className="w-3.5 h-3.5 shrink-0" />
                     <span>Limited-Time Admissions 2026–27 Offer</span>
                   </div>
-                  <div className="mt-1 font-child text-xl sm:text-2xl font-black leading-snug tracking-tight text-white">
-                    Special Discount on Admission Fee!
+                  <div className="mt-2 flex flex-wrap items-center gap-2.5">
+                    <span className="inline-flex items-center px-3 py-1 rounded-xl bg-amber-300 text-stone-950 font-child text-2xl sm:text-3xl font-black tracking-tight shadow-sm">
+                      25% OFF
+                    </span>
+                    <span className="font-child text-xl sm:text-2xl font-black leading-tight text-white">
+                      on Admission Fee!
+                    </span>
                   </div>
-                  <p className="mt-1 text-xs font-medium text-rose-50/95 leading-snug">
-                    Sign up below to unlock your family’s <strong className="text-amber-200 font-bold">priority admission fee concession</strong> &amp; 2026–27 fee schedule.
+                  <p className="mt-2 text-xs font-medium text-rose-50 leading-snug">
+                    Join our parent newsletter below to unlock <strong className="text-amber-200 font-extrabold">25% OFF your child’s admission fee</strong> &amp; receive the 2026–27 fee schedule.
                   </p>
                 </div>
 
@@ -233,10 +238,10 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                     id="admissions-newsletter-heading"
                     className="text-xl sm:text-2xl font-extrabold text-[#1E3A8A] leading-tight"
                   >
-                    Claim Your Admission Fee Discount
+                    Claim 25% OFF Your Admission Fee
                   </h2>
                   <p className="mt-1.5 text-xs sm:text-sm text-stone-600 leading-relaxed">
-                    Enter your email to receive the <strong className="text-stone-800">discounted admission details</strong>, fee structure &amp; morning tour invite in Sector I-14/3, Islamabad.
+                    Enter your email to receive your <strong className="text-[#BE123C] font-bold">25% OFF admission voucher</strong>, full fee structure &amp; morning tour invite in Sector I-14/3, Islamabad.
                   </p>
                 </div>
 
@@ -318,7 +323,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
                       </>
                     ) : (
                       <>
-                        <span>Claim Admission Fee Discount</span>
+                        <span>Claim 25% OFF Admission Fee</span>
                         <ArrowRight className="w-4 h-4" />
                       </>
                     )}
@@ -327,7 +332,7 @@ export const AdmissionsNewsletterPopup: React.FC<AdmissionsNewsletterPopupProps>
 
                 {/* Quick Direct Links */}
                 <div className="pt-2 border-t border-stone-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-stone-500">
-                  <span>Limited discounted seats for Session 2026–27.</span>
+                  <span className="font-semibold text-stone-700">25% OFF valid on limited Session 2026–27 seats.</span>
                   <button
                     type="button"
                     onClick={() => {

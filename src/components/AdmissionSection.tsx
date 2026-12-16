@@ -47,15 +47,15 @@ export const AdmissionSection: React.FC<AdmissionSectionProps> = ({ initialProgr
       <div className="max-w-5xl mx-auto px-4 sm:px-6">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-child font-bold bg-amber-100 text-amber-900 border-2 border-amber-300 mb-3 shadow-xs">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-child font-bold bg-amber-100 text-amber-900 border-2 border-amber-300 mb-3 shadow-xs">
             <span>📝</span>
-            <span>Online Admission</span>
+            <span>Online Admission • 25% OFF Admission Fee (Session 2026–27)</span>
           </div>
           <h2 className="font-child text-3xl sm:text-4xl lg:text-5xl font-black text-[#1E3A8A] tracking-tight">
             Apply for Your Child's Seat
           </h2>
           <p className="text-sm sm:text-base text-stone-600 mt-2 leading-relaxed font-medium">
-            Fast, easy 1-minute application. Our admissions coordinator will reach out directly to guide your family in Sector I-14/3, Islamabad.
+            Fast, easy 1-minute application. Our admissions coordinator will reach out directly to guide your family in Sector I-14/3, Islamabad—apply early to avail 25% OFF on the admission fee.
           </p>
         </div>
 

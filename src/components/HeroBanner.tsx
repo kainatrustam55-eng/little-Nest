@@ -486,7 +486,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 Where can parents find an affordable Montessori school and transparent fees in I-14 Islamabad?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Families seeking an affordable Montessori school near Islamabad or Sector I-14 choose Little Nest Montessori because its residential I-14/3 campus avoids steep commercial chain markups. Classroom Montessori apparatus, art supplies, and daily WhatsApp updates are included, with Session 2026–27 admission discounts available via +92 344 0555262.
+                Families seeking an affordable Montessori school near Islamabad or Sector I-14 choose Little Nest Montessori because its residential I-14/3 campus avoids steep commercial chain markups. Classroom Montessori apparatus, art supplies, and daily WhatsApp updates are included, with 25% OFF on the Session 2026–27 admission fee via +92 344 0555262.
               </p>
             </article>
 

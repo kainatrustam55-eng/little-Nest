@@ -294,7 +294,7 @@ export const FAQS: FAQItem[] = [
   {
     question: 'Where can I find an affordable Montessori school and fee structure in I-14 Islamabad?',
     answer:
-      'Little Nest Montessori offers an affordable, neighborhood fee structure in Sector I-14/3 Islamabad without inflated corporate school chain charges. Tuition covers classroom Montessori apparatus, craft activities, and daily WhatsApp updates, with Session 2026–27 admission fee discounts available via WhatsApp on +92 344 0555262.',
+      'Little Nest Montessori offers an affordable, neighborhood fee structure in Sector I-14/3 Islamabad without inflated corporate school chain charges. Tuition covers classroom Montessori apparatus, craft activities, and daily WhatsApp updates, with 25% OFF on the Session 2026–27 admission fee available via WhatsApp on +92 344 0555262.',
     category: 'Admissions',
   },
   {

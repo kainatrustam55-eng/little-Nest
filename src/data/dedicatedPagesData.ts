@@ -533,7 +533,7 @@ export const DEDICATED_PAGES: DedicatedPageData[] = [
         heading: 'How Our Fee Structure Keeps Quality Montessori Affordable in I-14',
         paragraphs: [
           'Across Islamabad, monthly preschool tuition varies widely depending on sector, commercial overhead, and brand markups. Because Little Nest operates out of a dedicated, peaceful residential campus right inside Sector I-14/3 rather than an expensive multi-acre commercial complex, parents do not pay inflated corporate branding markups.',
-          'Families enrolling early for Session 2026–27 across Playgroup, Nursery, and Kindergarten can also avail our limited discounted admission fee offer, keeping initial enrollment straightforward and budget-friendly.',
+          'Families enrolling early for Session 2026–27 across Playgroup, Nursery, and Kindergarten can also avail 25% OFF on the admission fee, keeping initial enrollment straightforward and budget-friendly.',
         ],
         bullets: [
           'No misleading commercial surcharge—clear breakdown shared before any commitment',
@@ -676,7 +676,7 @@ export const DEDICATED_PAGES: DedicatedPageData[] = [
         heading: 'Simple 3-Step Admission Process for Parents',
         paragraphs: [
           'Enrolling a young child should feel welcoming—not bureaucratic. Families can submit a 1-minute admission inquiry online, visit our Sector I-14/3 classrooms during morning hours (8:30 AM – 12:00 PM) to meet our teachers, and complete registration smoothly.',
-          'We keep class sizes intentionally small so every toddler and preschooler receives attentive care. Early applicants for Session 2026–27 can also inquire about our special admission fee discount.',
+          'We keep class sizes intentionally small so every toddler and preschooler receives attentive care. Early applicants for Session 2026–27 can also avail 25% OFF on the admission fee.',
         ],
         bullets: [
           'Step 1: Call/WhatsApp +92 344 0555262 or submit the online admission inquiry form',
