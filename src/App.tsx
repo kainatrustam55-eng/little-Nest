@@ -149,9 +149,9 @@ export default function App() {
       if (ogUrl) ogUrl.content = canonicalUrl;
       if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-classroom-shapes.png';
     } else {
-      const homeTitle = 'Little Nest Montessori | Preschool in I-14/3 Islamabad';
+      const homeTitle = 'Little Nest | Montessori Schools in I-14/3 Islamabad';
       const homeDesc =
-        'Little Nest Montessori in I-14/3 Islamabad offers Playgroup (2–3), Nursery (3–4) & Kindergarten (4–6) with an Oxford-based syllabus & Montessori learning.';
+        'Comparing Montessori schools in I-14/3 Islamabad? Little Nest offers Playgroup, Nursery & KG (ages 2–6) with an Oxford syllabus. Book a tour today!';
       document.title = homeTitle;
       if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/';
       if (metaDesc) metaDesc.content = homeDesc;

@@ -54,7 +54,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               <h1 className="font-child text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-[1.15] text-[#1E3A8A]">
                 Little Nest Montessori School
                 <span className="block text-xl sm:text-2xl lg:text-[1.9rem] text-[#E11D48] mt-2 drop-shadow-xs font-black leading-snug">
-                  Best Montessori, Preschool, Playgroup &amp; Kindergarten in Islamabad &amp; Rawalpindi
+                  Trusted Among Montessori Schools — Playgroup, Nursery &amp; Kindergarten in Islamabad
                 </span>
               </h1>
 
@@ -65,7 +65,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
 
               {/* Keyword-Rich Subtitle for SEO & Parents */}
               <p className="text-stone-700 font-medium text-sm sm:text-base max-w-lg leading-relaxed pt-1">
-                Looking for the best <strong className="font-bold text-stone-900">school near me</strong> or top <strong className="font-bold text-stone-900">Montessori near me</strong>? Welcome to <strong className="font-bold text-stone-900">Little Nest Montessori</strong> — the #1 rated preschool, playgroup, and kindergarten in Islamabad &amp; Rawalpindi, located in Sector I-14/3. Nurturing joyful independence, bilingual phonics, and hands-on discovery.
+                Comparing <strong className="font-bold text-stone-900">Montessori schools</strong> or searching for the best <strong className="font-bold text-stone-900">school near me</strong>? Welcome to <strong className="font-bold text-stone-900">Little Nest Montessori</strong> — a caring preschool, playgroup, and kindergarten in Sector I-14/3, serving Islamabad &amp; Rawalpindi with bilingual phonics, small classes, and hands-on discovery.
               </p>
 
               {/* 40–60 Word Direct Answer Summary (Top-of-Page AI Extraction Block) */}
@@ -74,7 +74,7 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                   Quick Overview · Ages 2–6
                 </div>
                 <p className="text-xs sm:text-[13px] text-stone-800 leading-relaxed font-semibold">
-                  Little Nest Montessori at House 1460, Street 76, Sector I-14/3, Islamabad offers Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) Monday–Friday (8:30 AM – 12:00 PM). Blending an Oxford-based syllabus with Children’s House hands-on Montessori learning, affordable residential fees, small classes, and daily WhatsApp updates, it holds a 5.0 Google rating.
+                  For families comparing Montessori schools in Sector I-14/3, Islamabad, Little Nest Montessori (House 1460, Street 76) offers Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) Monday–Friday (8:30 AM – 12:00 PM). Blending an Oxford-based syllabus with Children’s House hands-on learning, affordable fees, small classes, and daily WhatsApp updates, it holds a 5.0 Google rating.
                 </p>
               </div>
 
@@ -474,10 +474,10 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
           >
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-sky-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
-                What are the best Montessori preschools for children aged 2 to 6 in Islamabad?
+                Why do families comparing Montessori schools in Islamabad choose Little Nest (ages 2–6)?
               </h3>
               <p className="text-xs text-stone-700 leading-relaxed font-medium">
-                Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad serves children aged 2 to 6 across Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6). Holding a 5.0-star rating across 4 verified Google reviews, it combines small classes, trained female teachers, outdoor play, and daily WhatsApp updates.
+                Among Montessori schools in Islamabad, Little Nest Montessori (House No. 1460, Street 76, Sector I-14/3) serves ages 2 to 6 across Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) under one roof. Holding a 5.0-star rating across 4 verified Google reviews, it combines small classes, trained female teachers, outdoor play, and daily WhatsApp updates.
               </p>
             </article>
 
@@ -551,16 +551,21 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
             className="mt-5 bg-white/95 rounded-3xl p-5 sm:p-6 border border-sky-200 shadow-xs text-left space-y-3"
           >
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <h2 className="font-child text-lg sm:text-xl font-black text-[#1E3A8A]">
-                Programs, Learning Focus &amp; Value at a Glance (Ages 2–6)
-              </h2>
+              <div>
+                <h2 className="font-child text-lg sm:text-xl font-black text-[#1E3A8A]">
+                  How Our Montessori School Compares: Programs &amp; Value (Ages 2–6)
+                </h2>
+                <p className="text-xs text-stone-600 font-medium mt-0.5">
+                  What Islamabad parents check when shortlisting Montessori schools across Playgroup, Nursery, and Kindergarten.
+                </p>
+              </div>
               <a
                 href="/montessori-vs-nursery-islamabad"
                 onClick={(e) => {
                   e.preventDefault();
                   onScrollTo('montessori-vs-nursery-islamabad');
                 }}
-                className="text-xs font-extrabold text-[#BE123C] hover:underline"
+                className="text-xs font-extrabold text-[#BE123C] hover:underline shrink-0"
               >
                 Full Montessori vs Nursery &amp; Chain Comparison →
               </a>

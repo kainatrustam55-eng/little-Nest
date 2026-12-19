@@ -32,7 +32,7 @@ export const WhyLittleNest: React.FC<WhyLittleNestProps> = ({ onOpenApply, onScr
             Why Little Nest Montessori?
           </h2>
           <p className="text-sm sm:text-base text-stone-600 mt-3 leading-relaxed font-medium">
-            A top-rated authentic Montessori school in Islamabad (Sector I-14/3), offering Playgroup, Nursery &amp; Kindergarten near you with child-led discovery, bilingual literacy, and practical life independence. Where Little Minds Grow.
+            Standing out among Montessori schools in Islamabad (Sector I-14/3), Little Nest offers Playgroup, Nursery &amp; Kindergarten near you with child-led discovery, bilingual literacy, and practical life independence. Where Little Minds Grow.
           </p>
         </div>
 
