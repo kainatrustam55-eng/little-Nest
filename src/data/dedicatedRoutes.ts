@@ -65,6 +65,20 @@ export const DEDICATED_ROUTE_LIST: DedicatedRouteMeta[] = [
       'Compare Little Nest Montessori in I-14/3 Islamabad against regular rote nurseries and expensive chain preschools across fees, class size, curriculum & shy-child care.',
   },
   {
+    slug: 'what-to-look-for-preschool-islamabad',
+    navLabel: 'What to Look for in a Preschool',
+    title: 'What to Look for in a Preschool Islamabad | Little Nest',
+    metaDescription:
+      'Checklist for Islamabad parents choosing a preschool near you: age fit, Montessori approach, class size, timings, fees, documents, and visit tips.',
+  },
+  {
+    slug: 'schools-near-me-islamabad-preschool-guide',
+    navLabel: 'Schools Near Me Guide (Islamabad)',
+    title: 'Schools Near Me: Islamabad Preschool Guide | Little Nest',
+    metaDescription:
+      'Find good preschools near you in Islamabad or Rawalpindi: search sectors, verify PEIRA or PEPRIS registration, compare first-year fees, and visit.',
+  },
+  {
     slug: 'admissions-2026-27',
     navLabel: 'School Admissions 2026–27',
     title: 'School Admissions 2026–27 I-14 Islamabad | Little Nest',

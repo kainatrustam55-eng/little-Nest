@@ -375,6 +375,9 @@ function inlineCssAndPrerenderPlugin(): Plugin {
           metaDescription: string;
           breadcrumbLabel: string;
           faqs: Array<{ question: string; answer: string }>;
+          ogImagePath?: string;
+          datePublished?: string;
+          dateModified?: string;
         }
         const mod: {
           exports: {
@@ -389,6 +392,14 @@ function inlineCssAndPrerenderPlugin(): Plugin {
 
         for (const page of pagesList) {
           const canonicalUrl = `https://www.littlenestschool.com/${page.slug}`;
+          const pageOgImage = page.ogImagePath
+            ? `https://www.littlenestschool.com${page.ogImagePath}`
+            : 'https://www.littlenestschool.com/little-nest-classroom-shapes.png';
+          const pagePrimaryImage = page.ogImagePath
+            ? `https://www.littlenestschool.com${page.ogImagePath}`
+            : 'https://www.littlenestschool.com/little-nest-classroom-shapes.webp';
+          const datePublished = page.datePublished || '2026-11-15';
+          const dateModified = page.dateModified || '2026-12-15';
           const pageSchemaHtml = [
             buildJsonLdScript({
               '@context': 'https://schema.org',
@@ -402,7 +413,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
               about: { '@id': 'https://www.littlenestschool.com/#school' },
               primaryImageOfPage: {
                 '@type': 'ImageObject',
-                url: 'https://www.littlenestschool.com/little-nest-classroom-shapes.webp',
+                url: pagePrimaryImage,
               },
             }),
             buildJsonLdScript({
@@ -414,10 +425,10 @@ function inlineCssAndPrerenderPlugin(): Plugin {
               description: page.directAnswer || page.metaDescription,
               image: {
                 '@type': 'ImageObject',
-                url: 'https://www.littlenestschool.com/little-nest-classroom-shapes.webp',
+                url: pagePrimaryImage,
               },
-              datePublished: '2026-11-15',
-              dateModified: '2026-12-15',
+              datePublished,
+              dateModified,
               inLanguage: 'en-PK',
               author: { '@id': 'https://www.littlenestschool.com/#school' },
               publisher: { '@id': 'https://www.littlenestschool.com/#school' },
@@ -449,7 +460,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
             title: page.title,
             description: page.metaDescription,
             canonicalUrl,
-            ogImage: 'https://www.littlenestschool.com/little-nest-classroom-shapes.png',
+            ogImage: pageOgImage,
             pageSchemaHtml,
           });
 

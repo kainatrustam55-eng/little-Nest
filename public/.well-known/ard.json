@@ -111,6 +111,20 @@
       "description": "Montessori early childhood parenting guides for Islamabad and Rawalpindi parents."
     },
     {
+      "id": "what-to-look-for-preschool-islamabad",
+      "name": "What to Look for in a Preschool Near You in Islamabad",
+      "url": "https://www.littlenestschool.com/what-to-look-for-preschool-islamabad",
+      "type": "text/html",
+      "description": "Complete checklist and 9-point comparison table for Islamabad and Rawalpindi parents evaluating preschools for ages 2 to 6."
+    },
+    {
+      "id": "schools-near-me-islamabad-preschool-guide",
+      "name": "Schools Near Me: Islamabad Preschool Guide for Parents",
+      "url": "https://www.littlenestschool.com/schools-near-me-islamabad-preschool-guide",
+      "type": "text/html",
+      "description": "Step-by-step guide to sector searches, verifying PEIRA and PEPRIS registration, comparing first-year costs, and visiting preschools."
+    },
+    {
       "id": "llms",
       "name": "LLMs.txt",
       "url": "https://www.littlenestschool.com/llms.txt",

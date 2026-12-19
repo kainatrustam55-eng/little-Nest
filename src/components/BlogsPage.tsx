@@ -116,6 +116,84 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
           </p>
         </header>
 
+        {/* Featured Full-Length Islamabad Preschool Guides */}
+        <section aria-label="Featured Islamabad preschool parent guides" className="mb-12">
+          <div className="text-xs font-extrabold uppercase tracking-widest text-[#BE123C] mb-3">
+            New Complete Parent Guides · December 2026
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <a
+              href="/what-to-look-for-preschool-islamabad"
+              onClick={(e) => {
+                e.preventDefault();
+                onScrollTo('what-to-look-for-preschool-islamabad');
+              }}
+              className="group bg-white rounded-3xl border border-stone-200/90 hover:border-sky-300 shadow-xs hover:shadow-md transition-all overflow-hidden flex flex-col"
+            >
+              <div className="aspect-[3/2] w-full bg-amber-50 overflow-hidden">
+                <img
+                  src="/preschool-near-you-islamabad-guide.webp"
+                  alt="What to Look for in a Preschool Near You in Islamabad"
+                  className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-1 justify-between space-y-3">
+                <div className="space-y-2">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+                    Preschool Checklist · 9-Point Table
+                  </div>
+                  <h2 className="text-xl font-extrabold text-[#1E3A8A] group-hover:text-[#BE123C] transition-colors leading-snug">
+                    What to Look for in a Preschool Near You in Islamabad
+                  </h2>
+                  <p className="text-sm text-stone-600 leading-relaxed">
+                    Measure real commute minutes, compare Montessori vs Oxford-based methods, check class size and settling-in plans, and review required admission documents before your visit.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#1E3A8A] group-hover:text-[#BE123C] pt-2">
+                  <span>Read full guide</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </div>
+            </a>
+
+            <a
+              href="/schools-near-me-islamabad-preschool-guide"
+              onClick={(e) => {
+                e.preventDefault();
+                onScrollTo('schools-near-me-islamabad-preschool-guide');
+              }}
+              className="group bg-white rounded-3xl border border-stone-200/90 hover:border-sky-300 shadow-xs hover:shadow-md transition-all overflow-hidden flex flex-col"
+            >
+              <div className="aspect-[3/2] w-full bg-amber-50 overflow-hidden">
+                <img
+                  src="/schools-near-me-islamabad-guide.webp"
+                  alt="Schools Near Me: What Islamabad Parents Should Look for in a Preschool"
+                  className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
+              <div className="p-6 flex flex-col flex-1 justify-between space-y-3">
+                <div className="space-y-2">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-amber-800">
+                    Search, Verify &amp; Compare Fees
+                  </div>
+                  <h2 className="text-xl font-extrabold text-[#1E3A8A] group-hover:text-[#BE123C] transition-colors leading-snug">
+                    Schools Near Me: Islamabad Preschool Guide for Parents
+                  </h2>
+                  <p className="text-sm text-stone-600 leading-relaxed">
+                    Cross-check sector directories, verify registration directly with PEIRA or PEPRIS, calculate true first-year preschool costs, and visit morning classes with confidence.
+                  </p>
+                </div>
+                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#1E3A8A] group-hover:text-[#BE123C] pt-2">
+                  <span>Read full guide</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </div>
+            </a>
+          </div>
+        </section>
+
         {/* Two-Column Editorial Article Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           {/* Primary Long-Form Article */}

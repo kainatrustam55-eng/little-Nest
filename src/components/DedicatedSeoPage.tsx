@@ -48,6 +48,10 @@ function resolvePagePhoto(source: PagePhotoSource): string {
       return SCHOOL_IMAGES.blogMontessoriMaterials;
     case 'blogCalmClassroom':
       return SCHOOL_IMAGES.blogCalmClassroom;
+    case 'preschoolGuide':
+      return '/preschool-near-you-islamabad-guide.webp';
+    case 'schoolsNearMeGuide':
+      return '/schools-near-me-islamabad-guide.webp';
   }
 }
 
@@ -139,10 +143,16 @@ export const DedicatedSeoPage: React.FC<DedicatedSeoPageProps> = ({
             </div>
           </div>
 
-          {/* Authentic Classroom / Campus Photograph */}
+          {/* Authentic Classroom / Campus / Guide Photograph */}
           <div className="lg:col-span-5">
             <figure className="bg-white rounded-3xl p-2.5 border-2 border-amber-200 shadow-xl">
-              <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden bg-amber-50">
+              <div
+                className={`${
+                  page.photoSource === 'preschoolGuide' || page.photoSource === 'schoolsNearMeGuide'
+                    ? 'aspect-[3/2]'
+                    : 'aspect-[4/3]'
+                } w-full rounded-2xl overflow-hidden bg-amber-50`}
+              >
                 <img
                   src={heroImageUrl}
                   alt={page.photoAlt}
@@ -391,7 +401,7 @@ export const DedicatedSeoPage: React.FC<DedicatedSeoPageProps> = ({
           </aside>
         </div>
 
-        {/* All 8 School Guide Pages Directory */}
+        {/* Complete School Guide Pages Directory */}
         <section aria-label="All school information pages" className="bg-white rounded-3xl p-6 sm:p-8 border border-stone-200 shadow-xs">
           <h2 className="font-child text-xl font-extrabold text-[#1E3A8A] mb-4">
             Complete Little Nest Montessori Directory (I-14/3 Islamabad)

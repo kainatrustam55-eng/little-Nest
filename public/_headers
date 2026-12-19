@@ -40,6 +40,12 @@
 /about-little-nest
   X-Robots-Tag: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1
 
+/what-to-look-for-preschool-islamabad
+  X-Robots-Tag: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1
+
+/schools-near-me-islamabad-preschool-guide
+  X-Robots-Tag: index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1
+
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
   Cache-Control: no-cache, must-revalidate

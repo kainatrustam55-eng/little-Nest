@@ -7,6 +7,8 @@ export type DedicatedPageSlug =
   | 'montessori-curriculum'
   | 'montessori-fees-islamabad'
   | 'montessori-vs-nursery-islamabad'
+  | 'what-to-look-for-preschool-islamabad'
+  | 'schools-near-me-islamabad-preschool-guide'
   | 'admissions-2026-27'
   | 'about-little-nest';
 
@@ -19,7 +21,9 @@ export type PagePhotoSource =
   | 'artCreative'
   | 'blogMorningWelcome'
   | 'blogMontessoriMaterials'
-  | 'blogCalmClassroom';
+  | 'blogCalmClassroom'
+  | 'preschoolGuide'
+  | 'schoolsNearMeGuide';
 
 export interface DedicatedPageSection {
   heading: string;
@@ -58,6 +62,9 @@ export interface DedicatedPageData {
   sections: DedicatedPageSection[];
   faqs: DedicatedPageFAQ[];
   relatedSlugs: DedicatedPageSlug[];
+  ogImagePath?: string;
+  datePublished?: string;
+  dateModified?: string;
 }
 
 export const DEDICATED_PAGES: DedicatedPageData[] = [
@@ -774,6 +781,289 @@ export const DEDICATED_PAGES: DedicatedPageData[] = [
       },
     ],
     relatedSlugs: ['montessori-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27', 'preschool-i14-islamabad'],
+  },
+  {
+    slug: 'what-to-look-for-preschool-islamabad',
+    navLabel: 'What to Look for in a Preschool',
+    breadcrumbLabel: 'What to Look for in a Preschool Islamabad',
+    searchIntent: 'Preschool selection checklist guide',
+    title: 'What to Look for in a Preschool Islamabad | Little Nest',
+    metaDescription:
+      'Checklist for Islamabad parents choosing a preschool near you: age fit, Montessori approach, class size, timings, fees, documents, and visit tips.',
+    h1: 'What to Look for in a Preschool Near You in Islamabad',
+    eyebrow: 'Complete Parent Checklist • Islamabad & Rawalpindi',
+    lead:
+      'If you have searched "school near me" while navigating Islamabad or Rawalpindi traffic, this practical guide from Little Nest Montessori (Sector I-14/3) gives you a calm, honest checklist, questions to carry on your visit, and a clear table to compare every preschool on your shortlist.',
+    directAnswer:
+      'The best preschool near you in Islamabad fits your child’s age, teaches in a way your child responds to, keeps classes small, runs manageable morning timings, and stays close enough that the daily commute feels calm. Check those five things, request written fees, and visit during live class hours before enrolling.',
+    photoSource: 'preschoolGuide',
+    photoAlt:
+      'Teacher guiding smiling preschoolers with wooden blocks in Islamabad showing qualified teachers, safe nurturing environment, and play-based learning',
+    photoCaption:
+      'A practical guide to choosing a nurturing, play-based preschool near you in Islamabad and Rawalpindi.',
+    ogImagePath: '/preschool-near-you-islamabad-guide.jpg',
+    datePublished: '2026-12-19',
+    dateModified: '2026-12-19',
+    highlights: [
+      { label: 'Measure in Minutes', value: 'Test the real drive at morning drop-off hour, not just map distance' },
+      { label: 'Age Programmes', value: 'Playgroup (2–3), Nursery (3–4) & Kindergarten (4–6)' },
+      { label: 'Teaching Method', value: 'Authentic Montessori trays paired with Oxford-based syllabus' },
+      { label: 'Written Fees', value: 'Get full cost up front (25% off Session 2026–27 admission fee)' },
+    ],
+    comparisonTable: {
+      heading: 'Preschool Comparison Checklist for Islamabad Parents',
+      caption: 'Carry this table on your morning visits to compare every school on your shortlist fairly.',
+      headers: ['Criteria', 'What to ask', 'A good sign'],
+      rows: [
+        ['Age programmes', 'Which classes cover my child’s age?', 'Activities and support that suit each stage, in separate or mixed groups'],
+        ['Teaching approach', 'How do children learn day to day?', 'Hands-on materials plus a clear syllabus'],
+        ['Class size', 'What is the teacher-to-child ratio?', 'An exact number, given without hesitation'],
+        ['Timings', 'What are the hours and days?', 'Hours that suit your child’s energy'],
+        ['Travel time', 'How long is the drive at drop-off?', 'A commute you can repeat daily'],
+        ['Language', 'How are English and Urdu taught?', 'Phonics in both languages'],
+        ['Values', 'How are manners practised?', 'Examples from real classroom moments'],
+        ['Parent communication', 'How will I hear about my child’s day?', 'Regular, scheduled updates'],
+        ['Fees and admission charges', 'What does the written schedule include?', 'Every charge listed up front'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Key Takeaways Before You Start Visiting Schools',
+        paragraphs: [
+          'One morning in a classroom tells you far more than ten brochures, though settling in can take days or weeks. Keep these five essentials in mind as you compare preschools across Islamabad and Rawalpindi.',
+        ],
+        bullets: [
+          'Measure in minutes: Test the drive at real drop-off time, not straight-line distance on a map.',
+          'Match the age: Look for programmes with activities and furniture that suit your child’s developmental stage, whether rooms are separated by age or mixed.',
+          'Verify the label: Ask what "Montessori" means in practice—trained teachers, real materials, and uninterrupted work time.',
+          'Ask about settling: Class size, gradual separation plans, and daily updates matter more than the brochure.',
+          'Get fees in writing: Compare the full cost up front, then visit during live class hours.',
+        ],
+      },
+      {
+        heading: 'How to Narrow Down a Preschool Near You in Islamabad and Rawalpindi',
+        paragraphs: [
+          'Narrow your list with three filters: travel time, age fit, and timings. Anything that fails one of them comes off the list before you ever pick up the phone.',
+          'Map each school against your real morning route—whether that is I-14, I-15, I-16, H-13, G-13, or the Rawalpindi side—and drive it at drop-off hour. Think about your toddler’s stamina, because you will make that trip twice a day.',
+          'In Pakistan, Playgroup usually covers ages 2 to 3, Nursery 3 to 4, and Kindergarten (sometimes called Prep) roughly 4 to 5. These are general ranges, not national rules, so always confirm age cut-off dates. Little Nest Montessori runs Playgroup (ages 2 to 3), Nursery (ages 3 to 4), and Kindergarten (ages 4 to 6). Shortlist three schools, not ten, so you have energy to notice how a teacher kneels to speak to a child.',
+        ],
+      },
+      {
+        heading: 'Which Teaching Approach Suits Your Child: Montessori, Oxford-Based or a Mix?',
+        paragraphs: [
+          'For many families, the strongest fit is a blend: child-led Montessori learning alongside a structured syllabus. Montessori classrooms emphasise hands-on materials over worksheets—the Pink Tower and Knobbed Cylinders build sensorial skills, Sandpaper Letters introduce language, and Golden Beads make maths something a child can hold. Little Nest Montessori uses all of these.',
+          'On your visit, look for children choosing work from low shelves and concentrating calmly rather than drifting from table to table. For primary school readiness, our model pairs an Oxford-based English and mathematics syllabus with Montessori methods for a smooth move into Grade 1.',
+          'Never rely solely on the word "Montessori" on a signboard. Ask whether teachers are trained, whether authentic Children’s House materials are used daily, and whether children receive long stretches of uninterrupted work time. A confident school can show you its timetable.',
+        ],
+      },
+      {
+        heading: 'Class Size, Teachers and Settling-In Support',
+        paragraphs: [
+          'Ask for the exact teacher-to-child ratio, who the teachers are, and how the school handles a child’s first difficult morning—then watch how adults respond when a child cries. In a smaller class, staff notice each child, including the quiet one at the back.',
+          'As an international reference (not a Pakistani legal requirement), NAEYC best-practice standards suggest 1:6 for toddlers aged 12 to 36 months and 1:10 for preschoolers aged 30 months to 5 years, with a maximum preschool class of 20. Younger two-year-olds generally benefit from the smaller end of that range.',
+          'First-day tears are completely normal. Ask whether a parent can stay briefly during the first days, whether hours extend gradually, and how staff comfort upset children. At Little Nest Montessori, our educators are trained female teachers who send daily WhatsApp classroom updates so you are never left guessing about your child’s morning.',
+        ],
+      },
+      {
+        heading: 'English & Urdu Phonics, Islamic Values and Daily Routines',
+        paragraphs: [
+          'Language, values, and routines only count if you can see them alive in the classroom. Ask how both languages are taught—we teach bilingual phonics in English and Urdu so children build early reading confidence moving comfortably between home and school.',
+          'At preschool age, character building happens in small, daily habits: courtesy, gratitude, and greeting respectfully. At Little Nest Montessori, this is practised through Adab alongside Pakistani cultural awareness. Ask any school for real classroom examples rather than slogans on a wall.',
+          'Compare half-day and full-day timings honestly against your child’s stamina. Our half-day morning classes run Monday to Friday, 8:30 AM to 12:00 PM, from a home-like residential campus with outdoor garden play rather than a crowded commercial building.',
+        ],
+      },
+      {
+        heading: 'Full Written Cost, Admission Documents & 5-Step Visit Plan',
+        paragraphs: [
+          'Fees come in layers: admission fee, monthly tuition, annual charges, materials, uniform, and any transport. Request a written fee schedule from every shortlisted school so you compare like for like. Little Nest Montessori is an affordable residential campus alternative to high-overhead commercial chains, offering a 25% discount on the Session 2026–27 admission fee (please confirm current eligibility and end date directly with us before deciding).',
+          'Bring originals and photocopies when applying, and confirm each campus’s exact checklist beforehand by phone so you avoid a second trip.',
+        ],
+        bullets: [
+          'Documents commonly requested: completed admission form, child’s B-Form or birth certificate, passport-size photographs, parents’ CNIC copies, and immunisation/medical record (if requested)',
+          'Step 1: Book a visit during live morning class hours so you see the school at work',
+          'Step 2: Watch the children, not the brochure',
+          'Step 3: Ask every question from the comparison table above',
+          'Step 4: Notice how your child reacts to the room and teachers',
+          'Step 5: Compare notes the same evening while details are fresh',
+        ],
+      },
+      {
+        heading: 'Conclusion: Choosing a Preschool Where Your Child Can Settle and Grow',
+        paragraphs: [
+          'Finding the right preschool near you comes down to age fit, teaching approach, class size, timings, realistic travel time, values, and clear parent communication. Some children walk in happily on day one and others need a few weeks—so look for a school with a gentle plan for settling in.',
+          'If you live in or near Sector I-14, I-15, I-16, H-13, or G-13 Islamabad, get in touch with Little Nest Montessori to observe a morning class. One last question to carry on every tour: what does my child need to feel safe enough to be curious?',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'At what age can my child join Playgroup at Little Nest Montessori?',
+        answer:
+          'Your child can join our Playgroup between ages 2 and 3. We also offer Nursery for ages 3 to 4 and Kindergarten for ages 4 to 6.',
+      },
+      {
+        question: 'How long can it take for a child to settle into preschool?',
+        answer:
+          'Your child may take days or weeks to settle into preschool. First-day tears are normal, so ask the school how it supports gradual separation and handles difficult mornings.',
+      },
+      {
+        question: 'What are the timings at Little Nest Montessori?',
+        answer:
+          'Our half-day morning classes run from 8:30 AM to 12:00 PM, Monday to Friday. Consider whether those hours and the daily commute suit your child’s energy.',
+      },
+      {
+        question: 'Is there an admission fee discount at Little Nest Montessori?',
+        answer:
+          'We offer a 25% discount on the Session 2026–27 admission fee. Please confirm the details, including eligibility and any end date, with us before you decide.',
+      },
+    ],
+    relatedSlugs: [
+      'schools-near-me-islamabad-preschool-guide',
+      'preschool-i14-islamabad',
+      'montessori-fees-islamabad',
+      'admissions-2026-27',
+    ],
+  },
+  {
+    slug: 'schools-near-me-islamabad-preschool-guide',
+    navLabel: 'Schools Near Me Guide (Islamabad)',
+    breadcrumbLabel: 'Schools Near Me Islamabad Guide',
+    searchIntent: 'Local school search and verification guide',
+    title: 'Schools Near Me: Islamabad Preschool Guide | Little Nest',
+    metaDescription:
+      'Find good preschools near you in Islamabad or Rawalpindi: search sectors, verify PEIRA or PEPRIS registration, compare first-year fees, and visit.',
+    h1: 'Schools Near Me: Islamabad Preschool Guide for Parents',
+    eyebrow: 'Search, Verify & Compare • Ages 2 to 6',
+    lead:
+      '"Closest" and "best" are not the same thing. This step-by-step guide walks Islamabad and Rawalpindi parents through searching by sector, verifying official regulator registration, comparing true first-year preschool costs, and visiting the classroom before paying anything.',
+    directAnswer:
+      'To find good schools near you in Islamabad or Rawalpindi, search a map app with your sector name, cross-check a school directory, and shortlist three preschools. Then verify each school’s registration directly with PEIRA or PEPRIS, compare written first-year costs, and visit during morning class hours before paying any fee.',
+    photoSource: 'schoolsNearMeGuide',
+    photoAlt:
+      'Smiling mother and young daughter in Islamabad beside preschool campus slide showing location, quality, and safe nurturing environment',
+    photoCaption:
+      'How to move from searching "schools near me" to choosing a verified, calm preschool fit in Islamabad and Rawalpindi.',
+    ogImagePath: '/schools-near-me-islamabad-guide.jpg',
+    datePublished: '2026-12-19',
+    dateModified: '2026-12-19',
+    highlights: [
+      { label: 'Step 1 — Search', value: 'Map app + sector name + directories (SKOOLYST, BestSchool.pk, SchoolsPlus)' },
+      { label: 'Step 2 — Verify', value: 'Confirm campus registration directly with PEIRA (ISB) or PEPRIS (RWP)' },
+      { label: 'Step 3 — Compare', value: 'Ask for complete written first-year cost, not just monthly tuition' },
+      { label: 'Step 4 — Visit', value: 'Observe teachers, calm rooms, safety & settling plan in person' },
+    ],
+    comparisonTable: {
+      heading: 'Five Essential Questions to Ask Every Shortlisted Preschool',
+      caption: 'Listen closely to both the answer and how openly the school shares details.',
+      headers: ['Question', 'What a good answer sounds like', 'Why it matters'],
+      rows: [
+        ['What is the complete first-year cost?', 'A written, itemised total that labels each charge as compulsory, optional, refundable or not.', 'The monthly figure hides one-off and annual charges.'],
+        ['How many children per teacher?', 'A clear number, and a named teacher for your child’s class.', 'Young children need individual attention.'],
+        ['How do gate, pick-up and outdoor play work?', 'A specific routine, with adults supervising throughout.', 'You are handing over a very small child.'],
+        ['How often will we hear from you?', 'A regular channel, such as daily updates.', 'Toddlers can’t always tell you about their day.'],
+        ['Can my child settle in gradually?', 'A described plan for the first weeks.', 'A settling-in plan may help a child adjust to school.'],
+      ],
+    },
+    sections: [
+      {
+        heading: 'Key Takeaways for Parents Searching "Schools Near Me"',
+        paragraphs: [
+          'Registration comes first because a school can look lovely and still be absent from official records. Fee clarity comes second because a banner figure rarely shows the full first-year cost. Everything else comes down to how your child actually spends the morning.',
+        ],
+        bullets: [
+          'Treat listings as leads: A map pin or directory entry is a starting point. Confirm address, fees, and vacancies by phone.',
+          'Verify registration yourself: Check PEIRA for Islamabad and the PEPRIS Parent Corner for Rawalpindi, not only the school’s paperwork.',
+          'Compare first-year cost: Ask for one written total using the same assumptions for every school.',
+          'Test the real commute: Drive the route at drop-off hour before shortlisting.',
+          'Trust the classroom: Watch how teachers speak to children and how calm the room feels.',
+        ],
+      },
+      {
+        heading: 'How to Find Preschools Near You in Islamabad and Rawalpindi',
+        paragraphs: [
+          'Start with a map app search such as "private schools near me" or "schools in my area" paired with your exact sector—I-14, I-15, I-16, H-13, or G-13. Review address, phone, directions, and parent feedback, then cross-check with school directories and neighbourhood recommendations because each source catches what the others miss.',
+          'Remember that listings, fees, and vacancies change (as of 19 December 2026, always call before relying on any entry). Drive the actual route at morning drop-off time—the shortest map route is not always the quickest in rush-hour traffic. At Little Nest Montessori, classes run 8:30 AM to 12:00 PM, Monday to Friday.',
+        ],
+        bullets: [
+          'SKOOLYST lets you filter by city, curriculum, ownership, and school type',
+          'BestSchool.pk offers location-based school listings; SchoolsPlus shows nearby schools with distance',
+          'For government options, the EMIS school search and FGEI directory list profiles and federal schools by level',
+          'Neighbours, mosque committees, and nearby families often know well-regarded schools with smaller online footprints',
+        ],
+      },
+      {
+        heading: 'How to Verify That a Preschool Is Registered and Genuine',
+        paragraphs: [
+          'Request the registration certificate or licence, registration number, validity date, and exact campus name and address in writing. Registration for one campus does not automatically cover another branch, so check the specific campus your child would attend.',
+          'In Islamabad, verify directly with the Private Educational Institutions Regulatory Authority (PEIRA) register of Registered / Active & Valid institutions by exact name, branch, address, and sector. Note that "Under process" or "Renewal in progress" does not carry the same confirmation as Active & Valid.',
+          'In Rawalpindi, check the Punjab School Education Department’s PEPRIS Parent Corner for private schools with valid eLicences, confirming the registration number and "eLicense Valid Till" expiry date. Board affiliation matters mostly from Grade 1 onwards; for ages 2 to 6, focus on syllabus and where it leads next.',
+        ],
+        bullets: [
+          'Warning sign: The school refuses to share its registration number',
+          'Warning sign: Records are expired or do not match the campus you visited',
+          'Warning sign: Different names or addresses appear across documents',
+          'Warning sign: Logos cannot be verified—keep screenshots and contact the regulator if anything looks mismatched before paying',
+        ],
+      },
+      {
+        heading: 'Fees: Compare Complete First-Year Cost, Not Just Monthly Tuition',
+        paragraphs: [
+          'Separate one-off charges (registration, admission, security deposit) from recurring costs (monthly tuition, annual charges), plus books, uniform, transport, activities, and meals. Ask which items are compulsory, optional, refundable, or non-refundable, and confirm withdrawal or late-joining policies.',
+          'First-year cost formula: one-off fees + tuition for the months you will actually pay + annual charges + books + uniform + transport + meals + activities + other applicable costs. Separate refundable deposits from money you will not get back, and compare all three schools with the same assumptions.',
+          'According to BestSchool.pk, a December 2026 Islamabad listing reported a median monthly school fee of PKR 13,050 (tuition only). Treat that strictly as a rough reference rather than a quote for any specific preschool. Little Nest Montessori serves as an affordable alternative to high-overhead commercial chains and currently offers a 25% discount on the Session 2026–27 admission fee—confirm current terms directly with us.',
+        ],
+      },
+      {
+        heading: 'Class Size, Safety, Daily Updates & Early-Years Programme (Ages 2–6)',
+        paragraphs: [
+          'Ask how many children share each teacher, how staff are trained, and how gate hand-off, pick-up, outdoor play supervision, and upset mornings work. Little Nest Montessori runs small classes with trained female teachers on a calm residential campus featuring an outdoor garden and daily WhatsApp classroom updates.',
+          'A thoughtful early-years programme separates ages cleanly: Playgroup (ages 2–3) focuses on gentle gradual separation; Nursery (3–4) builds routine and independence; Kindergarten (4–6) guides Grade 1 readiness. Children choose hands-on Montessori materials such as the Pink Tower, Knobbed Cylinders, Sandpaper Letters, and Golden Beads rather than relying solely on worksheets.',
+          'Little Nest Montessori combines bilingual English and Urdu phonics with an Oxford-based English and mathematics syllabus and Islamic values (Adab) plus Pakistani cultural awareness. No school can guarantee developmental outcomes at this age—be cautious of any that claims to.',
+        ],
+      },
+      {
+        heading: 'Documents Checklist, Entry Interactions & Your Visit Plan',
+        paragraphs: [
+          'Confirm every school’s exact document list and age cut-off date before visiting, and carry originals alongside photocopies. Most early-years schools hold a gentle, play-based or informal interaction rather than a formal entry test—confirm each school’s format in advance.',
+          'Visit during active morning hours. Notice whether children look settled and whether a teacher crouches down to speak at eye level. Little Nest Montessori in Sector I-14/3, Islamabad welcomes enquiries from families in I-14, I-15, I-16, H-13, and G-13.',
+        ],
+        bullets: [
+          'Child’s NADRA B-Form (CRC) or birth certificate',
+          'Copies of both parents’ CNICs',
+          'Passport-size photographs (quantity varies by school)',
+          'Completed admission form and immunisation record',
+          'Previous report card or leaving certificate (only if transferring)',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does registration for one branch cover all branches of a preschool?',
+        answer:
+          'Registration for one campus does not necessarily cover another branch. You should check the exact campus name and address with the regulator before you enrol or pay.',
+      },
+      {
+        question: 'What should we do if a school’s registration details do not match?',
+        answer:
+          'You should contact the regulator before you enrol or pay if the details do not match. Keep screenshots and copies of any confirmation.',
+      },
+      {
+        question: 'How can we compare preschool fees fairly?',
+        answer:
+          'You can compare preschool fees fairly by asking each school for a written first-year total using the same assumptions. Include one-off charges, tuition for the months you will actually pay and other applicable costs, and separate refundable deposits from non-refundable charges.',
+      },
+      {
+        question: 'Can our child spend some time in the classroom before we decide?',
+        answer:
+          'You can ask whether your child can spend a short time in the classroom before you decide. During your visit, watch how teachers speak to children and how calm the room feels.',
+      },
+    ],
+    relatedSlugs: [
+      'what-to-look-for-preschool-islamabad',
+      'montessori-fees-islamabad',
+      'montessori-vs-nursery-islamabad',
+      'admissions-2026-27',
+    ],
   },
 ];
 
