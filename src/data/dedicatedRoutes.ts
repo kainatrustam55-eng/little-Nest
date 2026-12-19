@@ -34,7 +34,7 @@ export const DEDICATED_ROUTE_LIST: DedicatedRouteMeta[] = [
     navLabel: 'Nursery School in I-14 Islamabad',
     title: 'Nursery School in I-14 Islamabad (Ages 3–4) | Little Nest',
     metaDescription:
-      'Nursery admission in I-14/3 Islamabad for children ages 3–4 years. Oxford-based English phonics, concrete Montessori math, practical life & creative art at Little Nest.',
+      'Looking for nursery classes in Pakistan for a first-time starter? Little Nest (I-14/3 Islamabad) offers gentle Nursery (3–4), Montessori & Oxford phonics.',
   },
   {
     slug: 'kindergarten-i14-islamabad',

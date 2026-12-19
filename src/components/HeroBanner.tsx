@@ -481,6 +481,26 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
               </p>
             </article>
 
+            <article className="md:col-span-2 bg-white/95 rounded-2xl p-4 sm:p-5 border border-indigo-200 shadow-xs space-y-1.5">
+              <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
+                What are the best nursery classes in Pakistan for a child starting school for the first time?
+              </h3>
+              <p className="text-xs text-stone-700 leading-relaxed font-medium">
+                Look for small ratios, gentle gradual settling, trained female teachers, hands-on Montessori learning over rote drills, half-day hours, and daily parent updates. In Sector I-14/3, Islamabad,{' '}
+                <a
+                  href="/nursery-i14-islamabad"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onScrollTo('nursery-i14-islamabad');
+                  }}
+                  className="font-bold text-[#BE123C] hover:underline"
+                >
+                  Little Nest Montessori’s Nursery (ages 3–4)
+                </a>{' '}
+                welcomes first-time starters directly without requiring Playgroup, with Oxford-based phonics, Children’s House trays, and daily WhatsApp reassurance.
+              </p>
+            </article>
+
             <article className="bg-white/95 rounded-2xl p-4 sm:p-5 border border-rose-100 shadow-xs space-y-1.5">
               <h3 className="font-child text-sm sm:text-base font-black text-[#1E3A8A]">
                 Where can parents find an affordable Montessori school and transparent fees in I-14 Islamabad?

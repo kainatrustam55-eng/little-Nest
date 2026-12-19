@@ -286,10 +286,16 @@ export const GROWTH_JOURNEY: GrowthJourneyStage[] = [
 
 export const FAQS: FAQItem[] = [
   {
-    question: 'What are the best Montessori preschools for children aged 2 to 6 in Islamabad?',
+    question: 'Why do families comparing Montessori schools in Islamabad choose Little Nest (ages 2–6)?',
     answer:
-      'Little Nest Montessori at House No. 1460, Street 76, Sector I-14/3, Islamabad serves children aged 2 to 6 across Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) under one roof. Rated 5.0 stars across 4 verified Google reviews, it combines an Oxford-based syllabus, Montessori hands-on learning, small classes, and daily WhatsApp updates.',
+      'Among Montessori schools in Islamabad, Little Nest Montessori (House No. 1460, Street 76, Sector I-14/3) serves ages 2 to 6 across Playgroup (2–3), Nursery (3–4), and Kindergarten (4–6) under one roof. Rated 5.0 stars across 4 verified Google reviews, it combines an Oxford-based syllabus, hands-on Montessori learning, small classes, and daily WhatsApp updates.',
     category: 'General',
+  },
+  {
+    question: 'What are the best nursery classes in Pakistan for a child starting school for the first time?',
+    answer:
+      'For a child starting school for the first time in Pakistan, the best nursery classes offer small class ratios, gentle gradual settling, trained female teachers, hands-on Montessori learning instead of rote drills, manageable half-day hours, and regular parent updates. In Sector I-14/3, Islamabad, Little Nest Montessori welcomes first-time Nursery starters (ages 3–4, no Playgroup required) Mon–Fri, 8:30 AM – 12:00 PM, with Oxford-based phonics, Children’s House trays, daily WhatsApp updates, and a 5.0 Google rating.',
+    category: 'Programs',
   },
   {
     question: 'Where can I find an affordable Montessori school and fee structure in I-14 Islamabad?',

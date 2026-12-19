@@ -268,28 +268,63 @@ export const DEDICATED_PAGES: DedicatedPageData[] = [
     slug: 'nursery-i14-islamabad',
     navLabel: 'Nursery School in I-14 Islamabad',
     breadcrumbLabel: 'Nursery School in I-14 Islamabad',
-    searchIntent: 'Nursery admission',
+    searchIntent: 'Nursery admission & first-time school starters',
     title: 'Nursery School in I-14 Islamabad (Ages 3–4) | Little Nest',
     metaDescription:
-      'Nursery admission in I-14/3 Islamabad for children ages 3–4 years. Oxford-based English phonics, concrete Montessori math, practical life & creative art at Little Nest.',
+      'Looking for nursery classes in Pakistan for a first-time starter? Little Nest (I-14/3 Islamabad) offers gentle Nursery (3–4), Montessori & Oxford phonics.',
     h1: 'Nursery School in I-14 Islamabad (Ages 3–4 Years)',
-    eyebrow: 'Nursery Program • Ages 3 to 4 Years',
+    eyebrow: 'Nursery Program • First-Time School Starters • Ages 3 to 4',
     lead:
-      'Designed for curious 3-to-4-year-olds in Sector I-14 Islamabad, our Nursery program blends Oxford-based early literacy and number foundations with tactile Montessori sandpaper letters, counting rods, and practical life independence.',
+      'Designed for 3-to-4-year-olds—including children starting school for the very first time—our Nursery in Sector I-14/3 Islamabad blends gentle settling-in support, small classes, Oxford-based phonics, and hands-on Montessori learning.',
     directAnswer:
-      'Nursery at Little Nest Montessori in Sector I-14/3, Islamabad serves 3-to-4-year-olds Monday through Friday (8:30 AM – 12:00 PM). Blending Children’s House Montessori apparatus—Sandpaper Letters, Pink Tower, and Counting Rods—with an Oxford-based early literacy and numeracy syllabus, students build confident phonics, counting to 20, practical life habits, and calm focus.',
+      'For a child starting school for the first time in Pakistan, the best nursery classes combine small ratios, gentle gradual settling, trained female teachers, hands-on Montessori learning, and half-day timings. In Sector I-14/3 Islamabad, Little Nest Montessori welcomes first-time Nursery starters (ages 3–4, no Playgroup required) with Oxford-based phonics, daily WhatsApp updates, and outdoor play.',
     photoSource: 'artCreative',
     photoAlt:
       'Nursery students engaging in creative art, phonics, and Montessori hands-on activities at Little Nest Islamabad',
     photoCaption:
-      'Creative expression, phonetic discovery, and concentration skills in Nursery.',
+      'Gentle first-time school settling, creative expression, and phonetic discovery in Nursery.',
+    datePublished: '2026-11-15',
+    dateModified: '2026-12-19',
     highlights: [
-      { label: 'Age Group', value: '3 – 4 Years' },
-      { label: 'Curriculum', value: 'Oxford-based syllabus + Montessori-inspired hands-on materials' },
-      { label: 'Key Pillars', value: 'English phonics, early math 1–20, practical life & creative arts' },
-      { label: 'Campus & Hours', value: 'Sector I-14/3, Islamabad · 8:30 AM – 12:00 PM' },
+      { label: 'Age & Entry', value: '3–4 Years (First-time starters welcome; no Playgroup needed)' },
+      { label: 'Settling Support', value: 'Gentle gradual drop-off + daily WhatsApp parent updates' },
+      { label: 'Curriculum', value: 'Oxford-based syllabus + Children’s House Montessori trays' },
+      { label: 'Campus & Hours', value: 'Sector I-14/3, Islamabad · Mon–Fri, 8:30 AM – 12:00 PM' },
     ],
+    comparisonTable: {
+      heading: 'What to Look for in Nursery Classes in Pakistan for First-Time Starters',
+      caption: 'A practical checklist for parents enrolling a 3-to-4-year-old into school for the very first time.',
+      headers: ['What First-Time Starters Need', 'Why It Matters', 'At Little Nest Montessori (I-14/3)'],
+      rows: [
+        ['Gentle settling-in plan', 'First-day tears are normal; rushing separation creates anxiety', 'Patient female teachers greet children at eye level with gradual adjustment'],
+        ['Direct Nursery entry', 'Not every family starts school at age 2 in Playgroup', 'Ages 3–4 can join Nursery directly with zero prior preschool required'],
+        ['Small class size & calm room', 'Shy or sensitive beginners need individual attention', 'Small teacher-to-child ratios on a quiet residential campus'],
+        ['Hands-on learning vs rote drills', 'Early forced tracing frustrates little hands', 'Sandpaper Letters, Number Rods, Pink Tower & practical life before worksheets'],
+        ['Half-day morning schedule', 'Young beginners tire quickly on long commercial schedules', 'Mon–Fri, 8:30 AM – 12:00 PM with snack manners & outdoor garden play'],
+        ['Daily parent reassurance & clear fees', 'Toddlers cannot always describe their morning day', 'Daily WhatsApp updates + 25% off Session 2026–27 admission fee (confirm terms)'],
+      ],
+    },
     sections: [
+      {
+        heading: 'Best Nursery Classes in Pakistan for a Child Starting School for the First Time',
+        paragraphs: [
+          'Across Pakistan, there is no single "best" nursery school for every family—the strongest nursery class for a first-time starter is one that matches your child’s temperament, keeps classes small, communicates clearly with parents, and runs a realistic morning commute. Always verify registration directly (PEIRA for Islamabad, PEPRIS for Rawalpindi) and request written first-year fees before paying.',
+          'At Little Nest Montessori in Sector I-14/3, Islamabad, Nursery (ages 3–4) is specifically designed to welcome first-time beginners alongside continuing Playgroup students. Even if your child has never attended Playgroup, our trained female teachers help them settle gently into classroom routines without formal entry tests or stressful board-copying drills.',
+        ],
+        bullets: [
+          'Small residential campus away from noisy commercial traffic—ideal for first-time commuters from I-14, I-15, I-16, H-13, G-13, and nearby Rawalpindi',
+          'Half-day morning hours (8:30 AM – 12:00 PM, Mon–Fri) suited to 3-to-4-year-old stamina',
+          'Trained female educators providing prompt, daily WhatsApp classroom updates for parents’ peace of mind',
+          'Bilingual English and Urdu phonics paired with Islamic Adab and Pakistani cultural awareness',
+        ],
+      },
+      {
+        heading: 'First-Week Settling-In Routine for Nursery Beginners',
+        paragraphs: [
+          'For a child stepping into a classroom for the first time, the first morning focuses on comfort, trust, and curiosity—not worksheets. Teachers invite beginners toward welcoming sensory trays (pouring, clay, wooden puzzles, color sorting), circle rhymes, and outdoor garden play so school begins to feel like a calm second home.',
+          'Parents are encouraged to bring a familiar healthy home snack and water bottle, share any comfort routines during drop-off, and watch for daily WhatsApp highlights as their child adjusts over days or weeks at their own pace.',
+        ],
+      },
       {
         heading: 'From Spoken Words to Joyful Phonics & Counting',
         paragraphs: [
@@ -312,6 +347,11 @@ export const DEDICATED_PAGES: DedicatedPageData[] = [
     ],
     faqs: [
       {
+        question: 'What are the best nursery classes in Pakistan for a child starting school for the first time?',
+        answer:
+          'The best nursery classes for first-time starters in Pakistan offer small class sizes, gentle gradual settling, trained female teachers, hands-on Montessori learning over rote drills, manageable half-day hours, and clear parent communication. In Sector I-14/3, Islamabad, Little Nest Montessori welcomes first-time Nursery beginners (ages 3–4, no Playgroup required) Mon–Fri, 8:30 AM – 12:00 PM, with Oxford-based phonics, Children’s House trays, daily WhatsApp updates, and a 5.0 Google rating.',
+      },
+      {
         question: 'Can my 3-year-old join Nursery directly without Playgroup?',
         answer:
           'Yes! Children aged 3 to 4 years can enroll directly in Nursery even if they did not attend Playgroup previously.',
@@ -327,7 +367,7 @@ export const DEDICATED_PAGES: DedicatedPageData[] = [
           'Yes, children practice gentle everyday Adab—short morning Duas, gratitude, honesty, cleanliness, and kindness toward classmates.',
       },
     ],
-    relatedSlugs: ['playgroup-i14-islamabad', 'kindergarten-i14-islamabad', 'montessori-curriculum', 'admissions-2026-27'],
+    relatedSlugs: ['playgroup-i14-islamabad', 'kindergarten-i14-islamabad', 'what-to-look-for-preschool-islamabad', 'admissions-2026-27'],
   },
   {
     slug: 'kindergarten-i14-islamabad',
