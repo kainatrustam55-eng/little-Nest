@@ -378,11 +378,11 @@ export const DedicatedSeoPage: React.FC<DedicatedSeoPageProps> = ({
                 })}
                 <li>
                   <a
-                    href="/blogs"
-                    onClick={(e) => navigateSlug(e, 'blogs')}
+                    href="/montessori-school-blog-islamabad"
+                    onClick={(e) => navigateSlug(e, 'montessori-school-blog-islamabad')}
                     className="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-white hover:bg-rose-50 border border-rose-200 text-xs font-bold text-[#BE123C] transition-colors"
                   >
-                    <span>Parenting Blog &amp; Drop-Off Guide</span>
+                    <span>Montessori School Blog &amp; Guides</span>
                     <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                   </a>
                 </li>

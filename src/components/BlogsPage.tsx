@@ -33,7 +33,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
   };
 
   const handleCopyBlogLink = async () => {
-    const shareUrl = `${window.location.origin}/blogs`;
+    const shareUrl = `${window.location.origin}/montessori-school-blog-islamabad`;
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(shareUrl);
@@ -91,7 +91,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
               Home
             </button>
             <span aria-hidden="true">/</span>
-            <span className="font-bold text-stone-900">Blogs</span>
+            <span className="font-bold text-stone-900">Montessori School Blog</span>
           </nav>
         </div>
 
@@ -109,7 +109,7 @@ export const BlogsPage: React.FC<BlogsPageProps> = ({ onOpenApply, onScrollTo })
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#1E3A8A] tracking-tight leading-[1.15]">
-            Montessori, Playgroup &amp; Preschool Parenting Blog — Islamabad &amp; Rawalpindi
+            Montessori School, Playgroup &amp; Preschool Parenting Blog — Islamabad &amp; Rawalpindi
           </h1>
           <p className="mt-3 text-stone-600 text-base sm:text-lg leading-relaxed max-w-2xl font-medium">
             Practical parenting insights from Little Nest Montessori School in Sector I-14/3, Islamabad — helping families across Islamabad and Rawalpindi choose the best Playgroup, Nursery, and Kindergarten near you.

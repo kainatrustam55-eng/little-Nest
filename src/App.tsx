@@ -56,6 +56,7 @@ const AdmissionsNewsletterPopup = lazy(() =>
   }))
 );
 
+const BLOG_SLUG = 'montessori-school-blog-islamabad';
 type AppPage = 'home' | 'blogs' | DedicatedPageSlug;
 
 function getPageFromLocation(): AppPage {
@@ -65,7 +66,12 @@ function getPageFromLocation(): AppPage {
   const path = window.location.pathname.toLowerCase();
   const cleanPath = path.replace(/^\/+|\/+$/g, '').replace(/\.html$/, '');
   const hash = window.location.hash.toLowerCase();
-  if (cleanPath === 'blogs' || path.startsWith('/blogs/') || hash === '#blogs') {
+  if (
+    cleanPath === BLOG_SLUG ||
+    cleanPath === 'blogs' ||
+    path.startsWith('/blogs/') ||
+    hash === '#blogs'
+  ) {
     return 'blogs';
   }
   if (isDedicatedRouteSlug(cleanPath)) {
@@ -118,15 +124,19 @@ export default function App() {
     const ogImage = document.querySelector<HTMLMetaElement>('meta[property="og:image"]');
 
     if (currentPage === 'blogs') {
+      const blogCanonical = `https://www.littlenestschool.com/${BLOG_SLUG}`;
       const blogTitle = 'Montessori School Blog in Islamabad | Little Nest Montessori';
       const blogDesc =
-        'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
+        'Explore Little Nest Montessori school blog guides in Islamabad on toddler drop-off, Playgroup, Nursery & Kindergarten admissions in Sector I-14.';
+      if (window.location.pathname !== `/${BLOG_SLUG}`) {
+        window.history.replaceState({}, '', `/${BLOG_SLUG}${window.location.hash || ''}`);
+      }
       document.title = blogTitle;
-      if (canonicalLink) canonicalLink.href = 'https://www.littlenestschool.com/blogs';
+      if (canonicalLink) canonicalLink.href = blogCanonical;
       if (metaDesc) metaDesc.content = blogDesc;
       if (ogTitle) ogTitle.content = blogTitle;
       if (ogDesc) ogDesc.content = blogDesc;
-      if (ogUrl) ogUrl.content = 'https://www.littlenestschool.com/blogs';
+      if (ogUrl) ogUrl.content = blogCanonical;
       if (ogImage) ogImage.content = 'https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
     } else if (isDedicatedRouteSlug(currentPage)) {
       const routeMeta = DEDICATED_ROUTE_MAP[currentPage];
@@ -153,11 +163,11 @@ export default function App() {
   }, [currentPage]);
 
   const handleScrollTo = (id: string) => {
-    if (id === 'blogs') {
+    if (id === 'blogs' || id === BLOG_SLUG) {
       setShowBelowFold(true);
       if (currentPage !== 'blogs') {
         setCurrentPage('blogs');
-        window.history.pushState({}, '', '/blogs');
+        window.history.pushState({}, '', `/${BLOG_SLUG}`);
       }
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;

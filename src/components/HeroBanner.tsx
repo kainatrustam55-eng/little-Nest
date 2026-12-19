@@ -455,14 +455,14 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({ onOpenApply, onScrollTo 
                 </a>
               ))}
               <a
-                href="/blogs"
+                href="/montessori-school-blog-islamabad"
                 onClick={(e) => {
                   e.preventDefault();
-                  onScrollTo('blogs');
+                  onScrollTo('montessori-school-blog-islamabad');
                 }}
                 className="px-3 py-1.5 rounded-full text-[11px] font-bold text-[#BE123C] bg-rose-50 hover:bg-rose-100 border border-rose-200 transition-colors"
               >
-                Parenting Blog &amp; Guides
+                Montessori School Blog &amp; Guides
               </a>
             </div>
           </nav>

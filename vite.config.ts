@@ -149,11 +149,12 @@ function inlineCssAndPrerenderPlugin(): Plugin {
         },
       };
 
-      // 2. Create /blogs.html with accurate canonical, <=70-char title, SSR H1 & BlogPosting JSON-LD
+      // 2. Create /montessori-school-blog-islamabad.html with SEO-friendly slug, canonical, <=60-char title, SSR H1 & Article/BlogPosting JSON-LD
+      const blogSlug = 'montessori-school-blog-islamabad';
       const blogTitle = 'Montessori School Blog in Islamabad | Little Nest Montessori';
       const blogDesc =
-        'Read Little Nest Montessori Islamabad parenting guides on toddler separation anxiety, Playgroup, Nursery, and Kindergarten admissions in Sector I-14 Islamabad & Rawalpindi.';
-      const blogUrl = 'https://www.littlenestschool.com/blogs';
+        'Explore Little Nest Montessori school blog guides in Islamabad on toddler drop-off, Playgroup, Nursery & Kindergarten admissions in Sector I-14.';
+      const blogUrl = `https://www.littlenestschool.com/${blogSlug}`;
       const blogImage = 'https://www.littlenestschool.com/little-nest-montessori-morning-welcome.jpg';
       const blogSchemaHtml = [
         buildJsonLdScript({
@@ -178,7 +179,7 @@ function inlineCssAndPrerenderPlugin(): Plugin {
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.littlenestschool.com/' },
-            { '@type': 'ListItem', position: 2, name: 'Parenting Blog & Guides', item: blogUrl },
+            { '@type': 'ListItem', position: 2, name: 'Montessori School Blog', item: blogUrl },
           ],
         }),
         buildJsonLdScript({
@@ -306,7 +307,25 @@ function inlineCssAndPrerenderPlugin(): Plugin {
           blogsHtml = blogsHtml.replace('<div id="root"></div>', `<div id="root">${blogsPrerendered}</div>`);
         }
       }
-      fs.writeFileSync(path.join(outDir, 'blogs.html'), blogsHtml, 'utf8');
+      fs.writeFileSync(path.join(outDir, `${blogSlug}.html`), blogsHtml, 'utf8');
+
+      // Lightweight canonical redirect for legacy /blogs URL so bookmarks and prior links never 404
+      const legacyBlogsRedirectHtml = `<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="${blogUrl}" />
+    <meta http-equiv="refresh" content="0; url=/${blogSlug}" />
+    <title>Redirecting to Montessori School Blog in Islamabad</title>
+    <script>window.location.replace('/${blogSlug}');</script>
+  </head>
+  <body>
+    <p>This page has moved to <a href="/${blogSlug}">Little Nest Montessori School Blog in Islamabad</a>.</p>
+  </body>
+</html>
+`;
+      fs.writeFileSync(path.join(outDir, 'blogs.html'), legacyBlogsRedirectHtml, 'utf8');
 
       // 3. Emit SSR-prerendered static HTML files for all 8 dedicated parent & SEO pages
       const dedicatedResult = await esbuild.build({

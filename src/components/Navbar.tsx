@@ -222,7 +222,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
           </button>
 
           <button
-            onClick={() => handleNavClick('blogs')}
+            onClick={() => handleNavClick('montessori-school-blog-islamabad')}
             className={`transition-colors py-1 flex items-center gap-1 group cursor-pointer ${
               currentPage === 'blogs' ? 'text-[#BE123C] font-extrabold' : 'hover:text-[#BE123C]'
             }`}
@@ -294,11 +294,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenApply, onScrollTo, current
               <span>Contact</span>
             </button>
             <button
-              onClick={() => handleNavClick('blogs')}
+              onClick={() => handleNavClick('montessori-school-blog-islamabad')}
               className="col-span-2 p-2.5 text-left rounded-xl bg-indigo-50 text-indigo-900 flex items-center gap-2"
             >
               <span>📖</span>
-              <span>Parenting Blogs &amp; Guides</span>
+              <span>Montessori School Blog &amp; Guides</span>
             </button>
           </div>
 

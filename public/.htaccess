@@ -1,6 +1,7 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+  RewriteRule ^blogs/?$ /montessori-school-blog-islamabad [R=301,L]
   RewriteRule ^index\.html$ - [L]
   # Never rewrite sitemap.xml, robots.txt, or static files to index.html
   RewriteCond %{REQUEST_URI} !\.(xml|txt|jpg|jpeg|png|gif|webp|svg|ico|css|js|json|woff2?)$ [NC]

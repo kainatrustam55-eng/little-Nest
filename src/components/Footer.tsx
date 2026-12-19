@@ -143,7 +143,7 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
                 <span>WhatsApp</span>
               </a>
               <button
-                onClick={() => onScrollTo('blogs')}
+                onClick={() => onScrollTo('montessori-school-blog-islamabad')}
                 className="px-4 py-2.5 rounded-full font-child font-black text-xs text-[#1E3A8A] bg-white border-2 border-indigo-200 hover:border-indigo-400 hover:bg-indigo-50 transition-all shadow-xs hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-1.5"
               >
                 <span>📖 Parent Blog</span>
@@ -329,14 +329,14 @@ export const Footer: React.FC<FooterProps> = ({ onScrollTo, onOpenApply }) => {
               </a>
             ))}
             <a
-              href="/blogs"
+              href="/montessori-school-blog-islamabad"
               onClick={(e) => {
                 e.preventDefault();
-                onScrollTo('blogs');
+                onScrollTo('montessori-school-blog-islamabad');
               }}
               className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-rose-50/80 hover:bg-rose-100 border border-rose-200 text-xs font-bold text-[#BE123C] transition-colors"
             >
-              <span>Parenting Blog &amp; Drop-Off Guide</span>
+              <span>Montessori School Blog &amp; Guides</span>
               <ArrowRight className="w-3.5 h-3.5 shrink-0" />
             </a>
           </div>
